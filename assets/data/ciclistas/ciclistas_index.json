@@ -82,9 +82,7 @@
         "nombre": "Alberto Contador",
         "nacionalidad": "España",
         "activo": "2003-2017",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
             "Tour de Francia",
@@ -109,7 +107,6 @@
         "nacionalidad": "España",
         "activo": "2002-2022",
         "especialidad": [
-            "carretera",
             "muros"
         ],
         "genero": "masculino",
@@ -124,9 +121,7 @@
         "nombre": "Aleksandr Vinokurov",
         "nacionalidad": "Kazajistán",
         "activo": "1998-2012",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
             "JJ. OO. (Ruta)",
@@ -178,8 +173,7 @@
         "nacionalidad": "Noruega",
         "activo": "2006-2025",
         "especialidad": [
-            "carretera",
-            "sprint"
+            "sprinter"
         ],
         "genero": "masculino",
         "carreras_ganadas": [
@@ -266,8 +260,7 @@
         "nacionalidad": "Suiza",
         "activo": "1991-2004",
         "especialidad": [
-            "carretera",
-            "contrarreloj"
+            "contrarrelojista"
         ],
         "genero": "masculino",
         "carreras_ganadas": [
@@ -281,7 +274,6 @@
         "nacionalidad": "Italia",
         "activo": "1922-1935",
         "especialidad": [
-            "carretera",
             "pista"
         ],
         "genero": "masculino",
@@ -483,8 +475,8 @@
         "nacionalidad": "España",
         "activo": "1993-2005",
         "especialidad": [
-            "clasicomano",
-            "gc"
+            "clasicómano",
+            "vueltómano"
         ],
         "genero": "masculino",
         "carreras_ganadas": [
@@ -707,7 +699,6 @@
         "nacionalidad": "Francia",
         "activo": "1975-1986",
         "especialidad": [
-            "carretera",
             "Todos los terrenos"
         ],
         "genero": "masculino",
@@ -801,7 +792,6 @@
         "nacionalidad": "Reino Unido",
         "activo": "2001-2016",
         "especialidad": [
-            "carretera",
             "pista"
         ],
         "genero": "masculino",
@@ -864,8 +854,7 @@
         "nacionalidad": "Australia",
         "activo": "1999-2015",
         "especialidad": [
-            "carretera",
-            "montaña"
+            "escalador"
         ],
         "genero": "masculino",
         "carreras_ganadas": [
@@ -1467,7 +1456,6 @@
         "nacionalidad": "Bélgica",
         "activo": "1965-1978",
         "especialidad": [
-            "carretera",
             "pista",
             "todos los terrenos"
         ],
@@ -1475,7 +1463,7 @@
         "carreras_ganadas": [
             "Giro de Lombardía",
             "Lieja-Bastoña-Lieja",
-            "Mundial Ruta",
+            "Mundial en Ruta",
             "París-Roubaix",
             "Tour de Flandes",
             "Tour de Francia",
@@ -1645,9 +1633,7 @@
         "nombre": "Fausto Coppi",
         "nacionalidad": "Italia",
         "activo": "1939-1959",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
             "Ciclismo en Ruta",
@@ -1839,7 +1825,6 @@
         "nacionalidad": "Reino Unido",
         "activo": "2005-2025",
         "especialidad": [
-            "carretera",
             "pista"
         ],
         "genero": "masculino",
@@ -1981,9 +1966,7 @@
         "nombre": "Gino Bartali",
         "nacionalidad": "Italia",
         "activo": "1935-1954",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
             "Giro de Lombardía",
@@ -2108,12 +2091,10 @@
         "nombre": "Greg LeMond",
         "nacionalidad": "Estados Unidos",
         "activo": "1981-1994",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
-            "Mundial Ruta",
+            "Mundial en Ruta",
             "Tour de Francia"
         ]
     },
@@ -2399,7 +2380,6 @@
         "nacionalidad": "Francia",
         "activo": "1953-1969",
         "especialidad": [
-            "carretera",
             "pista"
         ],
         "genero": "masculino",
@@ -2415,12 +2395,10 @@
         "nacionalidad": "Dinamarca",
         "activo": "2006-2025",
         "especialidad": [
-            "ruta",
-            "montaña"
+            "escalador"
         ],
         "genero": "masculino",
         "carreras_ganadas": [
-            "Dinamarca CRI",
             "Giro de Lombardía",
             "Lieja-Bastoña-Lieja"
         ]
@@ -2511,10 +2489,9 @@
         "nacionalidad": "Francia",
         "activo": "1979-2016",
         "especialidad": [
-            "carretera",
-            "contrarreloj",
+            "contrarrelojista",
             "pista",
-            "montaña"
+            "escalador"
         ],
         "genero": "mujer",
         "carreras_ganadas": []
@@ -2680,12 +2657,10 @@
         "nombre": "Joane Somarriba",
         "nacionalidad": "Australia",
         "activo": "1999-2006",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "mujer",
         "carreras_ganadas": [
-            "Mundial Contrarreloj "
+            "Mundial Contrarreloj"
         ]
     },
     {
@@ -2833,9 +2808,7 @@
         "nombre": "Joop Zoetemelk",
         "nacionalidad": "Países Bajos",
         "activo": "1970-1987",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
             "Mundial en Ruta",
@@ -2995,7 +2968,6 @@
         "nacionalidad": "Alemania",
         "activo": "1995-2012",
         "especialidad": [
-            "carretera",
             "pista"
         ],
         "genero": "femenino",
@@ -3453,9 +3425,7 @@
         "nombre": "Lucho Herrera",
         "nacionalidad": "Colombia",
         "activo": "1982-1992",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
             "Vuelta a España"
@@ -3479,7 +3449,6 @@
         "nacionalidad": "España",
         "activo": "1968-1977",
         "especialidad": [
-            "carretera",
             "pista"
         ],
         "genero": "masculino",
@@ -3679,7 +3648,6 @@
         "nacionalidad": "Italia",
         "activo": "1992-2003",
         "especialidad": [
-            "carretera",
             "escalador"
         ],
         "genero": "masculino",
@@ -3741,7 +3709,6 @@
         "nacionalidad": "España",
         "activo": "1979-1992",
         "especialidad": [
-            "carretera",
             "escalador"
         ],
         "genero": "masculino",
@@ -3980,8 +3947,7 @@
         "nacionalidad": "Francia",
         "activo": "1897-1904",
         "especialidad": [
-            "carretera",
-            "montaña"
+            "escalador"
         ],
         "genero": "masculino",
         "carreras_ganadas": [
@@ -4143,9 +4109,7 @@
         "nombre": "Michael Woods",
         "nacionalidad": "Canadá",
         "activo": "2013-2025",
-        "especialidad": [
-            "ruta"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": []
     },
@@ -4191,8 +4155,7 @@
         "nacionalidad": "España",
         "activo": "1984-1996",
         "especialidad": [
-            "carretera",
-            "contrarreloj"
+            "contrarrelojista"
         ],
         "genero": "masculino",
         "carreras_ganadas": [
@@ -4364,9 +4327,7 @@
         "nombre": "Nicolas Frantz",
         "nacionalidad": "Luxemburgo",
         "activo": "1923-1934",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
             "Tour de Francia"
@@ -4402,9 +4363,8 @@
         "nacionalidad": "Reino Unido",
         "activo": "1999-2012",
         "especialidad": [
-            "carretera",
             "ciclocross",
-            "montaña"
+            "escalador"
         ],
         "genero": "mujer",
         "carreras_ganadas": [
@@ -4626,13 +4586,9 @@
         "nombre": "Peter Sagan",
         "nacionalidad": "Eslovaquia",
         "activo": "2009-2023",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
-            "Eslovaquia CRI",
-            "Eslovaquia en Ruta",
             "Europeo en Ruta",
             "Mundial en Ruta",
             "París-Roubaix",
@@ -4821,8 +4777,7 @@
         "nacionalidad": "Polonia",
         "activo": "2009-2025",
         "especialidad": [
-            "carretera",
-            "montaña"
+            "escalador"
         ],
         "genero": "masculino",
         "carreras_ganadas": []
@@ -4908,7 +4863,6 @@
         "nacionalidad": "Francia",
         "activo": "1991-2004",
         "especialidad": [
-            "carretera",
             "escalador"
         ],
         "genero": "masculino",
@@ -5018,7 +4972,6 @@
         "nacionalidad": "Sudáfrica",
         "activo": "1999-2013",
         "especialidad": [
-            "carretera",
             "esprinter"
         ],
         "genero": "masculino",
@@ -5183,8 +5136,7 @@
         "nacionalidad": "Canadá",
         "activo": "2002-2016",
         "especialidad": [
-            "carretera",
-            "montaña"
+            "escalador"
         ],
         "genero": "masculino",
         "carreras_ganadas": []
@@ -5280,12 +5232,10 @@
         "nombre": "Santiago Botero",
         "nacionalidad": "Colombia",
         "activo": "1996-2008",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
-            "Mundial en Ruta "
+            "Mundial en Ruta"
         ]
     },
     {
@@ -5293,9 +5243,7 @@
         "nombre": "Sean Kelly",
         "nacionalidad": "Irlanda",
         "activo": "1976-1994",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
             "Giro de Lombardía",
@@ -5548,9 +5496,7 @@
         "nombre": "Stephen Roche",
         "nacionalidad": "Irlanda",
         "activo": "1981-1993",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
             "Ciclismo en Ruta",
@@ -5626,9 +5572,7 @@
         "nombre": "Susanne Ljungskog",
         "nacionalidad": "Suecia",
         "activo": "1999-2010",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "mujer",
         "carreras_ganadas": [
             "Mundial Contrarreloj",
@@ -5941,9 +5885,7 @@
         "nombre": "Tony Rominguer",
         "nacionalidad": "Suiza",
         "activo": "1986-1997",
-        "especialidad": [
-            "carretera"
-        ],
+        "especialidad": [],
         "genero": "masculino",
         "carreras_ganadas": [
             "Giro de Lombardía",
