@@ -90,7 +90,7 @@ def actualizar_indice_ciclistas():
                 "nacionalidad": datos_ciclista.get("nacionalidad"),
                 "activo": datos_ciclista.get("activo"),
                 "especialidad": datos_ciclista.get("especialidad", []),
-                "genero": "masculino",
+                "genero": datos_ciclista.get("genero", "masculino"),
                 "carreras_ganadas": sorted(list(carreras_ganadas_set))
             }
 

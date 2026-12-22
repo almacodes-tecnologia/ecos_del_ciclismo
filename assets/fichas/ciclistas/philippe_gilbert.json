@@ -1,1342 +1,1466 @@
 {
-  "id": "philippe_gilbert",
-  "nombre": "Philippe Gilbert",
-  "nacionalidad": "Bélgica",
-  "lugarNacimiento": "Verviers",
-  "peso": "75 kg",
-  "altura": "1.78 m",
-  "anioNacimiento": 1982,
-  "activo": "2002-2022",
-  "especialidad": [
-    "clasicómano",
-    "vueltómano"
-  ],
-  "equipos": [
-    {
-      "anio": 2002,
-      "equipo": "La Française des Jeux"
+    "id": "philippe_gilbert",
+    "nombre": "Philippe Gilbert",
+    "nacionalidad": "Bélgica",
+    "lugarNacimiento": "Verviers",
+    "peso": "75 kg",
+    "altura": "1.78 m",
+    "anioNacimiento": 1982,
+    "activo": "2002-2022",
+    "especialidad": [
+        "clasicómano",
+        "vueltómano"
+    ],
+    "equipos": [
+        {
+            "anio": 2002,
+            "equipo": "La Française des Jeux"
+        },
+        {
+            "anio": 2003,
+            "equipo": "Fdjeux.com"
+        },
+        {
+            "anio": 2004,
+            "equipo": "Fdjeux.com"
+        },
+        {
+            "anio": 2005,
+            "equipo": "Française des Jeux"
+        },
+        {
+            "anio": 2006,
+            "equipo": "Française des Jeux"
+        },
+        {
+            "anio": 2007,
+            "equipo": "Française des Jeux"
+        },
+        {
+            "anio": 2008,
+            "equipo": "Française des Jeux"
+        },
+        {
+            "anio": 2009,
+            "equipo": "Silence - Lotto"
+        },
+        {
+            "anio": 2010,
+            "equipo": "Omega Pharma-Lotto"
+        },
+        {
+            "anio": 2011,
+            "equipo": "Omega Pharma-Lotto"
+        },
+        {
+            "anio": 2012,
+            "equipo": "BMC Racing Team"
+        },
+        {
+            "anio": 2013,
+            "equipo": "BMC Racing Team"
+        },
+        {
+            "anio": 2014,
+            "equipo": "BMC Racing Team"
+        },
+        {
+            "anio": 2015,
+            "equipo": "BMC Racing Team"
+        },
+        {
+            "anio": 2016,
+            "equipo": "BMC Racing Team"
+        },
+        {
+            "anio": 2017,
+            "equipo": "Quick-Step Floors"
+        },
+        {
+            "anio": 2018,
+            "equipo": "Quick-Step Floors"
+        },
+        {
+            "anio": 2019,
+            "equipo": "Deceuninck - Quick Step"
+        },
+        {
+            "anio": 2020,
+            "equipo": "Lotto Soudal"
+        },
+        {
+            "anio": 2021,
+            "equipo": "Lotto Soudal"
+        },
+        {
+            "anio": 2022,
+            "equipo": "Lotto Soudal"
+        }
+    ],
+    "palmares": {
+        "2002": [
+            "Tríptico de las Ardenas"
+        ],
+        "2003": [
+            "1 etapa del Tour del Porvenir"
+        ],
+        "2004": [
+            "1 etapa del Tour Down Under",
+            "París-Corrèze"
+        ],
+        "2005": [
+            "1 etapa de los Cuatro días de Dunkerque",
+            "1 etapa del Tour del Mediterráneo",
+            "Trofeo de los Escaladores",
+            "Tour de Haut-Var",
+            "Polynormande",
+            "Copa de Francia (ver nota)[33]"
+        ],
+        "2006": [
+            "1 etapa de la Dauphiné Libéré",
+            "Omloop Het Volk",
+            "1 etapa del Tour del Benelux",
+            "Gran Premio de Valonia",
+            "G. P. de Fourmies",
+            "2.º en el Campeonato de Bélgica en Ruta"
+        ],
+        "2007": [
+            "1 etapa del Tour de Limousin",
+            "2.º en el Campeonato de Bélgica Contrarreloj",
+            "3.º en el Campeonato de Bélgica en Ruta"
+        ],
+        "2008": [
+            "Challenge Vuelta a Mallorca,[34]",
+            "2 trofeos (Trofeo Mallorca y Trofeo Sóller)",
+            "Omloop Het Volk",
+            "Le Samyn",
+            "París-Tours"
+        ],
+        "2009": [
+            "1 etapa del Giro de Italia",
+            "Ster Elektrotoer,",
+            "1 etapa",
+            "2.º en el Campeonato de Bélgica en Ruta",
+            "Coppa Sabatini",
+            "París-Tours",
+            "Giro del Piamonte",
+            "Giro de Lombardía"
+        ],
+        "2010": [
+            "Amstel Gold Race",
+            "1 etapa de la Vuelta a Bélgica",
+            "2.º en el Campeonato de Bélgica en Ruta",
+            "2 etapas de la Vuelta a España",
+            "Giro del Piamonte",
+            "Giro de Lombardía",
+            "2.º en el UCI World Ranking"
+        ],
+        "2011": [
+            "1 etapa de la Vuelta al Algarve",
+            "Strade Bianche",
+            "1 etapa de la Tirreno-Adriático",
+            "Flecha Brabanzona",
+            "Amstel Gold Race",
+            "Flecha Valona",
+            "Lieja-Bastoña-Lieja",
+            "Vuelta a Bélgica,",
+            "1 etapa",
+            "ZLM Toer,",
+            "1 etapa",
+            "Campeonato de Bélgica en Ruta",
+            "1 etapa del Tour de Francia",
+            "Clásica San Sebastián",
+            "1 etapa del Eneco Tour",
+            "Campeonato de Bélgica Contrarreloj",
+            "Gran Premio de Quebec",
+            "Gran Premio de Valonia",
+            "UCI WorldTour"
+        ],
+        "2012": [
+            "3.º en el Campeonato de Bélgica Contrarreloj",
+            "2 etapas de la Vuelta a España",
+            "Campeonato Mundial en Ruta"
+        ],
+        "2013": [
+            "2.º en el Campeonato de Bélgica Contrarreloj",
+            "1 etapa de la Vuelta a España"
+        ],
+        "2014": [
+            "Flecha Brabanzona",
+            "Amstel Gold Race",
+            "Ster ZLM Toer,",
+            "2 etapas",
+            "Tour de Pekín,",
+            "1 etapa"
+        ],
+        "2015": [
+            "2 etapas del Giro de Italia y premio de la combatividad",
+            "Gran Premio Pino Cerami",
+            "1 etapa del Tour de Valonia"
+        ],
+        "2016": [
+            "Vuelta a Murcia",
+            "2 etapas del Tour de Luxemburgo",
+            "Campeonato de Bélgica en Ruta"
+        ],
+        "2017": [
+            "Tres Días de La Panne,",
+            "1 etapa",
+            "Tour de Flandes",
+            "Amstel Gold Race",
+            "1 etapa de la Vuelta a Suiza"
+        ],
+        "2018": [
+            "2.º en el Campeonato de Bélgica en Ruta",
+            "Gran Premio de Isbergues"
+        ],
+        "2019": [
+            "1 etapa del Tour La Provence",
+            "París-Roubaix",
+            "2 etapas de la Vuelta a España"
+        ],
+        "2022": [
+            "Cuatro Días de Dunkerque,",
+            "1 etapa"
+        ]
     },
-    {
-      "anio": 2003,
-      "equipo": "Fdjeux.com"
-    },
-    {
-      "anio": 2004,
-      "equipo": "Fdjeux.com"
-    },
-    {
-      "anio": 2005,
-      "equipo": "Française des Jeux"
-    },
-    {
-      "anio": 2006,
-      "equipo": "Française des Jeux"
-    },
-    {
-      "anio": 2007,
-      "equipo": "Française des Jeux"
-    },
-    {
-      "anio": 2008,
-      "equipo": "Française des Jeux"
-    },
-    {
-      "anio": 2009,
-      "equipo": "Silence - Lotto"
-    },
-    {
-      "anio": 2010,
-      "equipo": "Omega Pharma-Lotto"
-    },
-    {
-      "anio": 2011,
-      "equipo": "Omega Pharma-Lotto"
-    },
-    {
-      "anio": 2012,
-      "equipo": "BMC Racing Team"
-    },
-    {
-      "anio": 2013,
-      "equipo": "BMC Racing Team"
-    },
-    {
-      "anio": 2014,
-      "equipo": "BMC Racing Team"
-    },
-    {
-      "anio": 2015,
-      "equipo": "BMC Racing Team"
-    },
-    {
-      "anio": 2016,
-      "equipo": "BMC Racing Team"
-    },
-    {
-      "anio": 2017,
-      "equipo": "Quick-Step Floors"
-    },
-    {
-      "anio": 2018,
-      "equipo": "Quick-Step Floors"
-    },
-    {
-      "anio": 2019,
-      "equipo": "Deceuninck - Quick Step"
-    },
-    {
-      "anio": 2020,
-      "equipo": "Lotto Soudal"
-    },
-    {
-      "anio": 2021,
-      "equipo": "Lotto Soudal"
-    },
-    {
-      "anio": 2022,
-      "equipo": "Lotto Soudal"
+    "resumenPalmares": [],
+    "resultadosGrandesVueltas": [
+        {
+            "anio": 2004,
+            "carrera": "Giro d'Italia",
+            "puesto": "32"
+        },
+        {
+            "anio": 2005,
+            "carrera": "Tour de Francia",
+            "puesto": "70"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Tour de Francia",
+            "puesto": "108"
+        },
+        {
+            "anio": 2007,
+            "carrera": "Vuelta a España",
+            "puesto": "69"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Tour de Francia",
+            "puesto": "109"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Vuelta a España",
+            "puesto": "54"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Giro d'Italia",
+            "puesto": "97"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Vuelta a España",
+            "puesto": "50"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Tour de Francia",
+            "puesto": "38"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Vuelta a España",
+            "puesto": "59"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Tour de Francia",
+            "puesto": "46"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Tour de Francia",
+            "puesto": "62"
+        },
+        {
+            "anio": 2014,
+            "carrera": "Vuelta a España",
+            "puesto": "45"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Giro d'Italia",
+            "puesto": "39"
+        },
+        {
+            "anio": 2019,
+            "carrera": "Vuelta a España",
+            "puesto": "32"
+        },
+        {
+            "anio": 2021,
+            "carrera": "Tour de Francia",
+            "puesto": "99"
+        },
+        {
+            "anio": 2022,
+            "carrera": "Tour de Francia",
+            "puesto": "75"
+        }
+    ],
+    "resultadosMonumentos": [
+        {
+            "anio": 2003,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2003,
+            "carrera": "Gent Wevelgem",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2003,
+            "carrera": "Kuurne Brussel Kuurne",
+            "puesto": "17"
+        },
+        {
+            "anio": 2004,
+            "carrera": "Bretagne Classic",
+            "puesto": "22"
+        },
+        {
+            "anio": 2004,
+            "carrera": "Cyclassics Hamburg",
+            "puesto": "13"
+        },
+        {
+            "anio": 2004,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "40"
+        },
+        {
+            "anio": 2004,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "69"
+        },
+        {
+            "anio": 2004,
+            "carrera": "Amstel Gold Race",
+            "puesto": "34"
+        },
+        {
+            "anio": 2004,
+            "carrera": "Dwars Door Vlaanderen",
+            "puesto": "76"
+        },
+        {
+            "anio": 2004,
+            "carrera": "Milán-San Remo",
+            "puesto": "14"
+        },
+        {
+            "anio": 2005,
+            "carrera": "Giro de Lombardía",
+            "puesto": "74"
+        },
+        {
+            "anio": 2005,
+            "carrera": "Bretagne Classic",
+            "puesto": "13"
+        },
+        {
+            "anio": 2005,
+            "carrera": "San Sebastian",
+            "puesto": "44"
+        },
+        {
+            "anio": 2005,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2005,
+            "carrera": "Milán-San Remo",
+            "puesto": "6"
+        },
+        {
+            "anio": 2005,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "21"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Giro de Lombardía",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Bretagne Classic",
+            "puesto": "22"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Cyclassics Hamburg",
+            "puesto": "31"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "38"
+        },
+        {
+            "anio": 2006,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "21"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Amstel Gold Race",
+            "puesto": "69"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Gent Wevelgem",
+            "puesto": "29"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2006,
+            "carrera": "E3 Harelbeke",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Milán-San Remo",
+            "puesto": "32"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "1"
+        },
+        {
+            "anio": 2007,
+            "carrera": "Cyclassics Hamburg",
+            "puesto": "80"
+        },
+        {
+            "anio": 2007,
+            "carrera": "San Sebastian",
+            "puesto": "84"
+        },
+        {
+            "anio": 2007,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "16"
+        },
+        {
+            "anio": 2007,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "19"
+        },
+        {
+            "anio": 2007,
+            "carrera": "París-Roubaix",
+            "puesto": "52"
+        },
+        {
+            "anio": 2007,
+            "carrera": "Gent Wevelgem",
+            "puesto": "45"
+        },
+        {
+            "anio": 2007,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "25"
+        },
+        {
+            "anio": 2007,
+            "carrera": "E3 Harelbeke",
+            "puesto": "7"
+        },
+        {
+            "anio": 2007,
+            "carrera": "Milán-San Remo",
+            "puesto": "21"
+        },
+        {
+            "anio": 2007,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "11"
+        },
+        {
+            "anio": 2008,
+            "carrera": "San Sebastian",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "91"
+        },
+        {
+            "anio": 2008,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Amstel Gold Race",
+            "puesto": "29"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Gent Wevelgem",
+            "puesto": "62"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "15"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Milán-San Remo",
+            "puesto": "3"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "1"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Giro de Lombardía",
+            "puesto": "1"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Bretagne Classic",
+            "puesto": "19"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Cyclassics Hamburg",
+            "puesto": "49"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "4"
+        },
+        {
+            "anio": 2009,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "35"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Amstel Gold Race",
+            "puesto": "4"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "3"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Classic Brugge De Panne",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Milán-San Remo",
+            "puesto": "23"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "15"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Giro de Lombardía",
+            "puesto": "1"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Bretagne Classic",
+            "puesto": "43"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Cyclassics Hamburg",
+            "puesto": "33"
+        },
+        {
+            "anio": 2010,
+            "carrera": "San Sebastian",
+            "puesto": "42"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "3"
+        },
+        {
+            "anio": 2010,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "6"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Amstel Gold Race",
+            "puesto": "1"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "3"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Gent Wevelgem",
+            "puesto": "3"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Milán-San Remo",
+            "puesto": "9"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "26"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Giro de Lombardía",
+            "puesto": "8"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Gp Montreal",
+            "puesto": "3"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Gp Quebec",
+            "puesto": "1"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Bretagne Classic",
+            "puesto": "57"
+        },
+        {
+            "anio": 2011,
+            "carrera": "San Sebastian",
+            "puesto": "1"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "1"
+        },
+        {
+            "anio": 2011,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "1"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Amstel Gold Race",
+            "puesto": "1"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "9"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Gent Wevelgem",
+            "puesto": "36"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Milán-San Remo",
+            "puesto": "3"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Strade Bianche",
+            "puesto": "1"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "43"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Giro de Lombardía",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "16"
+        },
+        {
+            "anio": 2012,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "3"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Amstel Gold Race",
+            "puesto": "6"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "75"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Gent Wevelgem",
+            "puesto": "39"
+        },
+        {
+            "anio": 2012,
+            "carrera": "E3 Harelbeke",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Milán-San Remo",
+            "puesto": "87"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Strade Bianche",
+            "puesto": "48"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "31"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Giro de Lombardía",
+            "puesto": "20"
+        },
+        {
+            "anio": 2013,
+            "carrera": "San Sebastian",
+            "puesto": "27"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "7"
+        },
+        {
+            "anio": 2013,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "15"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Amstel Gold Race",
+            "puesto": "5"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Gent Wevelgem",
+            "puesto": "42"
+        },
+        {
+            "anio": 2013,
+            "carrera": "E3 Harelbeke",
+            "puesto": "48"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Milán-San Remo",
+            "puesto": "32"
+        },
+        {
+            "anio": 2014,
+            "carrera": "Giro de Lombardía",
+            "puesto": "7"
+        },
+        {
+            "anio": 2014,
+            "carrera": "San Sebastian",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2014,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "8"
+        },
+        {
+            "anio": 2014,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "10"
+        },
+        {
+            "anio": 2014,
+            "carrera": "Amstel Gold Race",
+            "puesto": "1"
+        },
+        {
+            "anio": 2014,
+            "carrera": "Milán-San Remo",
+            "puesto": "13"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Giro de Lombardía",
+            "puesto": "33"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Gp Montreal",
+            "puesto": "9"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Gp Quebec",
+            "puesto": "7"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Bretagne Classic",
+            "puesto": "51"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Cyclassics Hamburg",
+            "puesto": "30"
+        },
+        {
+            "anio": 2015,
+            "carrera": "San Sebastian",
+            "puesto": "2"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "36"
+        },
+        {
+            "anio": 2015,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Amstel Gold Race",
+            "puesto": "10"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Milán-San Remo",
+            "puesto": "55"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Kuurne Brussel Kuurne",
+            "puesto": "49"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "8"
+        },
+        {
+            "anio": 2016,
+            "carrera": "Giro de Lombardía",
+            "puesto": "34"
+        },
+        {
+            "anio": 2016,
+            "carrera": "San Sebastian",
+            "puesto": "58"
+        },
+        {
+            "anio": 2016,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "91"
+        },
+        {
+            "anio": 2016,
+            "carrera": "Amstel Gold Race",
+            "puesto": "81"
+        },
+        {
+            "anio": 2016,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2017,
+            "carrera": "Giro de Lombardía",
+            "puesto": "27"
+        },
+        {
+            "anio": 2017,
+            "carrera": "Bretagne Classic",
+            "puesto": "43"
+        },
+        {
+            "anio": 2017,
+            "carrera": "San Sebastian",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2017,
+            "carrera": "Amstel Gold Race",
+            "puesto": "1"
+        },
+        {
+            "anio": 2017,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "1"
+        },
+        {
+            "anio": 2017,
+            "carrera": "Classic Brugge De Panne",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2017,
+            "carrera": "E3 Harelbeke",
+            "puesto": "2"
+        },
+        {
+            "anio": 2017,
+            "carrera": "Dwars Door Vlaanderen",
+            "puesto": "2"
+        },
+        {
+            "anio": 2017,
+            "carrera": "Milán-San Remo",
+            "puesto": "29"
+        },
+        {
+            "anio": 2017,
+            "carrera": "Kuurne Brussel Kuurne",
+            "puesto": "61"
+        },
+        {
+            "anio": 2017,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "13"
+        },
+        {
+            "anio": 2018,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "31"
+        },
+        {
+            "anio": 2018,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "24"
+        },
+        {
+            "anio": 2018,
+            "carrera": "Amstel Gold Race",
+            "puesto": "13"
+        },
+        {
+            "anio": 2018,
+            "carrera": "París-Roubaix",
+            "puesto": "15"
+        },
+        {
+            "anio": 2018,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "3"
+        },
+        {
+            "anio": 2018,
+            "carrera": "Gent Wevelgem",
+            "puesto": "17"
+        },
+        {
+            "anio": 2018,
+            "carrera": "E3 Harelbeke",
+            "puesto": "2"
+        },
+        {
+            "anio": 2018,
+            "carrera": "Milán-San Remo",
+            "puesto": "75"
+        },
+        {
+            "anio": 2018,
+            "carrera": "Strade Bianche",
+            "puesto": "36"
+        },
+        {
+            "anio": 2018,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "5"
+        },
+        {
+            "anio": 2019,
+            "carrera": "Giro de Lombardía",
+            "puesto": "54"
+        },
+        {
+            "anio": 2019,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "58"
+        },
+        {
+            "anio": 2019,
+            "carrera": "Amstel Gold Race",
+            "puesto": "30"
+        },
+        {
+            "anio": 2019,
+            "carrera": "París-Roubaix",
+            "puesto": "1"
+        },
+        {
+            "anio": 2019,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2019,
+            "carrera": "Dwars Door Vlaanderen",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2019,
+            "carrera": "Gent Wevelgem",
+            "puesto": "22"
+        },
+        {
+            "anio": 2019,
+            "carrera": "E3 Harelbeke",
+            "puesto": "11"
+        },
+        {
+            "anio": 2019,
+            "carrera": "Milán-San Remo",
+            "puesto": "68"
+        },
+        {
+            "anio": 2019,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "8"
+        },
+        {
+            "anio": 2020,
+            "carrera": "Milán-San Remo",
+            "puesto": "9"
+        },
+        {
+            "anio": 2020,
+            "carrera": "Strade Bianche",
+            "puesto": "25"
+        },
+        {
+            "anio": 2020,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "8"
+        },
+        {
+            "anio": 2021,
+            "carrera": "París-Roubaix",
+            "puesto": "29"
+        },
+        {
+            "anio": 2021,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "102"
+        },
+        {
+            "anio": 2021,
+            "carrera": "La Fleche Wallonne",
+            "puesto": "69"
+        },
+        {
+            "anio": 2021,
+            "carrera": "Gent Wevelgem",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2021,
+            "carrera": "E3 Harelbeke",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2021,
+            "carrera": "Milán-San Remo",
+            "puesto": "71"
+        },
+        {
+            "anio": 2021,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "5"
+        },
+        {
+            "anio": 2022,
+            "carrera": "Bretagne Classic",
+            "puesto": "18"
+        },
+        {
+            "anio": 2022,
+            "carrera": "Lieja-Bastoña-Lieja",
+            "puesto": "45"
+        },
+        {
+            "anio": 2022,
+            "carrera": "París-Roubaix",
+            "puesto": "30"
+        },
+        {
+            "anio": 2022,
+            "carrera": "Amstel Gold Race",
+            "puesto": "58"
+        },
+        {
+            "anio": 2022,
+            "carrera": "Milán-San Remo",
+            "puesto": "144"
+        },
+        {
+            "anio": 2022,
+            "carrera": "Omloop Het Nieuwsblad",
+            "puesto": "40"
+        }
+    ],
+    "resultadosMundiales": [
+        {
+            "anio": 2000,
+            "carrera": "Uci World Championships Mj",
+            "puesto": "41"
+        },
+        {
+            "anio": 2001,
+            "carrera": "World Championships U23",
+            "puesto": "74"
+        },
+        {
+            "anio": 2002,
+            "carrera": "World Championships U23",
+            "puesto": "9"
+        },
+        {
+            "anio": 2003,
+            "carrera": "Campeonato Mundial",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2004,
+            "carrera": "Campeonato Mundial",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2004,
+            "carrera": "Juegos Olímpicos",
+            "puesto": "49"
+        },
+        {
+            "anio": 2005,
+            "carrera": "Campeonato Mundial",
+            "puesto": "76"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Campeonato Mundial",
+            "puesto": "92"
+        },
+        {
+            "anio": 2007,
+            "carrera": "Campeonato Mundial",
+            "puesto": "8"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Campeonato Mundial",
+            "puesto": "15"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Campeonato Mundial",
+            "puesto": "6"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Campeonato Mundial",
+            "puesto": "18"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Campeonato Mundial",
+            "puesto": "17"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Campeonato Mundial",
+            "puesto": "1"
+        },
+        {
+            "anio": 2012,
+            "carrera": "World Championship Ttt",
+            "puesto": "2"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Olympic Games Itt",
+            "puesto": "17"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Juegos Olímpicos",
+            "puesto": "19"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Campeonato Mundial",
+            "puesto": "9"
+        },
+        {
+            "anio": 2014,
+            "carrera": "Campeonato Mundial",
+            "puesto": "7"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Campeonato Mundial",
+            "puesto": "10"
+        },
+        {
+            "anio": 2016,
+            "carrera": "Juegos Olímpicos",
+            "puesto": "42"
+        },
+        {
+            "anio": 2017,
+            "carrera": "Campeonato Mundial",
+            "puesto": "17"
+        },
+        {
+            "anio": 2017,
+            "carrera": "World Championship Ttt",
+            "puesto": "4"
+        },
+        {
+            "anio": 2019,
+            "carrera": "Campeonato Mundial",
+            "puesto": "NC"
+        }
+    ],
+    "resultadosVueltasMenores": [
+        {
+            "anio": 2003,
+            "carrera": "Critérium du Dauphiné",
+            "puesto": "43"
+        },
+        {
+            "anio": 2004,
+            "carrera": "París-Niza",
+            "puesto": "19"
+        },
+        {
+            "anio": 2004,
+            "carrera": "Tour Down Under",
+            "puesto": "4"
+        },
+        {
+            "anio": 2005,
+            "carrera": "Critérium du Dauphiné",
+            "puesto": "67"
+        },
+        {
+            "anio": 2005,
+            "carrera": "Volta a Cataluña",
+            "puesto": "87"
+        },
+        {
+            "anio": 2005,
+            "carrera": "Vuelta al País Vasco",
+            "puesto": "118"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Critérium du Dauphiné",
+            "puesto": "43"
+        },
+        {
+            "anio": 2006,
+            "carrera": "Tirreno-Adriático",
+            "puesto": "40"
+        },
+        {
+            "anio": 2007,
+            "carrera": "Critérium du Dauphiné",
+            "puesto": "44"
+        },
+        {
+            "anio": 2007,
+            "carrera": "París-Niza",
+            "puesto": "50"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Vuelta a Suiza",
+            "puesto": "28"
+        },
+        {
+            "anio": 2008,
+            "carrera": "París-Niza",
+            "puesto": "31"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Tour Down Under",
+            "puesto": "11"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Tour De Pologne",
+            "puesto": "77"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Tour de Romandía",
+            "puesto": "14"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Tirreno-Adriático",
+            "puesto": "9"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Critérium du Dauphiné",
+            "puesto": "109"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Vuelta a Suiza",
+            "puesto": "59"
+        },
+        {
+            "anio": 2013,
+            "carrera": "París-Niza",
+            "puesto": "35"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Tour Down Under",
+            "puesto": "34"
+        },
+        {
+            "anio": 2014,
+            "carrera": "Vuelta al País Vasco",
+            "puesto": "25"
+        },
+        {
+            "anio": 2014,
+            "carrera": "Tirreno-Adriático",
+            "puesto": "36"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Vuelta al País Vasco",
+            "puesto": "25"
+        },
+        {
+            "anio": 2015,
+            "carrera": "París-Niza",
+            "puesto": "24"
+        },
+        {
+            "anio": 2016,
+            "carrera": "Tour De Pologne",
+            "puesto": "16"
+        },
+        {
+            "anio": 2017,
+            "carrera": "Vuelta a Suiza",
+            "puesto": "29"
+        },
+        {
+            "anio": 2017,
+            "carrera": "París-Niza",
+            "puesto": "13"
+        },
+        {
+            "anio": 2018,
+            "carrera": "Vuelta a Suiza",
+            "puesto": "51"
+        },
+        {
+            "anio": 2018,
+            "carrera": "Tirreno-Adriático",
+            "puesto": "25"
+        },
+        {
+            "anio": 2019,
+            "carrera": "Critérium du Dauphiné",
+            "puesto": "28"
+        },
+        {
+            "anio": 2019,
+            "carrera": "París-Niza",
+            "puesto": "15"
+        },
+        {
+            "anio": 2020,
+            "carrera": "París-Niza",
+            "puesto": "14"
+        },
+        {
+            "anio": 2021,
+            "carrera": "Tour de Romandía",
+            "puesto": "70"
+        },
+        {
+            "anio": 2021,
+            "carrera": "París-Niza",
+            "puesto": "60"
+        },
+        {
+            "anio": 2022,
+            "carrera": "Vuelta a Suiza",
+            "puesto": "42"
+        }
+    ],
+    "habilidades": {
+        "llano": 5,
+        "montana": 7,
+        "media_montana": 5,
+        "muros": 5,
+        "pave": 9,
+        "sprint": 5,
+        "aceleracion": 5,
+        "resistencia_gran_vuelta": 8,
+        "resistencia_clasicas": 10,
+        "combatividad": 5,
+        "contrarreloj": 5,
+        "pista": 5,
+        "tierra": 5
     }
-  ],
-  "palmares": {
-  },
-  "resumenPalmares": [
-  ],
-  "resultadosGrandesVueltas": [
-    {
-      "anio": 2004,
-      "carrera": "Giro d'Italia",
-      "puesto": "32"
-    },
-    {
-      "anio": 2005,
-      "carrera": "Tour de Francia",
-      "puesto": "70"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Tour de Francia",
-      "puesto": "108"
-    },
-    {
-      "anio": 2007,
-      "carrera": "Vuelta a España",
-      "puesto": "69"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Tour de Francia",
-      "puesto": "109"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Vuelta a España",
-      "puesto": "54"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Giro d'Italia",
-      "puesto": "97"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Vuelta a España",
-      "puesto": "50"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Tour de Francia",
-      "puesto": "38"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Vuelta a España",
-      "puesto": "59"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Tour de Francia",
-      "puesto": "46"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Tour de Francia",
-      "puesto": "62"
-    },
-    {
-      "anio": 2014,
-      "carrera": "Vuelta a España",
-      "puesto": "45"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Giro d'Italia",
-      "puesto": "39"
-    },
-    {
-      "anio": 2019,
-      "carrera": "Vuelta a España",
-      "puesto": "32"
-    },
-    {
-      "anio": 2021,
-      "carrera": "Tour de Francia",
-      "puesto": "99"
-    },
-    {
-      "anio": 2022,
-      "carrera": "Tour de Francia",
-      "puesto": "75"
-    }
-  ],
-  "resultadosMonumentos": [
-    {
-      "anio": 2003,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2003,
-      "carrera": "Gent Wevelgem",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2003,
-      "carrera": "Kuurne Brussel Kuurne",
-      "puesto": "17"
-    },
-    {
-      "anio": 2004,
-      "carrera": "Bretagne Classic",
-      "puesto": "22"
-    },
-    {
-      "anio": 2004,
-      "carrera": "Cyclassics Hamburg",
-      "puesto": "13"
-    },
-    {
-      "anio": 2004,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "40"
-    },
-    {
-      "anio": 2004,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "69"
-    },
-    {
-      "anio": 2004,
-      "carrera": "Amstel Gold Race",
-      "puesto": "34"
-    },
-    {
-      "anio": 2004,
-      "carrera": "Dwars Door Vlaanderen",
-      "puesto": "76"
-    },
-    {
-      "anio": 2004,
-      "carrera": "Milán-San Remo",
-      "puesto": "14"
-    },
-    {
-      "anio": 2005,
-      "carrera": "Giro de Lombardía",
-      "puesto": "74"
-    },
-    {
-      "anio": 2005,
-      "carrera": "Bretagne Classic",
-      "puesto": "13"
-    },
-    {
-      "anio": 2005,
-      "carrera": "San Sebastian",
-      "puesto": "44"
-    },
-    {
-      "anio": 2005,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2005,
-      "carrera": "Milán-San Remo",
-      "puesto": "6"
-    },
-    {
-      "anio": 2005,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "21"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Giro de Lombardía",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Bretagne Classic",
-      "puesto": "22"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Cyclassics Hamburg",
-      "puesto": "31"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "38"
-    },
-    {
-      "anio": 2006,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "21"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Amstel Gold Race",
-      "puesto": "69"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Gent Wevelgem",
-      "puesto": "29"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2006,
-      "carrera": "E3 Harelbeke",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Milán-San Remo",
-      "puesto": "32"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "1"
-    },
-    {
-      "anio": 2007,
-      "carrera": "Cyclassics Hamburg",
-      "puesto": "80"
-    },
-    {
-      "anio": 2007,
-      "carrera": "San Sebastian",
-      "puesto": "84"
-    },
-    {
-      "anio": 2007,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "16"
-    },
-    {
-      "anio": 2007,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "19"
-    },
-    {
-      "anio": 2007,
-      "carrera": "París-Roubaix",
-      "puesto": "52"
-    },
-    {
-      "anio": 2007,
-      "carrera": "Gent Wevelgem",
-      "puesto": "45"
-    },
-    {
-      "anio": 2007,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "25"
-    },
-    {
-      "anio": 2007,
-      "carrera": "E3 Harelbeke",
-      "puesto": "7"
-    },
-    {
-      "anio": 2007,
-      "carrera": "Milán-San Remo",
-      "puesto": "21"
-    },
-    {
-      "anio": 2007,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "11"
-    },
-    {
-      "anio": 2008,
-      "carrera": "San Sebastian",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "91"
-    },
-    {
-      "anio": 2008,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Amstel Gold Race",
-      "puesto": "29"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Gent Wevelgem",
-      "puesto": "62"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "15"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Milán-San Remo",
-      "puesto": "3"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "1"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Giro de Lombardía",
-      "puesto": "1"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Bretagne Classic",
-      "puesto": "19"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Cyclassics Hamburg",
-      "puesto": "49"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "4"
-    },
-    {
-      "anio": 2009,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "35"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Amstel Gold Race",
-      "puesto": "4"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "3"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Classic Brugge De Panne",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Milán-San Remo",
-      "puesto": "23"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "15"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Giro de Lombardía",
-      "puesto": "1"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Bretagne Classic",
-      "puesto": "43"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Cyclassics Hamburg",
-      "puesto": "33"
-    },
-    {
-      "anio": 2010,
-      "carrera": "San Sebastian",
-      "puesto": "42"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "3"
-    },
-    {
-      "anio": 2010,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "6"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Amstel Gold Race",
-      "puesto": "1"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "3"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Gent Wevelgem",
-      "puesto": "3"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Milán-San Remo",
-      "puesto": "9"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "26"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Giro de Lombardía",
-      "puesto": "8"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Gp Montreal",
-      "puesto": "3"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Gp Quebec",
-      "puesto": "1"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Bretagne Classic",
-      "puesto": "57"
-    },
-    {
-      "anio": 2011,
-      "carrera": "San Sebastian",
-      "puesto": "1"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "1"
-    },
-    {
-      "anio": 2011,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "1"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Amstel Gold Race",
-      "puesto": "1"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "9"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Gent Wevelgem",
-      "puesto": "36"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Milán-San Remo",
-      "puesto": "3"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Strade Bianche",
-      "puesto": "1"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "43"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Giro de Lombardía",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "16"
-    },
-    {
-      "anio": 2012,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "3"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Amstel Gold Race",
-      "puesto": "6"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "75"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Gent Wevelgem",
-      "puesto": "39"
-    },
-    {
-      "anio": 2012,
-      "carrera": "E3 Harelbeke",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Milán-San Remo",
-      "puesto": "87"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Strade Bianche",
-      "puesto": "48"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "31"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Giro de Lombardía",
-      "puesto": "20"
-    },
-    {
-      "anio": 2013,
-      "carrera": "San Sebastian",
-      "puesto": "27"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "7"
-    },
-    {
-      "anio": 2013,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "15"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Amstel Gold Race",
-      "puesto": "5"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Gent Wevelgem",
-      "puesto": "42"
-    },
-    {
-      "anio": 2013,
-      "carrera": "E3 Harelbeke",
-      "puesto": "48"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Milán-San Remo",
-      "puesto": "32"
-    },
-    {
-      "anio": 2014,
-      "carrera": "Giro de Lombardía",
-      "puesto": "7"
-    },
-    {
-      "anio": 2014,
-      "carrera": "San Sebastian",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2014,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "8"
-    },
-    {
-      "anio": 2014,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "10"
-    },
-    {
-      "anio": 2014,
-      "carrera": "Amstel Gold Race",
-      "puesto": "1"
-    },
-    {
-      "anio": 2014,
-      "carrera": "Milán-San Remo",
-      "puesto": "13"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Giro de Lombardía",
-      "puesto": "33"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Gp Montreal",
-      "puesto": "9"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Gp Quebec",
-      "puesto": "7"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Bretagne Classic",
-      "puesto": "51"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Cyclassics Hamburg",
-      "puesto": "30"
-    },
-    {
-      "anio": 2015,
-      "carrera": "San Sebastian",
-      "puesto": "2"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "36"
-    },
-    {
-      "anio": 2015,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Amstel Gold Race",
-      "puesto": "10"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Milán-San Remo",
-      "puesto": "55"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Kuurne Brussel Kuurne",
-      "puesto": "49"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "8"
-    },
-    {
-      "anio": 2016,
-      "carrera": "Giro de Lombardía",
-      "puesto": "34"
-    },
-    {
-      "anio": 2016,
-      "carrera": "San Sebastian",
-      "puesto": "58"
-    },
-    {
-      "anio": 2016,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "91"
-    },
-    {
-      "anio": 2016,
-      "carrera": "Amstel Gold Race",
-      "puesto": "81"
-    },
-    {
-      "anio": 2016,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2017,
-      "carrera": "Giro de Lombardía",
-      "puesto": "27"
-    },
-    {
-      "anio": 2017,
-      "carrera": "Bretagne Classic",
-      "puesto": "43"
-    },
-    {
-      "anio": 2017,
-      "carrera": "San Sebastian",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2017,
-      "carrera": "Amstel Gold Race",
-      "puesto": "1"
-    },
-    {
-      "anio": 2017,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "1"
-    },
-    {
-      "anio": 2017,
-      "carrera": "Classic Brugge De Panne",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2017,
-      "carrera": "E3 Harelbeke",
-      "puesto": "2"
-    },
-    {
-      "anio": 2017,
-      "carrera": "Dwars Door Vlaanderen",
-      "puesto": "2"
-    },
-    {
-      "anio": 2017,
-      "carrera": "Milán-San Remo",
-      "puesto": "29"
-    },
-    {
-      "anio": 2017,
-      "carrera": "Kuurne Brussel Kuurne",
-      "puesto": "61"
-    },
-    {
-      "anio": 2017,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "13"
-    },
-    {
-      "anio": 2018,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "31"
-    },
-    {
-      "anio": 2018,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "24"
-    },
-    {
-      "anio": 2018,
-      "carrera": "Amstel Gold Race",
-      "puesto": "13"
-    },
-    {
-      "anio": 2018,
-      "carrera": "París-Roubaix",
-      "puesto": "15"
-    },
-    {
-      "anio": 2018,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "3"
-    },
-    {
-      "anio": 2018,
-      "carrera": "Gent Wevelgem",
-      "puesto": "17"
-    },
-    {
-      "anio": 2018,
-      "carrera": "E3 Harelbeke",
-      "puesto": "2"
-    },
-    {
-      "anio": 2018,
-      "carrera": "Milán-San Remo",
-      "puesto": "75"
-    },
-    {
-      "anio": 2018,
-      "carrera": "Strade Bianche",
-      "puesto": "36"
-    },
-    {
-      "anio": 2018,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "5"
-    },
-    {
-      "anio": 2019,
-      "carrera": "Giro de Lombardía",
-      "puesto": "54"
-    },
-    {
-      "anio": 2019,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "58"
-    },
-    {
-      "anio": 2019,
-      "carrera": "Amstel Gold Race",
-      "puesto": "30"
-    },
-    {
-      "anio": 2019,
-      "carrera": "París-Roubaix",
-      "puesto": "1"
-    },
-    {
-      "anio": 2019,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2019,
-      "carrera": "Dwars Door Vlaanderen",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2019,
-      "carrera": "Gent Wevelgem",
-      "puesto": "22"
-    },
-    {
-      "anio": 2019,
-      "carrera": "E3 Harelbeke",
-      "puesto": "11"
-    },
-    {
-      "anio": 2019,
-      "carrera": "Milán-San Remo",
-      "puesto": "68"
-    },
-    {
-      "anio": 2019,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "8"
-    },
-    {
-      "anio": 2020,
-      "carrera": "Milán-San Remo",
-      "puesto": "9"
-    },
-    {
-      "anio": 2020,
-      "carrera": "Strade Bianche",
-      "puesto": "25"
-    },
-    {
-      "anio": 2020,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "8"
-    },
-    {
-      "anio": 2021,
-      "carrera": "París-Roubaix",
-      "puesto": "29"
-    },
-    {
-      "anio": 2021,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "102"
-    },
-    {
-      "anio": 2021,
-      "carrera": "La Fleche Wallonne",
-      "puesto": "69"
-    },
-    {
-      "anio": 2021,
-      "carrera": "Gent Wevelgem",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2021,
-      "carrera": "E3 Harelbeke",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2021,
-      "carrera": "Milán-San Remo",
-      "puesto": "71"
-    },
-    {
-      "anio": 2021,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "5"
-    },
-    {
-      "anio": 2022,
-      "carrera": "Bretagne Classic",
-      "puesto": "18"
-    },
-    {
-      "anio": 2022,
-      "carrera": "Lieja-Bastoña-Lieja",
-      "puesto": "45"
-    },
-    {
-      "anio": 2022,
-      "carrera": "París-Roubaix",
-      "puesto": "30"
-    },
-    {
-      "anio": 2022,
-      "carrera": "Amstel Gold Race",
-      "puesto": "58"
-    },
-    {
-      "anio": 2022,
-      "carrera": "Milán-San Remo",
-      "puesto": "144"
-    },
-    {
-      "anio": 2022,
-      "carrera": "Omloop Het Nieuwsblad",
-      "puesto": "40"
-    }
-  ],
-  "resultadosMundiales": [
-    {
-      "anio": 2000,
-      "carrera": "Uci World Championships Mj",
-      "puesto": "41"
-    },
-    {
-      "anio": 2001,
-      "carrera": "World Championships U23",
-      "puesto": "74"
-    },
-    {
-      "anio": 2002,
-      "carrera": "World Championships U23",
-      "puesto": "9"
-    },
-    {
-      "anio": 2003,
-      "carrera": "Campeonato Mundial",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2004,
-      "carrera": "Campeonato Mundial",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2004,
-      "carrera": "Juegos Olímpicos",
-      "puesto": "49"
-    },
-    {
-      "anio": 2005,
-      "carrera": "Campeonato Mundial",
-      "puesto": "76"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Campeonato Mundial",
-      "puesto": "92"
-    },
-    {
-      "anio": 2007,
-      "carrera": "Campeonato Mundial",
-      "puesto": "8"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Campeonato Mundial",
-      "puesto": "15"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Campeonato Mundial",
-      "puesto": "6"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Campeonato Mundial",
-      "puesto": "18"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Campeonato Mundial",
-      "puesto": "17"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Campeonato Mundial",
-      "puesto": "1"
-    },
-    {
-      "anio": 2012,
-      "carrera": "World Championship Ttt",
-      "puesto": "2"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Olympic Games Itt",
-      "puesto": "17"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Juegos Olímpicos",
-      "puesto": "19"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Campeonato Mundial",
-      "puesto": "9"
-    },
-    {
-      "anio": 2014,
-      "carrera": "Campeonato Mundial",
-      "puesto": "7"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Campeonato Mundial",
-      "puesto": "10"
-    },
-    {
-      "anio": 2016,
-      "carrera": "Juegos Olímpicos",
-      "puesto": "42"
-    },
-    {
-      "anio": 2017,
-      "carrera": "Campeonato Mundial",
-      "puesto": "17"
-    },
-    {
-      "anio": 2017,
-      "carrera": "World Championship Ttt",
-      "puesto": "4"
-    },
-    {
-      "anio": 2019,
-      "carrera": "Campeonato Mundial",
-      "puesto": "NC"
-    }
-  ],
-  "resultadosVueltasMenores": [
-    {
-      "anio": 2003,
-      "carrera": "Critérium du Dauphiné",
-      "puesto": "43"
-    },
-    {
-      "anio": 2004,
-      "carrera": "París-Niza",
-      "puesto": "19"
-    },
-    {
-      "anio": 2004,
-      "carrera": "Tour Down Under",
-      "puesto": "4"
-    },
-    {
-      "anio": 2005,
-      "carrera": "Critérium du Dauphiné",
-      "puesto": "67"
-    },
-    {
-      "anio": 2005,
-      "carrera": "Volta a Cataluña",
-      "puesto": "87"
-    },
-    {
-      "anio": 2005,
-      "carrera": "Vuelta al País Vasco",
-      "puesto": "118"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Critérium du Dauphiné",
-      "puesto": "43"
-    },
-    {
-      "anio": 2006,
-      "carrera": "Tirreno-Adriático",
-      "puesto": "40"
-    },
-    {
-      "anio": 2007,
-      "carrera": "Critérium du Dauphiné",
-      "puesto": "44"
-    },
-    {
-      "anio": 2007,
-      "carrera": "París-Niza",
-      "puesto": "50"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Vuelta a Suiza",
-      "puesto": "28"
-    },
-    {
-      "anio": 2008,
-      "carrera": "París-Niza",
-      "puesto": "31"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Tour Down Under",
-      "puesto": "11"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Tour De Pologne",
-      "puesto": "77"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Tour de Romandía",
-      "puesto": "14"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Tirreno-Adriático",
-      "puesto": "9"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Critérium du Dauphiné",
-      "puesto": "109"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Vuelta a Suiza",
-      "puesto": "59"
-    },
-    {
-      "anio": 2013,
-      "carrera": "París-Niza",
-      "puesto": "35"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Tour Down Under",
-      "puesto": "34"
-    },
-    {
-      "anio": 2014,
-      "carrera": "Vuelta al País Vasco",
-      "puesto": "25"
-    },
-    {
-      "anio": 2014,
-      "carrera": "Tirreno-Adriático",
-      "puesto": "36"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Vuelta al País Vasco",
-      "puesto": "25"
-    },
-    {
-      "anio": 2015,
-      "carrera": "París-Niza",
-      "puesto": "24"
-    },
-    {
-      "anio": 2016,
-      "carrera": "Tour De Pologne",
-      "puesto": "16"
-    },
-    {
-      "anio": 2017,
-      "carrera": "Vuelta a Suiza",
-      "puesto": "29"
-    },
-    {
-      "anio": 2017,
-      "carrera": "París-Niza",
-      "puesto": "13"
-    },
-    {
-      "anio": 2018,
-      "carrera": "Vuelta a Suiza",
-      "puesto": "51"
-    },
-    {
-      "anio": 2018,
-      "carrera": "Tirreno-Adriático",
-      "puesto": "25"
-    },
-    {
-      "anio": 2019,
-      "carrera": "Critérium du Dauphiné",
-      "puesto": "28"
-    },
-    {
-      "anio": 2019,
-      "carrera": "París-Niza",
-      "puesto": "15"
-    },
-    {
-      "anio": 2020,
-      "carrera": "París-Niza",
-      "puesto": "14"
-    },
-    {
-      "anio": 2021,
-      "carrera": "Tour de Romandía",
-      "puesto": "70"
-    },
-    {
-      "anio": 2021,
-      "carrera": "París-Niza",
-      "puesto": "60"
-    },
-    {
-      "anio": 2022,
-      "carrera": "Vuelta a Suiza",
-      "puesto": "42"
-    }
-  ],
-  "habilidades": {
-    "llano": 5,
-    "montana": 7,
-    "media_montana": 5,
-    "muros": 5,
-    "pave": 9,
-    "sprint": 5,
-    "aceleracion": 5,
-    "resistencia_gran_vuelta": 8,
-    "resistencia_clasicas": 10,
-    "combatividad": 5,
-    "contrarreloj": 5,
-    "pista": 5,
-    "tierra": 5
-  }
 }
