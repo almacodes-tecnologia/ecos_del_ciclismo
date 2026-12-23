@@ -46,10 +46,23 @@ MAPA_NOMBRES_CARRERAS = {
     "Campeonato Mundial": "Mundial en Ruta",
     "Ciclismo en Ruta":"Mundial en Ruta",
     "European Championship Mu": "Campeonato Europeo en Ruta Sub-23",
+    "European Championships Mu": "Campeonato Europeo en Ruta Sub-23",
     "European Championship Itt Mj": "Campeonato Europeo Contrarreloj Júnior",
     "JJOO Contrarreloj":"JJ.OO. (Contrarreloj)",
     "JJOO. Contrarreloj":"JJ.OO. (Contrarreloj)",
-    "Juegos Olímpicos":"JJ.OO. (Ruta)"
+    "Juegos Olímpicos":"JJ.OO. (Ruta)",
+    "Olympic Games":"JJ.OO. (Ruta)",
+    "Uci World Championships Itt Mj":"Mundial contrarreloj júnior",
+    "Uci World Championships Mj":"Mundial en ruta júnior",
+    "Uec Road European Championships Itt":"Campeonato Europeo contrarreloj",
+    "Uec Road European Championships Me":"Campeonato Europeo en ruta",
+    "World Championship":"Mundial en Ruta",
+    "World Championship Ttt":"Mundial contrarreloj por equipos",
+    "World Championship Mixed Relay Ttt":"Mundial contrarreloj por equipos mixtos",
+    "World Championships Itt U23":"Mundial contrarreloj Sub-23",
+    "World Championships U23":"Mundial en ruta Sub-23",
+    "World Championships Road Race Amateurs":"Mundial en ruta amateur",
+    "World-Championship-Ttt":"Mundial contrarreloj por equipos"
 }
 
 

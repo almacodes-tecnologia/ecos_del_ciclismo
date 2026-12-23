@@ -35,7 +35,24 @@ CARRERAS_ELIMINAR = {
     "eslovaquia cri",
     "eslovaquia en ruta",
     "European Championship Itt Mj",
-    "European Championship Mu"
+    "European Championship Mu",
+    "European Championships Mu",
+    "Campeonato Europeo Contrarreloj Júnior",
+    "Uci World Championships Itt Mj",
+    "Mundial contrarreloj júnior",
+    "Uci World Championships Mj",
+    "Mundial en ruta júnior",
+    "World Championship Ttt",
+    "Mundial contrarreloj por equipos",
+    "World Championship Mixed Relay Ttt",
+    "Mundial contrarreloj por equipos mixtos",
+    "World Championships Itt U23",
+    "Mundial contrarreloj Sub-23",
+    "World Championships U23",
+    "Mundial en ruta Sub-23",
+    "World Championships Road Race Amateurs",
+    "Mundial en ruta amateur",
+    "World-Championship-Ttt"
 }
 
 # Carreras ganadas que deben cambiar de nombre
@@ -45,7 +62,12 @@ MAPA_CARRERAS = {
     "Ciclismo en Ruta":"Mundial en Ruta",
     "JJOO Contrarreloj":"JJ.OO. (Contrarreloj)",
     "JJOO. Contrarreloj":"JJ.OO. (Contrarreloj)",
-    "Juegos Olímpicos":"JJ.OO. (Ruta)"
+    "Juegos Olímpicos":"JJ.OO. (Ruta)",
+    "JJ. OO. (Ruta)":"JJ.OO. (Ruta)",
+    "Olympic Games":"JJ.OO. (Ruta)",
+    "Uec Road European Championships Itt":"Campeonato Europeo contrarreloj",
+    "Uec Road European Championships Me":"Campeonato Europeo en ruta",
+    "World Championship":"Mundial en Ruta",
 }
 
 
