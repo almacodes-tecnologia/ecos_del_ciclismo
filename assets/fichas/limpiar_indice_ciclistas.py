@@ -41,7 +41,7 @@ CARRERAS_ELIMINAR = {
 # Carreras ganadas que deben cambiar de nombre
 MAPA_CARRERAS = {
     "mundial ruta": "Mundial en Ruta",
-    "Campeonate Mundial": "Mundial en Ruta",
+    "Campeonato Mundial": "Mundial en Ruta",
     "Ciclismo en Ruta":"Mundial en Ruta",
     "JJOO Contrarreloj":"JJ.OO. (Contrarreloj)",
     "JJOO. Contrarreloj":"JJ.OO. (Contrarreloj)",
@@ -114,7 +114,7 @@ def limpiar_indice():
             return
 
         # Crear copia de seguridad
-        fecha = datetime.now().strftime("%Y%m%d_%H%M%S")
+        fecha = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
         archivo_backup = ARCHIVO_INDICE.with_name(
             f"{ARCHIVO_INDICE.stem}_backup_{fecha}.json"
         )

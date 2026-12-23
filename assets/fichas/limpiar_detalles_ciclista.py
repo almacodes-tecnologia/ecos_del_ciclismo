@@ -43,10 +43,10 @@ MAPA_NOMBRES_CARRERAS = {
     # "Volta a Cataluña": "Volta a Catalunya",
     # "París-Nizaa": "París-Niza",
     "Mundial Ruta": "Mundial en Ruta",
-    "Campeonate Mundial": "Mundial en Ruta",
+    "Campeonato Mundial": "Mundial en Ruta",
     "Ciclismo en Ruta":"Mundial en Ruta",
-    "European Championship Mu" :"Campeonato Europeo Contrarreloj Júnior",
-    "European Championship Itt Mj": "Campeonato Europeo en Ruta Sub-23",
+    "European Championship Mu": "Campeonato Europeo en Ruta Sub-23",
+    "European Championship Itt Mj": "Campeonato Europeo Contrarreloj Júnior",
     "JJOO Contrarreloj":"JJ.OO. (Contrarreloj)",
     "JJOO. Contrarreloj":"JJ.OO. (Contrarreloj)",
     "Juegos Olímpicos":"JJ.OO. (Ruta)"
@@ -134,7 +134,7 @@ def limpiar_ciclistas():
     total_carreras = 0
     errores = 0
 
-    fecha = datetime.now().strftime("%Y%m%d_%H%M%S")
+    fecha = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
 
     for archivo in archivos:
         try:
