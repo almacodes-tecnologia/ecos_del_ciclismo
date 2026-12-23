@@ -33,12 +33,19 @@ MAPA_ESPECIALIDADES = {
 CARRERAS_ELIMINAR = {
     "dinamarca cri",
     "eslovaquia cri",
-    "eslovaquia en ruta"
+    "eslovaquia en ruta",
+    "European Championship Itt Mj",
+    "European Championship Mu"
 }
 
 # Carreras ganadas que deben cambiar de nombre
 MAPA_CARRERAS = {
-    "mundial ruta": "Mundial en Ruta"
+    "mundial ruta": "Mundial en Ruta",
+    "Campeonate Mundial": "Mundial en Ruta",
+    "Ciclismo en Ruta":"Mundial en Ruta",
+    "JJOO Contrarreloj":"JJ.OO. (Contrarreloj)",
+    "JJOO. Contrarreloj":"JJ.OO. (Contrarreloj)",
+    "Juegos Olímpicos":"JJ.OO. (Ruta)"
 }
 
 

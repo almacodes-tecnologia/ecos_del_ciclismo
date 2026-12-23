@@ -42,7 +42,14 @@ MAPA_ESPECIALIDADES = {
 MAPA_NOMBRES_CARRERAS = {
     # "Volta a Cataluña": "Volta a Catalunya",
     # "París-Nizaa": "París-Niza",
-    "Mundial Ruta": "Mundial en Ruta"
+    "Mundial Ruta": "Mundial en Ruta",
+    "Campeonate Mundial": "Mundial en Ruta",
+    "Ciclismo en Ruta":"Mundial en Ruta",
+    "European Championship Mu" :"Campeonato Europeo Contrarreloj Júnior",
+    "European Championship Itt Mj": "Campeonato Europeo en Ruta Sub-23",
+    "JJOO Contrarreloj":"JJ.OO. (Contrarreloj)",
+    "JJOO. Contrarreloj":"JJ.OO. (Contrarreloj)",
+    "Juegos Olímpicos":"JJ.OO. (Ruta)"
 }
 
 
