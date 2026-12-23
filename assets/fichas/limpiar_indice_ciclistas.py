@@ -65,9 +65,11 @@ MAPA_CARRERAS = {
     "Juegos Olímpicos":"JJ.OO. (Ruta)",
     "JJ. OO. (Ruta)":"JJ.OO. (Ruta)",
     "Olympic Games":"JJ.OO. (Ruta)",
-    "Uec Road European Championships Itt":"Campeonato Europeo contrarreloj",
-    "Uec Road European Championships Me":"Campeonato Europeo en ruta",
+    "Uec Road European Championships Itt":"Europeo contrarreloj",
+    "Uec Road European Championships Me":"Europeo en ruta",
     "World Championship":"Mundial en Ruta",
+    "Campeonato Europeo en ruta":"Europeo en ruta",
+    "Campeonato Europeo contrarreloj":"Europeo contrarreloj"
 }
 
 
