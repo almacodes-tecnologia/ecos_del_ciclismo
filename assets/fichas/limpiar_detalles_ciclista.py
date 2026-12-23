@@ -5,7 +5,7 @@ import unicodedata
 from pathlib import Path
 from datetime import datetime
 
-CARPETA_CICLISTAS = Path("ciclistas/nuevos")
+CARPETA_CICLISTAS = Path("ciclistas")
 CARPETA_BACKUPS = Path("ciclistas/ciclistas_backups")
 
 CAMPOS_RESULTADOS = [
@@ -59,11 +59,16 @@ def limpiar_lista(lista, mapa):
     valores_vistos = set()
     cambios = 0
 
+    mapa_normalizado = {
+        normalizar(clave): valor
+        for clave, valor in mapa.items()
+    }
+
     for valor in lista:
         clave = normalizar(valor)
 
-        if clave in mapa:
-            nuevo_valor = mapa[clave]
+        if clave in mapa_normalizado:
+            nuevo_valor = mapa_normalizado[clave]
 
             if nuevo_valor is None:
                 cambios += 1

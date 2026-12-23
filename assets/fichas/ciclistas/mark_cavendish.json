@@ -1,563 +1,561 @@
 {
-  "id": "mark_cavendish",
-  "nombre": "Mark Cavendish",
-  "nacionalidad": "Reino Unido",
-  "lugarNacimiento": "Douglas",
-  "peso": "70 kg",
-  "altura": "1.75 m",
-  "anioNacimiento": 1985,
-  "activo": "2005-2024",
-  "especialidad": [
-    "clasicómano",
-    "vueltómano"
-  ],
-  "equipos": [
-    {
-      "anio": 2005,
-      "equipo": "Team Sparkasse"
-    },
-    {
-      "anio": 2006,
-      "equipo": "Team Sparkasse"
-    },
-    {
-      "anio": 2007,
-      "equipo": "T-Mobile Team"
-    },
-    {
-      "anio": 2008,
-      "equipo": "Team Columbia"
-    },
-    {
-      "anio": 2009,
-      "equipo": "Team Columbia - HTC"
-    },
-    {
-      "anio": 2010,
-      "equipo": "Team HTC - Columbia"
-    },
-    {
-      "anio": 2011,
-      "equipo": "HTC - High Road"
-    },
-    {
-      "anio": 2012,
-      "equipo": "Sky Procycling"
-    },
-    {
-      "anio": 2013,
-      "equipo": "Omega Pharma - Quick-Step"
-    },
-    {
-      "anio": 2014,
-      "equipo": "Omega Pharma - Quick-Step"
-    },
-    {
-      "anio": 2015,
-      "equipo": "Etixx - Quick Step"
-    },
-    {
-      "anio": 2016,
-      "equipo": "Team Dimension Data"
-    },
-    {
-      "anio": 2017,
-      "equipo": "Team Dimension Data"
-    },
-    {
-      "anio": 2018,
-      "equipo": "Team Dimension Data"
-    },
-    {
-      "anio": 2019,
-      "equipo": "Team Dimension Data"
-    },
-    {
-      "anio": 2020,
-      "equipo": "Bahrain - McLaren"
-    },
-    {
-      "anio": 2021,
-      "equipo": "Deceuninck - Quick Step"
-    },
-    {
-      "anio": 2022,
-      "equipo": "Quick-Step Alpha Vinyl Team"
-    },
-    {
-      "anio": 2023,
-      "equipo": "Astana Qazaqstan Team"
-    },
-    {
-      "anio": 2024,
-      "equipo": "Astana Qazaqstan Team"
+    "id": "mark_cavendish",
+    "nombre": "Mark Cavendish",
+    "nacionalidad": "Reino Unido",
+    "lugarNacimiento": "Douglas",
+    "peso": "70 kg",
+    "altura": "1.75 m",
+    "anioNacimiento": 1985,
+    "activo": "2005-2024",
+    "especialidad": [
+        "clasicómano",
+        "vueltómano"
+    ],
+    "equipos": [
+        {
+            "anio": 2005,
+            "equipo": "Team Sparkasse"
+        },
+        {
+            "anio": 2006,
+            "equipo": "Team Sparkasse"
+        },
+        {
+            "anio": 2007,
+            "equipo": "T-Mobile Team"
+        },
+        {
+            "anio": 2008,
+            "equipo": "Team Columbia"
+        },
+        {
+            "anio": 2009,
+            "equipo": "Team Columbia - HTC"
+        },
+        {
+            "anio": 2010,
+            "equipo": "Team HTC - Columbia"
+        },
+        {
+            "anio": 2011,
+            "equipo": "HTC - High Road"
+        },
+        {
+            "anio": 2012,
+            "equipo": "Sky Procycling"
+        },
+        {
+            "anio": 2013,
+            "equipo": "Omega Pharma - Quick-Step"
+        },
+        {
+            "anio": 2014,
+            "equipo": "Omega Pharma - Quick-Step"
+        },
+        {
+            "anio": 2015,
+            "equipo": "Etixx - Quick Step"
+        },
+        {
+            "anio": 2016,
+            "equipo": "Team Dimension Data"
+        },
+        {
+            "anio": 2017,
+            "equipo": "Team Dimension Data"
+        },
+        {
+            "anio": 2018,
+            "equipo": "Team Dimension Data"
+        },
+        {
+            "anio": 2019,
+            "equipo": "Team Dimension Data"
+        },
+        {
+            "anio": 2020,
+            "equipo": "Bahrain - McLaren"
+        },
+        {
+            "anio": 2021,
+            "equipo": "Deceuninck - Quick Step"
+        },
+        {
+            "anio": 2022,
+            "equipo": "Quick-Step Alpha Vinyl Team"
+        },
+        {
+            "anio": 2023,
+            "equipo": "Astana Qazaqstan Team"
+        },
+        {
+            "anio": 2024,
+            "equipo": "Astana Qazaqstan Team"
+        }
+    ],
+    "palmares": {},
+    "resumenPalmares": [],
+    "resultadosGrandesVueltas": [
+        {
+            "anio": 2008,
+            "carrera": "Giro d'Italia",
+            "puesto": "132"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Tour de Francia",
+            "puesto": "127"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Vuelta a España",
+            "puesto": "144"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Tour de Francia",
+            "puesto": "151"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Tour de Francia",
+            "puesto": "130"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Tour de Francia",
+            "puesto": "142"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Giro d'Italia",
+            "puesto": "145"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Tour de Francia",
+            "puesto": "148"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Giro d'Italia",
+            "puesto": "127"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Tour de Francia",
+            "puesto": "142"
+        },
+        {
+            "anio": 2021,
+            "carrera": "Tour de Francia",
+            "puesto": "139"
+        },
+        {
+            "anio": 2022,
+            "carrera": "Giro d'Italia",
+            "puesto": "145"
+        },
+        {
+            "anio": 2023,
+            "carrera": "Giro d'Italia",
+            "puesto": "119"
+        },
+        {
+            "anio": 2024,
+            "carrera": "Tour de Francia",
+            "puesto": "141"
+        }
+    ],
+    "resultadosMonumentos": [
+        {
+            "anio": 2007,
+            "carrera": "E3 Harelbeke",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Gent Wevelgem",
+            "puesto": "17"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Classic Brugge De Panne",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Gent Wevelgem",
+            "puesto": "55"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Classic Brugge De Panne",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Milán-San Remo",
+            "puesto": "1"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Strade Bianche",
+            "puesto": "24"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Milán-San Remo",
+            "puesto": "89"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Strade Bianche",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2011,
+            "carrera": "París-Roubaix",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "110"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Gent Wevelgem",
+            "puesto": "60"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Milán-San Remo",
+            "puesto": "52"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Strade Bianche",
+            "puesto": "28"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Gent Wevelgem",
+            "puesto": "58"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Dwars Door Vlaanderen",
+            "puesto": "58"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Milán-San Remo",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Kuurne Brussel Kuurne",
+            "puesto": "1"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Classic Brugge De Panne",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Gent Wevelgem",
+            "puesto": "18"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Milán-San Remo",
+            "puesto": "9"
+        },
+        {
+            "anio": 2014,
+            "carrera": "Cyclassics Hamburg",
+            "puesto": "5"
+        },
+        {
+            "anio": 2014,
+            "carrera": "Milán-San Remo",
+            "puesto": "5"
+        },
+        {
+            "anio": 2014,
+            "carrera": "Strade Bianche",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Cyclassics Hamburg",
+            "puesto": "66"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Gent Wevelgem",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Dwars Door Vlaanderen",
+            "puesto": "61"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Milán-San Remo",
+            "puesto": "46"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Kuurne Brussel Kuurne",
+            "puesto": "1"
+        },
+        {
+            "anio": 2016,
+            "carrera": "París-Roubaix",
+            "puesto": "30"
+        },
+        {
+            "anio": 2016,
+            "carrera": "Milán-San Remo",
+            "puesto": "110"
+        },
+        {
+            "anio": 2016,
+            "carrera": "Great Ocean Road Race",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2017,
+            "carrera": "Milán-San Remo",
+            "puesto": "101"
+        },
+        {
+            "anio": 2018,
+            "carrera": "Milán-San Remo",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2020,
+            "carrera": "Classic Brugge De Panne",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2020,
+            "carrera": "Vuelta a Flandes",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2020,
+            "carrera": "Gent Wevelgem",
+            "puesto": "74"
+        },
+        {
+            "anio": 2022,
+            "carrera": "Classic Brugge De Panne",
+            "puesto": "26"
+        },
+        {
+            "anio": 2023,
+            "carrera": "Gent Wevelgem",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2023,
+            "carrera": "E3 Harelbeke",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2023,
+            "carrera": "Classic Brugge De Panne",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2023,
+            "carrera": "Milán-San Remo",
+            "puesto": "150"
+        }
+    ],
+    "resultadosMundiales": [
+        {
+            "anio": 2005,
+            "carrera": "World Championships U23",
+            "puesto": "14"
+        },
+        {
+            "anio": 2006,
+            "carrera": "World Championships U23",
+            "puesto": "11"
+        },
+        {
+            "anio": 2007,
+            "carrera": "Campeonato Mundial",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Campeonato Mundial",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Campeonato Mundial",
+            "puesto": "1"
+        },
+        {
+            "anio": 2012,
+            "carrera": "Campeonato Mundial",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2012,
+            "carrera": "JJ.OO. (Ruta)",
+            "puesto": "29"
+        },
+        {
+            "anio": 2013,
+            "carrera": "Campeonato Mundial",
+            "puesto": "NC"
+        },
+        {
+            "anio": 2016,
+            "carrera": "Campeonato Mundial",
+            "puesto": "2"
+        },
+        {
+            "anio": 2021,
+            "carrera": "Campeonato Mundial",
+            "puesto": "NC"
+        }
+    ],
+    "resultadosVueltasMenores": [
+        {
+            "anio": 2007,
+            "carrera": "Volta a Cataluña",
+            "puesto": "165"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Tour de Romandía",
+            "puesto": "113"
+        },
+        {
+            "anio": 2008,
+            "carrera": "Tirreno-Adriático",
+            "puesto": "131"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Vuelta a Suiza",
+            "puesto": "115"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Tour de Romandía",
+            "puesto": "123"
+        },
+        {
+            "anio": 2009,
+            "carrera": "Tirreno-Adriático",
+            "puesto": "113"
+        },
+        {
+            "anio": 2010,
+            "carrera": "Tirreno-Adriático",
+            "puesto": "154"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Vuelta a Suiza",
+            "puesto": "127"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Tirreno-Adriático",
+            "puesto": "125"
+        },
+        {
+            "anio": 2011,
+            "carrera": "Tour Down Under",
+            "puesto": "129"
+        },
+        {
+            "anio": 2014,
+            "carrera": "Tirreno-Adriático",
+            "puesto": "127"
+        },
+        {
+            "anio": 2015,
+            "carrera": "Vuelta a Suiza",
+            "puesto": "107"
+        },
+        {
+            "anio": 2016,
+            "carrera": "Tirreno-Adriático",
+            "puesto": "168"
+        },
+        {
+            "anio": 2019,
+            "carrera": "Uae Tour",
+            "puesto": "109"
+        },
+        {
+            "anio": 2020,
+            "carrera": "Tour De Pologne",
+            "puesto": "137"
+        },
+        {
+            "anio": 2020,
+            "carrera": "Uae Tour",
+            "puesto": "116"
+        },
+        {
+            "anio": 2022,
+            "carrera": "Tirreno-Adriático",
+            "puesto": "128"
+        },
+        {
+            "anio": 2022,
+            "carrera": "Uae Tour",
+            "puesto": "87"
+        },
+        {
+            "anio": 2023,
+            "carrera": "Tirreno-Adriático",
+            "puesto": "121"
+        },
+        {
+            "anio": 2023,
+            "carrera": "Uae Tour",
+            "puesto": "89"
+        },
+        {
+            "anio": 2024,
+            "carrera": "Vuelta a Suiza",
+            "puesto": "137"
+        }
+    ],
+    "habilidades": {
+        "llano": 5,
+        "montana": 7,
+        "media_montana": 5,
+        "muros": 5,
+        "pave": 7,
+        "sprint": 5,
+        "aceleracion": 5,
+        "resistencia_gran_vuelta": 8,
+        "resistencia_clasicas": 10,
+        "combatividad": 5,
+        "contrarreloj": 5,
+        "pista": 5,
+        "tierra": 5
     }
-  ],
-  "palmares": {
-  },
-  "resumenPalmares": [
-  ],
-  "resultadosGrandesVueltas": [
-    {
-      "anio": 2008,
-      "carrera": "Giro d'Italia",
-      "puesto": "132"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Tour de Francia",
-      "puesto": "127"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Vuelta a España",
-      "puesto": "144"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Tour de Francia",
-      "puesto": "151"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Tour de Francia",
-      "puesto": "130"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Tour de Francia",
-      "puesto": "142"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Giro d'Italia",
-      "puesto": "145"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Tour de Francia",
-      "puesto": "148"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Giro d'Italia",
-      "puesto": "127"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Tour de Francia",
-      "puesto": "142"
-    },
-    {
-      "anio": 2021,
-      "carrera": "Tour de Francia",
-      "puesto": "139"
-    },
-    {
-      "anio": 2022,
-      "carrera": "Giro d'Italia",
-      "puesto": "145"
-    },
-    {
-      "anio": 2023,
-      "carrera": "Giro d'Italia",
-      "puesto": "119"
-    },
-    {
-      "anio": 2024,
-      "carrera": "Tour de Francia",
-      "puesto": "141"
-    }
-  ],
-  "resultadosMonumentos": [
-    {
-      "anio": 2007,
-      "carrera": "E3 Harelbeke",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Gent Wevelgem",
-      "puesto": "17"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Classic Brugge De Panne",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Gent Wevelgem",
-      "puesto": "55"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Classic Brugge De Panne",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Milán-San Remo",
-      "puesto": "1"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Strade Bianche",
-      "puesto": "24"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Milán-San Remo",
-      "puesto": "89"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Strade Bianche",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2011,
-      "carrera": "París-Roubaix",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "110"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Gent Wevelgem",
-      "puesto": "60"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Milán-San Remo",
-      "puesto": "52"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Strade Bianche",
-      "puesto": "28"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Gent Wevelgem",
-      "puesto": "58"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Dwars Door Vlaanderen",
-      "puesto": "58"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Milán-San Remo",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Kuurne Brussel Kuurne",
-      "puesto": "1"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Classic Brugge De Panne",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Gent Wevelgem",
-      "puesto": "18"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Milán-San Remo",
-      "puesto": "9"
-    },
-    {
-      "anio": 2014,
-      "carrera": "Cyclassics Hamburg",
-      "puesto": "5"
-    },
-    {
-      "anio": 2014,
-      "carrera": "Milán-San Remo",
-      "puesto": "5"
-    },
-    {
-      "anio": 2014,
-      "carrera": "Strade Bianche",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Cyclassics Hamburg",
-      "puesto": "66"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Gent Wevelgem",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Dwars Door Vlaanderen",
-      "puesto": "61"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Milán-San Remo",
-      "puesto": "46"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Kuurne Brussel Kuurne",
-      "puesto": "1"
-    },
-    {
-      "anio": 2016,
-      "carrera": "París-Roubaix",
-      "puesto": "30"
-    },
-    {
-      "anio": 2016,
-      "carrera": "Milán-San Remo",
-      "puesto": "110"
-    },
-    {
-      "anio": 2016,
-      "carrera": "Great Ocean Road Race",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2017,
-      "carrera": "Milán-San Remo",
-      "puesto": "101"
-    },
-    {
-      "anio": 2018,
-      "carrera": "Milán-San Remo",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2020,
-      "carrera": "Classic Brugge De Panne",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2020,
-      "carrera": "Vuelta a Flandes",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2020,
-      "carrera": "Gent Wevelgem",
-      "puesto": "74"
-    },
-    {
-      "anio": 2022,
-      "carrera": "Classic Brugge De Panne",
-      "puesto": "26"
-    },
-    {
-      "anio": 2023,
-      "carrera": "Gent Wevelgem",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2023,
-      "carrera": "E3 Harelbeke",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2023,
-      "carrera": "Classic Brugge De Panne",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2023,
-      "carrera": "Milán-San Remo",
-      "puesto": "150"
-    }
-  ],
-  "resultadosMundiales": [
-    {
-      "anio": 2005,
-      "carrera": "World Championships U23",
-      "puesto": "14"
-    },
-    {
-      "anio": 2006,
-      "carrera": "World Championships U23",
-      "puesto": "11"
-    },
-    {
-      "anio": 2007,
-      "carrera": "Campeonato Mundial",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Campeonato Mundial",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Campeonato Mundial",
-      "puesto": "1"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Campeonato Mundial",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2012,
-      "carrera": "Juegos Olímpicos",
-      "puesto": "29"
-    },
-    {
-      "anio": 2013,
-      "carrera": "Campeonato Mundial",
-      "puesto": "NC"
-    },
-    {
-      "anio": 2016,
-      "carrera": "Campeonato Mundial",
-      "puesto": "2"
-    },
-    {
-      "anio": 2021,
-      "carrera": "Campeonato Mundial",
-      "puesto": "NC"
-    }
-  ],
-  "resultadosVueltasMenores": [
-    {
-      "anio": 2007,
-      "carrera": "Volta a Cataluña",
-      "puesto": "165"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Tour de Romandía",
-      "puesto": "113"
-    },
-    {
-      "anio": 2008,
-      "carrera": "Tirreno-Adriático",
-      "puesto": "131"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Vuelta a Suiza",
-      "puesto": "115"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Tour de Romandía",
-      "puesto": "123"
-    },
-    {
-      "anio": 2009,
-      "carrera": "Tirreno-Adriático",
-      "puesto": "113"
-    },
-    {
-      "anio": 2010,
-      "carrera": "Tirreno-Adriático",
-      "puesto": "154"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Vuelta a Suiza",
-      "puesto": "127"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Tirreno-Adriático",
-      "puesto": "125"
-    },
-    {
-      "anio": 2011,
-      "carrera": "Tour Down Under",
-      "puesto": "129"
-    },
-    {
-      "anio": 2014,
-      "carrera": "Tirreno-Adriático",
-      "puesto": "127"
-    },
-    {
-      "anio": 2015,
-      "carrera": "Vuelta a Suiza",
-      "puesto": "107"
-    },
-    {
-      "anio": 2016,
-      "carrera": "Tirreno-Adriático",
-      "puesto": "168"
-    },
-    {
-      "anio": 2019,
-      "carrera": "Uae Tour",
-      "puesto": "109"
-    },
-    {
-      "anio": 2020,
-      "carrera": "Tour De Pologne",
-      "puesto": "137"
-    },
-    {
-      "anio": 2020,
-      "carrera": "Uae Tour",
-      "puesto": "116"
-    },
-    {
-      "anio": 2022,
-      "carrera": "Tirreno-Adriático",
-      "puesto": "128"
-    },
-    {
-      "anio": 2022,
-      "carrera": "Uae Tour",
-      "puesto": "87"
-    },
-    {
-      "anio": 2023,
-      "carrera": "Tirreno-Adriático",
-      "puesto": "121"
-    },
-    {
-      "anio": 2023,
-      "carrera": "Uae Tour",
-      "puesto": "89"
-    },
-    {
-      "anio": 2024,
-      "carrera": "Vuelta a Suiza",
-      "puesto": "137"
-    }
-  ],
-  "habilidades": {
-    "llano": 5,
-    "montana": 7,
-    "media_montana": 5,
-    "muros": 5,
-    "pave": 7,
-    "sprint": 5,
-    "aceleracion": 5,
-    "resistencia_gran_vuelta": 8,
-    "resistencia_clasicas": 10,
-    "combatividad": 5,
-    "contrarreloj": 5,
-    "pista": 5,
-    "tierra": 5
-  }
 }

@@ -55,19 +55,28 @@ def limpiar_lista(lista, mapa, eliminaciones=None):
     valores_vistos = set()
     cambios = 0
 
-    eliminaciones = eliminaciones or set()
+    # Normalizar también las claves de los diccionarios y eliminaciones.
+    mapa_normalizado = {
+        normalizar(clave): valor
+        for clave, valor in mapa.items()
+    }
+
+    eliminaciones_normalizadas = {
+        normalizar(valor)
+        for valor in (eliminaciones or set())
+    }
 
     for valor in lista:
         clave = normalizar(valor)
 
-        # Eliminar valores no deseados
-        if clave in eliminaciones:
+        # Eliminar valores no deseados.
+        if clave in eliminaciones_normalizadas:
             cambios += 1
             continue
 
-        # Aplicar equivalencias
-        if clave in mapa:
-            nuevo_valor = mapa[clave]
+        # Aplicar equivalencias.
+        if clave in mapa_normalizado:
+            nuevo_valor = mapa_normalizado[clave]
 
             if nuevo_valor is None:
                 cambios += 1
@@ -75,7 +84,7 @@ def limpiar_lista(lista, mapa, eliminaciones=None):
         else:
             nuevo_valor = valor.strip() if isinstance(valor, str) else valor
 
-        # Evitar duplicados después de las conversiones
+        # Evitar duplicados después de las conversiones.
         clave_nueva = normalizar(nuevo_valor)
 
         if clave_nueva in valores_vistos:
