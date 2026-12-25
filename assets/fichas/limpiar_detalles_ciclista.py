@@ -62,7 +62,9 @@ MAPA_NOMBRES_CARRERAS = {
     "World Championships Itt U23":"Mundial contrarreloj Sub-23",
     "World Championships U23":"Mundial en ruta Sub-23",
     "World Championships Road Race Amateurs":"Mundial en ruta amateur",
-    "World-Championship-Ttt":"Mundial contrarreloj por equipos"
+    "World-Championship-Ttt":"Mundial contrarreloj por equipos",
+    "Campeonato Europeo en ruta":"Europeo en ruta",
+    "Campeonato Europeo contrarreloj":"Europeo contrarreloj"
 }
 
 
