@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 
 # Directorio donde están los JSON individuales de los ciclistas
-CARPETA_CICLISTAS = Path("./ciclistas")
+CARPETA_CICLISTAS = Path("./ciclistas/nuevos_ciclistas")
 # Archivo JSON índice general
 ARCHIVO_INDICE = Path("ciclistas_index.json")
 

@@ -5,7 +5,7 @@ import unicodedata
 from pathlib import Path
 from datetime import datetime
 
-CARPETA_CICLISTAS = Path("ciclistas")
+CARPETA_CICLISTAS = Path("ciclistas/nuevos_ciclistas")
 CARPETA_BACKUPS = Path("ciclistas/ciclistas_backups")
 
 CAMPOS_RESULTADOS = [
