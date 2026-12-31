@@ -1,0 +1,158 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2007,
+    "distancia": 863.0,
+    "desnivel": 0,
+    "tiempo": "26h 35' 11\"",
+    "ciclistasInscritos": 85,
+    "ciclistasFinalizados": 61,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Gabrovski Ivaïlo",
+            "pais": "BG",
+            "equipo": "Velo-M-Hemus-Makedonya",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Šipeky Ján",
+            "pais": "Eslovaquia",
+            "equipo": "Dukla Trencin - Merida",
+            "ventaja": "+ 1 min 40 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Askari Hossein",
+            "pais": "Irán",
+            "equipo": "Iran",
+            "ventaja": "+ 2 min 21 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Mutlu Mert",
+            "pais": "Turquía",
+            "equipo": "Kocaeli Brisaspor",
+            "ventaja": "+ 2 min 34 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Mizbani Ghader",
+            "pais": "Irán",
+            "equipo": "Iran",
+            "ventaja": "+ 2 min 52 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Kazemi Sarai Ahad",
+            "pais": "Irán",
+            "equipo": "Iran",
+            "ventaja": "+ 2 min 52 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Nevdakh Pavel",
+            "pais": "Kazajistán",
+            "equipo": "Kocaeli Brisaspor",
+            "ventaja": "+ 3 min 1 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Kirilov Tchanliev Svetoslav",
+            "pais": "BG",
+            "equipo": "Kocaeli Brisaspor",
+            "ventaja": "+ 3 min 5 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Wacker Eugen",
+            "pais": "Kirguistán",
+            "equipo": "Kocaeli Brisaspor",
+            "ventaja": "+ 4 min 14 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Mamyrov Bakhtiyar",
+            "pais": "Kazajistán",
+            "equipo": "Kocaeli Brisaspor",
+            "ventaja": "+ 4 min 44 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Askari Hossein",
+        "pais": "Irán",
+        "equipo": "Iran"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Iran",
+        "pais": "Irán"
+    },
+    "etapas": [
+        {
+            "etapa": null,
+            "nombre": "Nateghi Mahdi",
+            "pais": "Irán",
+            "distancia": 2.0,
+            "desnivel": 0,
+            "velocidadMedia": 50.7
+        },
+        {
+            "etapa": 1,
+            "nombre": "Steiginga Sierd",
+            "pais": "Países Bajos",
+            "distancia": 92.0,
+            "desnivel": 0,
+            "velocidadMedia": 40.62
+        },
+        {
+            "etapa": 2,
+            "nombre": "Kováč Maroš",
+            "pais": "Eslovaquia",
+            "distancia": 165.0,
+            "desnivel": 0,
+            "velocidadMedia": 35.68
+        },
+        {
+            "etapa": 3,
+            "nombre": "Gabrovski Ivaïlo",
+            "pais": null,
+            "distancia": 165.0,
+            "desnivel": 0,
+            "velocidadMedia": 35.54
+        },
+        {
+            "etapa": 4,
+            "nombre": "Wacker Eugen",
+            "pais": "Kirguistán",
+            "distancia": 135.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.16
+        },
+        {
+            "etapa": 5,
+            "nombre": "Dér Zsolt",
+            "pais": "Serbia",
+            "distancia": 189.0,
+            "desnivel": 0,
+            "velocidadMedia": 34.97
+        },
+        {
+            "etapa": 6,
+            "nombre": "Dér Zsolt",
+            "pais": "Serbia",
+            "distancia": 115.0,
+            "desnivel": 0,
+            "velocidadMedia": 21.28
+        },
+        {
+            "etapa": 7,
+            "nombre": "Dér Zsolt",
+            "pais": "Serbia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 34.1836
+        }
+    ]
+}

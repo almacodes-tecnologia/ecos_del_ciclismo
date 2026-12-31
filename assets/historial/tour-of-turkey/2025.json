@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2025,
+    "distancia": 1147.6,
+    "desnivel": 14381,
+    "tiempo": "23h 44' 52\"",
+    "ciclistasInscritos": 160,
+    "ciclistasFinalizados": 140,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Poels Wout",
+            "pais": "Países Bajos",
+            "equipo": "XDS Astana Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "López Harold Martín",
+            "pais": "Ecuador",
+            "equipo": "XDS Astana Team",
+            "ventaja": "+ 16 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Martinez Juan Guillermo",
+            "pais": "Colombia",
+            "equipo": "Team Picnic PostNL",
+            "ventaja": "+ 58 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Balderstone Abel",
+            "pais": "España",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "+ 1 min 9 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Kulset Johannes",
+            "pais": "Noruega",
+            "equipo": "Uno-X Mobility",
+            "ventaja": "+ 1 min 11 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Gómez Germán Darío",
+            "pais": "Colombia",
+            "equipo": "Team Polti VisitMalta",
+            "ventaja": "+ 1 min 48 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "van den Broek Frank",
+            "pais": "Países Bajos",
+            "equipo": "Team Picnic PostNL",
+            "ventaja": "+ 1 min 50 s"
+        },
+        {
+            "puesto": null,
+            "nombre": "Carboni Giovanni",
+            "pais": "Italia",
+            "equipo": "Unibet Tietema Rockets",
+            "ventaja": "+ 1 min 58 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Maire Adrien",
+            "pais": "Francia",
+            "equipo": "Unibet Tietema Rockets",
+            "ventaja": "+ 2 min 9 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Ruiz Ibon",
+            "pais": "España",
+            "equipo": "Equipo Kern Pharma",
+            "ventaja": "+ 2 min 19 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Lonardi Giovanni",
+        "pais": "Italia",
+        "equipo": "Team Polti VisitMalta"
+    },
+    "ganadorMontana": {
+        "nombre": "Poels Wout",
+        "pais": "Países Bajos",
+        "equipo": "XDS Astana Team"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Caja Rural - Seguros RGA",
+        "pais": "España"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Dehairs Simon",
+            "pais": "Bélgica",
+            "distancia": 132.0,
+            "desnivel": 478,
+            "velocidadMedia": 46.298
+        },
+        {
+            "etapa": 2,
+            "nombre": "Del Grosso Tibor",
+            "pais": "Países Bajos",
+            "distancia": 167.4,
+            "desnivel": 2488,
+            "velocidadMedia": 42.084
+        },
+        {
+            "etapa": 3,
+            "nombre": "Gonov Lev",
+            "pais": "Rusia",
+            "distancia": 175.9,
+            "desnivel": 2508,
+            "velocidadMedia": 40.17
+        },
+        {
+            "etapa": 4,
+            "nombre": "Poels Wout",
+            "pais": "Países Bajos",
+            "distancia": 115.4,
+            "desnivel": 2961,
+            "velocidadMedia": 35.654
+        },
+        {
+            "etapa": 5,
+            "nombre": "Aparicio Mario",
+            "pais": "España",
+            "distancia": 151.0,
+            "desnivel": 1976,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 6,
+            "nombre": "López Harold Martín",
+            "pais": "Ecuador",
+            "distancia": 156.0,
+            "desnivel": 1675,
+            "velocidadMedia": 43.961
+        },
+        {
+            "etapa": 7,
+            "nombre": "Viviani Elia",
+            "pais": "Italia",
+            "distancia": 144.2,
+            "desnivel": 1327,
+            "velocidadMedia": 42.818
+        },
+        {
+            "etapa": 8,
+            "nombre": "Malucelli Matteo",
+            "pais": "Italia",
+            "distancia": 105.7,
+            "desnivel": 968,
+            "velocidadMedia": 44.216
+        }
+    ]
+}

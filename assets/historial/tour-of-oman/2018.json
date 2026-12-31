@@ -1,0 +1,146 @@
+{
+    "idCarrera": "tour-of-oman",
+    "anio": 2018,
+    "distancia": 779.0,
+    "desnivel": 9288,
+    "tiempo": "22h 49' 50\"",
+    "ciclistasInscritos": 126,
+    "ciclistasFinalizados": 116,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Lutsenko Alexey",
+            "pais": "Kazajistán",
+            "equipo": "Astana Pro Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "López Miguel Ángel",
+            "pais": "Colombia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 11 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Izagirre Gorka",
+            "pais": "España",
+            "equipo": "Bahrain Merida Pro Cycling Team",
+            "ventaja": "+ 28 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Herrada Jesús",
+            "pais": "España",
+            "equipo": "Cofidis, Solutions Crédits",
+            "ventaja": "+ 30 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Haas Nathan",
+            "pais": "Australia",
+            "equipo": "Team Katusha Alpecin",
+            "ventaja": "+ 32 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Devenyns Dries",
+            "pais": "Bélgica",
+            "equipo": "Quick-Step Floors",
+            "ventaja": "+ 1 min 5 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Navarro Daniel",
+            "pais": "España",
+            "equipo": "Cofidis, Solutions Crédits",
+            "ventaja": "+ 1 min 14 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Eiking Odd Christian",
+            "pais": "Noruega",
+            "equipo": "Wanty - Groupe Gobert",
+            "ventaja": "+ 1 min 24 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Kudus Merhawi",
+            "pais": "Eritrea",
+            "equipo": "Team Dimension Data",
+            "ventaja": "+ 1 min 29 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Costa Rui",
+            "pais": "Portugal",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 1 min 37 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Haas Nathan",
+        "pais": "Australia",
+        "equipo": "Team Katusha Alpecin"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "López Miguel Ángel",
+        "pais": "Colombia",
+        "equipo": "Astana Pro Team"
+    },
+    "ganadorEquipos": {
+        "nombre": " Astana Pro Team",
+        "pais": "Kazajistán"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Coquard Bryan",
+            "pais": "Francia",
+            "distancia": 162.5,
+            "desnivel": 841,
+            "velocidadMedia": 40.85
+        },
+        {
+            "etapa": 2,
+            "nombre": "Haas Nathan",
+            "pais": "Australia",
+            "distancia": 167.5,
+            "desnivel": 2025,
+            "velocidadMedia": 38.32
+        },
+        {
+            "etapa": 3,
+            "nombre": "Van Avermaet Greg",
+            "pais": "Bélgica",
+            "distancia": 179.5,
+            "desnivel": 1843,
+            "velocidadMedia": 39.01
+        },
+        {
+            "etapa": 4,
+            "nombre": "Cort Magnus",
+            "pais": "Dinamarca",
+            "distancia": 117.5,
+            "desnivel": 2652,
+            "velocidadMedia": 39.7
+        },
+        {
+            "etapa": 5,
+            "nombre": "López Miguel Ángel",
+            "pais": "Colombia",
+            "distancia": 152.0,
+            "desnivel": 1927,
+            "velocidadMedia": 40.72
+        },
+        {
+            "etapa": 6,
+            "nombre": null,
+            "pais": null,
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 40.0482
+        }
+    ]
+}

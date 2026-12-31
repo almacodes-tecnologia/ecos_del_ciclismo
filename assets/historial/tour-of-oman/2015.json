@@ -1,0 +1,146 @@
+{
+    "idCarrera": "tour-of-oman",
+    "anio": 2015,
+    "distancia": 855.5,
+    "desnivel": 0,
+    "tiempo": "21h 09' 31\"",
+    "ciclistasInscritos": 144,
+    "ciclistasFinalizados": 134,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Valls Rafael",
+            "pais": "España",
+            "equipo": "Lampre - Merida",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "van Garderen Tejay",
+            "pais": "Estados Unidos",
+            "equipo": "BMC Racing Team",
+            "ventaja": "+ 9 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Valverde Alejandro",
+            "pais": "España",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 19 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Majka Rafał",
+            "pais": "Polonia",
+            "equipo": "Tinkoff - Saxo",
+            "ventaja": "+ 32 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Janse van Rensburg Jacques",
+            "pais": "Sudáfrica",
+            "equipo": "MTN - Qhubeka",
+            "ventaja": "+ 1 min 4 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Meintjes Louis",
+            "pais": "Sudáfrica",
+            "equipo": "MTN - Qhubeka",
+            "ventaja": "+ 1 min 8 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Fuglsang Jakob",
+            "pais": "Dinamarca",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 1 min 10 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Hermans Ben",
+            "pais": "Bélgica",
+            "equipo": "BMC Racing Team",
+            "ventaja": "+ 1 min 15 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Arredondo Julián David",
+            "pais": "Colombia",
+            "equipo": "Trek Factory Racing ",
+            "ventaja": "+ 1 min 25 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Konrad Patrick",
+            "pais": "Austria",
+            "equipo": "Bora - Argon 18",
+            "ventaja": "+ 1 min 36 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Guardini Andrea",
+        "pais": "Italia",
+        "equipo": "Astana Pro Team"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Meintjes Louis",
+        "pais": "Sudáfrica",
+        "equipo": "MTN - Qhubeka"
+    },
+    "ganadorEquipos": {
+        "nombre": " BMC Racing Team",
+        "pais": "Estados Unidos"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Guardini Andrea",
+            "pais": "Italia",
+            "distancia": 161.0,
+            "desnivel": 0,
+            "velocidadMedia": 42.81
+        },
+        {
+            "etapa": 2,
+            "nombre": "Cancellara Fabian",
+            "pais": "Suiza",
+            "distancia": 195.5,
+            "desnivel": 0,
+            "velocidadMedia": 42.38
+        },
+        {
+            "etapa": 3,
+            "nombre": "Kristoff Alexander",
+            "pais": "Noruega",
+            "distancia": 158.5,
+            "desnivel": 0,
+            "velocidadMedia": 40.18
+        },
+        {
+            "etapa": 4,
+            "nombre": "Valls Rafael",
+            "pais": "España",
+            "distancia": 189.0,
+            "desnivel": 0,
+            "velocidadMedia": 32.7
+        },
+        {
+            "etapa": 5,
+            "nombre": null,
+            "pais": null,
+            "distancia": 151.5,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 6,
+            "nombre": "Brändle Matthias",
+            "pais": "Austria",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 46.7361
+        }
+    ]
+}

@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2015,
+    "distancia": 1356.6,
+    "desnivel": 1400,
+    "tiempo": "34h 52' 52\"",
+    "ciclistasInscritos": 121,
+    "ciclistasFinalizados": 98,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "equipo": "MTN - Qhubeka",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Poels Wout",
+            "pais": "Países Bajos",
+            "equipo": "Team Sky",
+            "ventaja": "+ 13 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Doull Owain",
+            "pais": "Reino Unido",
+            "equipo": "Team Wiggins ",
+            "ventaja": "+ 42 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Guldhammer Rasmus",
+            "pais": "Dinamarca",
+            "equipo": "Cult Energy Pro Cycling",
+            "ventaja": "+ 43 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Štybar Zdeněk",
+            "pais": "República Checa",
+            "equipo": "Etixx - Quick Step",
+            "ventaja": "+ 51 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Fernández Rubén",
+            "pais": "España",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 51 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Kruijswijk Steven",
+            "pais": "Países Bajos",
+            "equipo": "Team LottoNL-Jumbo",
+            "ventaja": "+ 51 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "van Baarle Dylan",
+            "pais": "Países Bajos",
+            "equipo": "Team Cannondale - Garmin ",
+            "ventaja": "+ 53 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Sørensen Chris Anker",
+            "pais": "Dinamarca",
+            "equipo": "Tinkoff - Saxo",
+            "ventaja": "+ 59 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Meurisse Xandro",
+            "pais": "Bélgica",
+            "equipo": "An Post - Chain Reaction",
+            "ventaja": "+ 1 min 2 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Doull Owain",
+        "pais": "Reino Unido",
+        "equipo": "Team Wiggins "
+    },
+    "ganadorMontana": {
+        "nombre": "Williams Peter",
+        "pais": "Reino Unido",
+        "equipo": "One Pro Cycling"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Team Cannondale - Garmin ",
+        "pais": "Estados Unidos"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Viviani Elia",
+            "pais": "Italia",
+            "distancia": 177.7,
+            "desnivel": 0,
+            "velocidadMedia": 40.01
+        },
+        {
+            "etapa": 2,
+            "nombre": "Vakoč Petr",
+            "pais": "República Checa",
+            "distancia": 159.3,
+            "desnivel": 0,
+            "velocidadMedia": 39.44
+        },
+        {
+            "etapa": 3,
+            "nombre": "Viviani Elia",
+            "pais": "Italia",
+            "distancia": 216.0,
+            "desnivel": 0,
+            "velocidadMedia": 42.04
+        },
+        {
+            "etapa": 4,
+            "nombre": "Gaviria Fernando",
+            "pais": "Colombia",
+            "distancia": 217.4,
+            "desnivel": 0,
+            "velocidadMedia": 41.66
+        },
+        {
+            "etapa": 5,
+            "nombre": "Poels Wout",
+            "pais": "Países Bajos",
+            "distancia": 166.4,
+            "desnivel": 1400,
+            "velocidadMedia": 39.56
+        },
+        {
+            "etapa": 6,
+            "nombre": "Trentin Matteo",
+            "pais": "Italia",
+            "distancia": 192.7,
+            "desnivel": 0,
+            "velocidadMedia": 40.5
+        },
+        {
+            "etapa": 7,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 227.1,
+            "desnivel": 0,
+            "velocidadMedia": 43.3
+        },
+        {
+            "etapa": 8,
+            "nombre": "Viviani Elia",
+            "pais": "Italia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 41.373
+        }
+    ]
+}

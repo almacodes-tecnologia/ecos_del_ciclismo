@@ -1,0 +1,146 @@
+{
+    "idCarrera": "tour-of-oman",
+    "anio": 2013,
+    "distancia": 794.5,
+    "desnivel": 1200,
+    "tiempo": "23h 28' 33\"",
+    "ciclistasInscritos": 142,
+    "ciclistasFinalizados": 137,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Froome Chris",
+            "pais": "Reino Unido",
+            "equipo": "Sky Procycling",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Contador Alberto",
+            "pais": "España",
+            "equipo": "Team Saxo - Tinkoff",
+            "ventaja": "+ 27 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Evans Cadel",
+            "pais": "Australia",
+            "equipo": "BMC Racing Team",
+            "ventaja": "+ 39 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Rodríguez Joaquim",
+            "pais": "España",
+            "equipo": "Team Katusha ",
+            "ventaja": "+ 50 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Nocentini Rinaldo",
+            "pais": "Italia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 1 min 13 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Tschopp Johann",
+            "pais": "Suiza",
+            "equipo": "IAM Cycling",
+            "ventaja": "+ 1 min 13 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Nibali Vincenzo",
+            "pais": "Italia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 1 min 19 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Elissonde Kenny",
+            "pais": "Francia",
+            "equipo": "FDJ",
+            "ventaja": "+ 1 min 34 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 1 min 44 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Bouet Maxime",
+            "pais": "Francia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 1 min 57 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Froome Chris",
+        "pais": "Reino Unido",
+        "equipo": "Sky Procycling"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Elissonde Kenny",
+        "pais": "Francia",
+        "equipo": "FDJ"
+    },
+    "ganadorEquipos": {
+        "nombre": " BMC Racing Team",
+        "pais": "Estados Unidos"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Kittel Marcel",
+            "pais": "Alemania",
+            "distancia": 162.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.68
+        },
+        {
+            "etapa": 2,
+            "nombre": "Sagan Peter",
+            "pais": "Eslovaquia",
+            "distancia": 146.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.32
+        },
+        {
+            "etapa": 3,
+            "nombre": "Sagan Peter",
+            "pais": "Eslovaquia",
+            "distancia": 190.0,
+            "desnivel": 0,
+            "velocidadMedia": 37.2
+        },
+        {
+            "etapa": 4,
+            "nombre": "Rodríguez Joaquim",
+            "pais": "España",
+            "distancia": 152.5,
+            "desnivel": 0,
+            "velocidadMedia": 42.6
+        },
+        {
+            "etapa": 5,
+            "nombre": "Froome Chris",
+            "pais": "Reino Unido",
+            "distancia": 144.0,
+            "desnivel": 1200,
+            "velocidadMedia": 41.28
+        },
+        {
+            "etapa": 6,
+            "nombre": "Bouhanni Nacer",
+            "pais": "Francia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.9692
+        }
+    ]
+}

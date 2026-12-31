@@ -1,0 +1,146 @@
+{
+    "idCarrera": "tour-of-oman",
+    "anio": 2022,
+    "distancia": 888.0,
+    "desnivel": 8019,
+    "tiempo": "22h 35' 43\"",
+    "ciclistasInscritos": 102,
+    "ciclistasFinalizados": 87,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Hirt Jan",
+            "pais": "República Checa",
+            "equipo": "Intermarché - Wanty - Gobert Matériaux",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Masnada Fausto",
+            "pais": "Italia",
+            "equipo": "Quick-Step Alpha Vinyl Team",
+            "ventaja": "+ 1 min 0 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Costa Rui",
+            "pais": "Portugal",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 1 min 16 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Gesbert Élie",
+            "pais": "Francia",
+            "equipo": "Team Arkéa Samsic",
+            "ventaja": "+ 1 min 18 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Charmig Anthon",
+            "pais": "Dinamarca",
+            "equipo": "Uno-X Pro Cycling Team",
+            "ventaja": "+ 1 min 18 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Vauquelin Kévin",
+            "pais": "Francia",
+            "equipo": "Team Arkéa Samsic",
+            "ventaja": "+ 1 min 38 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Colleoni Kevin",
+            "pais": "Italia",
+            "equipo": "Team BikeExchange - Jayco",
+            "ventaja": "+ 1 min 50 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Taaramäe Rein",
+            "pais": "Estonia",
+            "equipo": "Intermarché - Wanty - Gobert Matériaux",
+            "ventaja": "+ 1 min 51 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Vandenabeele Henri",
+            "pais": "Bélgica",
+            "equipo": "Team DSM",
+            "ventaja": "+ 1 min 54 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Schmid Mauro",
+            "pais": "Suiza",
+            "equipo": "Quick-Step Alpha Vinyl Team",
+            "ventaja": "+ 2 min 1 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Gaviria Fernando",
+        "pais": "Colombia",
+        "equipo": "UAE Team Emirates"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Charmig Anthon",
+        "pais": "Dinamarca",
+        "equipo": "Uno-X Pro Cycling Team"
+    },
+    "ganadorEquipos": {
+        "nombre": " Team Arkéa Samsic",
+        "pais": "Francia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Gaviria Fernando",
+            "pais": "Colombia",
+            "distancia": 138.0,
+            "desnivel": 684,
+            "velocidadMedia": 42.016
+        },
+        {
+            "etapa": 2,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 167.5,
+            "desnivel": 179,
+            "velocidadMedia": 40.117
+        },
+        {
+            "etapa": 3,
+            "nombre": "Charmig Anthon",
+            "pais": "Dinamarca",
+            "distancia": 180.0,
+            "desnivel": 1918,
+            "velocidadMedia": 41.618
+        },
+        {
+            "etapa": 4,
+            "nombre": "Masnada Fausto",
+            "pais": "Italia",
+            "distancia": 119.5,
+            "desnivel": 2174,
+            "velocidadMedia": 39.421
+        },
+        {
+            "etapa": 5,
+            "nombre": "Hirt Jan",
+            "pais": "República Checa",
+            "distancia": 150.5,
+            "desnivel": 1967,
+            "velocidadMedia": 41.873
+        },
+        {
+            "etapa": 6,
+            "nombre": "Gaviria Fernando",
+            "pais": "Colombia",
+            "distancia": 132.5,
+            "desnivel": 1097,
+            "velocidadMedia": 31.766
+        }
+    ]
+}

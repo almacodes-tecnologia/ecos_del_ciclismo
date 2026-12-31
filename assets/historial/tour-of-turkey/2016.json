@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2016,
+    "distancia": 1064.0,
+    "desnivel": 2400,
+    "tiempo": "32h 31' 35\"",
+    "ciclistasInscritos": 123,
+    "ciclistasFinalizados": 90,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Gonçalves José",
+            "pais": "Portugal",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Arroyo David",
+            "pais": "España",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "+ 18 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Stalnov Nikita",
+            "pais": "Kazajistán",
+            "equipo": "Astana City",
+            "ventaja": "+ 56 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Mas Lluís",
+            "pais": "España",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "+ 2 min 13 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Hansen Adam",
+            "pais": "Australia",
+            "equipo": "Lotto Soudal",
+            "ventaja": "+ 4 min 46 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Henderson Gregory",
+            "pais": "Nueva Zelanda",
+            "equipo": "Lotto Soudal",
+            "ventaja": "+ 6 min 46 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Broeckx Stig",
+            "pais": "Bélgica",
+            "equipo": "Lotto Soudal",
+            "ventaja": "+ 9 min 22 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Dockx Gert",
+            "pais": "Bélgica",
+            "equipo": "Lotto Soudal",
+            "ventaja": "+ 12 min 46 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Rosón Jaime",
+            "pais": "España",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "+ 12 min 58 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Finetto Mauro",
+            "pais": "Italia",
+            "equipo": "Unieuro Wilier",
+            "ventaja": "+ 13 min 8 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Belletti Manuel",
+        "pais": "Italia",
+        "equipo": "Wilier - Southeast"
+    },
+    "ganadorMontana": {
+        "nombre": "Niemiec Przemysław",
+        "pais": "Polonia",
+        "equipo": "Lampre - Merida"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Caja Rural - Seguros RGA",
+        "pais": "España"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Niemiec Przemysław",
+            "pais": "Polonia",
+            "distancia": 129.2,
+            "desnivel": 0,
+            "velocidadMedia": 40.74
+        },
+        {
+            "etapa": 2,
+            "nombre": "Bilbao Pello",
+            "pais": "España",
+            "distancia": 154.1,
+            "desnivel": 2400,
+            "velocidadMedia": 35.72
+        },
+        {
+            "etapa": 3,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 158.9,
+            "desnivel": 0,
+            "velocidadMedia": 41.72
+        },
+        {
+            "etapa": 4,
+            "nombre": "Modolo Sacha",
+            "pais": "Italia",
+            "distancia": 187.0,
+            "desnivel": 0,
+            "velocidadMedia": 42.11
+        },
+        {
+            "etapa": 5,
+            "nombre": "Mareczko Jakub",
+            "pais": "Italia",
+            "distancia": 189.3,
+            "desnivel": 0,
+            "velocidadMedia": 43.61
+        },
+        {
+            "etapa": 6,
+            "nombre": "Rosón Jaime",
+            "pais": "España",
+            "distancia": 116.9,
+            "desnivel": 0,
+            "velocidadMedia": 34.68
+        },
+        {
+            "etapa": 7,
+            "nombre": "Modolo Sacha",
+            "pais": "Italia",
+            "distancia": 128.6,
+            "desnivel": 0,
+            "velocidadMedia": 39.52
+        },
+        {
+            "etapa": 8,
+            "nombre": "Mareczko Jakub",
+            "pais": "Italia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.9117
+        }
+    ]
+}

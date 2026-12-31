@@ -1,0 +1,170 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2011,
+    "distancia": 1255.3,
+    "desnivel": 0,
+    "tiempo": "26h 57' 35\"",
+    "ciclistasInscritos": 95,
+    "ciclistasFinalizados": 79,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Boom Lars",
+            "pais": "Países Bajos",
+            "equipo": "Rabobank Cycling Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Cummings Steve",
+            "pais": "Reino Unido",
+            "equipo": "Sky Procycling",
+            "ventaja": "+ 36 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Bárta Jan",
+            "pais": "República Checa",
+            "equipo": "Team NetApp",
+            "ventaja": "+ 55 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Gerdemann Linus",
+            "pais": "Alemania",
+            "equipo": "Leopard Trek",
+            "ventaja": "+ 57 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Tiernan-Locke Jonathan",
+            "pais": "Reino Unido",
+            "equipo": "Rapha Condor Sharp",
+            "ventaja": "+ 1 min 3 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Camaño Iker",
+            "pais": "España",
+            "equipo": "Endura Racing",
+            "ventaja": "+ 1 min 7 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Wallays Jelle",
+            "pais": "Bélgica",
+            "equipo": "Topsport Vlaanderen - Mercator",
+            "ventaja": "+ 1 min 12 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Posthuma Joost",
+            "pais": "Países Bajos",
+            "equipo": "Leopard Trek",
+            "ventaja": "+ 1 min 13 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "König Leopold",
+            "pais": "República Checa",
+            "equipo": "Team NetApp",
+            "ventaja": "+ 1 min 19 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Lloyd Daniel",
+            "pais": "Reino Unido",
+            "equipo": "Team Garmin - Cervélo",
+            "ventaja": "+ 1 min 25 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Thomas Geraint",
+        "pais": "Reino Unido",
+        "equipo": "Sky Procycling"
+    },
+    "ganadorMontana": {
+        "nombre": "Tiernan-Locke Jonathan",
+        "pais": "Reino Unido",
+        "equipo": "Rapha Condor Sharp"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Sky Procycling",
+        "pais": "Reino Unido"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 170.3,
+            "desnivel": 0,
+            "velocidadMedia": 36.35
+        },
+        {
+            "etapa": 2,
+            "nombre": null,
+            "pais": null,
+            "distancia": 137.7,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 3,
+            "nombre": "Boom Lars",
+            "pais": "Países Bajos",
+            "distancia": 140.0,
+            "desnivel": 0,
+            "velocidadMedia": 41.237
+        },
+        {
+            "etapa": 4,
+            "nombre": "Hushovd Thor",
+            "pais": "Noruega",
+            "distancia": 183.7,
+            "desnivel": 0,
+            "velocidadMedia": 40.093
+        },
+        {
+            "etapa": 5,
+            "nombre": "Renshaw Mark",
+            "pais": "Australia",
+            "distancia": 180.3,
+            "desnivel": 0,
+            "velocidadMedia": 41.99
+        },
+        {
+            "etapa": 6,
+            "nombre": "Boom Lars",
+            "pais": "Países Bajos",
+            "distancia": 146.0,
+            "desnivel": 0,
+            "velocidadMedia": 44.01
+        },
+        {
+            "etapa": 7,
+            "nombre": "Bagdonas Gediminas",
+            "pais": "Lituania",
+            "distancia": 199.7,
+            "desnivel": 0,
+            "velocidadMedia": 43.84
+        },
+        {
+            "etapa": 8,
+            "nombre": "Dowsett Alex",
+            "pais": "Reino Unido",
+            "distancia": 8.8,
+            "desnivel": 0,
+            "velocidadMedia": 51.6
+        },
+        {
+            "etapa": 8,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 88.8,
+            "desnivel": 0,
+            "velocidadMedia": 44.692
+        }
+    ]
+}

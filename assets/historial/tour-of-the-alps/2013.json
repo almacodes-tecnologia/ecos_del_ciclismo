@@ -1,0 +1,138 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2013,
+    "distancia": 543.5,
+    "desnivel": 7789,
+    "tiempo": "17h 49' 11\"",
+    "ciclistasInscritos": 140,
+    "ciclistasFinalizados": 108,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Nibali Vincenzo",
+            "pais": "Italia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Santambrogio Mauro",
+            "pais": "Italia",
+            "equipo": "Vini Fantini",
+            "ventaja": "+ 21 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Bouet Maxime",
+            "pais": "Francia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 55 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Aru Fabio",
+            "pais": "Italia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 1 min 16 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Wiggins Bradley",
+            "pais": "Reino Unido",
+            "equipo": "Sky Procycling",
+            "ventaja": "+ 1 min 40 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Niemiec Przemysław",
+            "pais": "Polonia",
+            "equipo": "Lampre - Merida",
+            "ventaja": "+ 1 min 45 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Pirazzi Stefano",
+            "pais": "Italia",
+            "equipo": "Bardiani Valvole - CSF Inox ",
+            "ventaja": "+ 2 min 15 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Evans Cadel",
+            "pais": "Australia",
+            "equipo": "BMC Racing Team",
+            "ventaja": "+ 2 min 18 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Locatelli Stefano",
+            "pais": "Italia",
+            "equipo": "Bardiani Valvole - CSF Inox ",
+            "ventaja": "+ 3 min 5 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Rolland Pierre",
+            "pais": "Francia",
+            "equipo": "Team Europcar",
+            "ventaja": "+ 3 min 22 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Nibali Vincenzo",
+        "pais": "Italia",
+        "equipo": "Astana Pro Team"
+    },
+    "ganadorJovenes": {
+        "nombre": "Aru Fabio",
+        "pais": "Italia",
+        "equipo": "Astana Pro Team"
+    },
+    "ganadorEquipos": {
+        "nombre": " Astana Pro Team",
+        "pais": "Kazajistán"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Bouet Maxime",
+            "pais": "Francia",
+            "distancia": 128.5,
+            "desnivel": 1130,
+            "velocidadMedia": 45.63
+        },
+        {
+            "etapa": 1,
+            "nombre": "Kennaugh Peter",
+            "pais": "Reino Unido",
+            "distancia": 14.1,
+            "desnivel": 68,
+            "velocidadMedia": 55.17
+        },
+        {
+            "etapa": 2,
+            "nombre": "Siutsou Kanstantsin",
+            "pais": "Bielorrusia",
+            "distancia": 224.8,
+            "desnivel": 3709,
+            "velocidadMedia": 38.75
+        },
+        {
+            "etapa": 3,
+            "nombre": "Santaromita Ivan",
+            "pais": "Italia",
+            "distancia": 176.1,
+            "desnivel": 2882,
+            "velocidadMedia": 39.66
+        },
+        {
+            "etapa": 4,
+            "nombre": "Nibali Vincenzo",
+            "pais": "Italia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.8516
+        }
+    ]
+}

@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2026,
+    "distancia": 1131.2,
+    "desnivel": 14517,
+    "tiempo": "26h 34' 19\"",
+    "ciclistasInscritos": 158,
+    "ciclistasFinalizados": 142,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Berwick Sebastian",
+            "pais": "Australia",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Sosa Iván Ramiro",
+            "pais": "Colombia",
+            "equipo": "Equipo Kern Pharma",
+            "ventaja": "+ 5 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Bonneu Kamiel",
+            "pais": "Bélgica",
+            "equipo": "Solution Tech NIPPO Rali",
+            "ventaja": "+ 59 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Jegat Jordan",
+            "pais": "Francia",
+            "equipo": "TotalEnergies",
+            "ventaja": "+ 1 min 5 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Breuillard Nicolas",
+            "pais": "Francia",
+            "equipo": "TotalEnergies",
+            "ventaja": "+ 1 min 14 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Fancellu Alessandro",
+            "pais": "Italia",
+            "equipo": "MBH Bank CSB Telecom Fort",
+            "ventaja": "+ 1 min 20 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Bizkarra Mikel",
+            "pais": "España",
+            "equipo": "Euskaltel - Euskadi",
+            "ventaja": "+ 1 min 47 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Mulubrhan Henok",
+            "pais": "Eritrea",
+            "equipo": "XDS Astana Team",
+            "ventaja": "+ 1 min 53 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Ruiz Ibon",
+            "pais": "España",
+            "equipo": "Equipo Kern Pharma",
+            "ventaja": "+ 2 min 17 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Parra José Félix",
+            "pais": "España",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "+ 2 min 37 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Crabbe Tom",
+        "pais": "Bélgica",
+        "equipo": "Team Flanders - Baloise"
+    },
+    "ganadorMontana": {
+        "nombre": "Berwick Sebastian",
+        "pais": "Australia",
+        "equipo": "Caja Rural - Seguros RGA"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " XDS Astana Team",
+        "pais": "Kazajistán"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Crabbe Tom",
+            "pais": "Bélgica",
+            "distancia": 148.7,
+            "desnivel": 1342,
+            "velocidadMedia": 43.746
+        },
+        {
+            "etapa": 2,
+            "nombre": "Crabbe Tom",
+            "pais": "Bélgica",
+            "distancia": 152.8,
+            "desnivel": 1962,
+            "velocidadMedia": 42.536
+        },
+        {
+            "etapa": 3,
+            "nombre": "Sosa Iván Ramiro",
+            "pais": "Colombia",
+            "distancia": 132.7,
+            "desnivel": 3172,
+            "velocidadMedia": 36.122
+        },
+        {
+            "etapa": 4,
+            "nombre": "Aniołkowski Stanisław",
+            "pais": "Polonia",
+            "distancia": 130.4,
+            "desnivel": 1637,
+            "velocidadMedia": 45.269
+        },
+        {
+            "etapa": 5,
+            "nombre": "van Uden Casper",
+            "pais": "Países Bajos",
+            "distancia": 180.7,
+            "desnivel": 2587,
+            "velocidadMedia": 44.046
+        },
+        {
+            "etapa": 6,
+            "nombre": "Bagatin Christian",
+            "pais": "Italia",
+            "distancia": 127.9,
+            "desnivel": 2372,
+            "velocidadMedia": 37.766
+        },
+        {
+            "etapa": 7,
+            "nombre": "Ballerini Davide",
+            "pais": "Italia",
+            "distancia": 152.8,
+            "desnivel": 579,
+            "velocidadMedia": 45.913
+        },
+        {
+            "etapa": 8,
+            "nombre": "Crabbe Tom",
+            "pais": "Bélgica",
+            "distancia": 105.2,
+            "desnivel": 866,
+            "velocidadMedia": 47.97
+        }
+    ]
+}

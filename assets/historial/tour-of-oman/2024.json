@@ -1,0 +1,138 @@
+{
+    "idCarrera": "tour-of-oman",
+    "anio": 2024,
+    "distancia": 603.9,
+    "desnivel": 6014,
+    "tiempo": "14h 22' 30\"",
+    "ciclistasInscritos": 117,
+    "ciclistasFinalizados": 112,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Yates Adam",
+            "pais": "Reino Unido",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Hirt Jan",
+            "pais": "República Checa",
+            "equipo": "Soudal Quick-Step",
+            "ventaja": "+ 19 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Fisher-Black Finn",
+            "pais": "Nueva Zelanda",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 39 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Ulissi Diego",
+            "pais": "Italia",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 44 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Rodríguez Cristián",
+            "pais": "España",
+            "equipo": "Arkéa - B&B Hotels",
+            "ventaja": "+ 54 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Barguil Warren",
+            "pais": "Francia",
+            "equipo": "Team dsm-firmenich PostNL",
+            "ventaja": "+ 1 min 15 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Vansevenant Mauri",
+            "pais": "Bélgica",
+            "equipo": "Soudal Quick-Step",
+            "ventaja": "+ 1 min 16 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Kulset Johannes",
+            "pais": "Noruega",
+            "equipo": "Uno-X Mobility",
+            "ventaja": "+ 1 min 27 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Cobo Iván",
+            "pais": "España",
+            "equipo": "Equipo Kern Pharma",
+            "ventaja": "+ 1 min 30 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Faure Prost Alexy",
+            "pais": "Francia",
+            "equipo": "Intermarché - Wanty",
+            "ventaja": "+ 1 min 33 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Fisher-Black Finn",
+        "pais": "Nueva Zelanda",
+        "equipo": "UAE Team Emirates"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Fisher-Black Finn",
+        "pais": "Nueva Zelanda",
+        "equipo": "UAE Team Emirates"
+    },
+    "ganadorEquipos": {
+        "nombre": " UAE Team Emirates",
+        "pais": null
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Ewan Caleb",
+            "pais": "Australia",
+            "distancia": 181.5,
+            "desnivel": 907,
+            "velocidadMedia": 41.334
+        },
+        {
+            "etapa": 2,
+            "nombre": "Fisher-Black Finn",
+            "pais": "Nueva Zelanda",
+            "distancia": 170.4,
+            "desnivel": 2140,
+            "velocidadMedia": 41.89
+        },
+        {
+            "etapa": 3,
+            "nombre": "Magnier Paul",
+            "pais": "Francia",
+            "distancia": 76.0,
+            "desnivel": 567,
+            "velocidadMedia": 42.261
+        },
+        {
+            "etapa": 4,
+            "nombre": "Capiot Amaury",
+            "pais": "Bélgica",
+            "distancia": 104.0,
+            "desnivel": 1222,
+            "velocidadMedia": 45.354
+        },
+        {
+            "etapa": 5,
+            "nombre": "Yates Adam",
+            "pais": "Reino Unido",
+            "distancia": 72.0,
+            "desnivel": 1178,
+            "velocidadMedia": 39.41
+        }
+    ]
+}

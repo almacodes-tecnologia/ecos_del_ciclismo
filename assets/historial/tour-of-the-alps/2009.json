@@ -1,0 +1,130 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2009,
+    "distancia": 322.8,
+    "desnivel": 0,
+    "tiempo": "13h 17' 50\"",
+    "ciclistasInscritos": 162,
+    "ciclistasFinalizados": 120,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Basso Ivan",
+            "pais": "Italia",
+            "equipo": "Liquigas",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Brajkovič Janez",
+            "pais": "Eslovenia",
+            "equipo": "Astana",
+            "ventaja": "+ 22 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Niemiec Przemysław",
+            "pais": "Polonia",
+            "equipo": "Team Miche - Silver Cross",
+            "ventaja": "+ 33 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Garzelli Stefano",
+            "pais": "Italia",
+            "equipo": "Acqua & Sapone",
+            "ventaja": "+ 55 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "equipo": "CSF Group - Navigare",
+            "ventaja": "+ 1 min 8 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Simoni Gilberto",
+            "pais": "Italia",
+            "equipo": "Serramenti PVC Diquigiovanni-Androni Giocattoli",
+            "ventaja": "+ 1 min 14 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Caruso Giampaolo",
+            "pais": "Italia",
+            "equipo": "Ceramica Flaminia - Bossini Docce",
+            "ventaja": "+ 1 min 18 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Di Luca Danilo",
+            "pais": "Italia",
+            "equipo": "LPR Brakes - Farnese Vini",
+            "ventaja": "+ 1 min 49 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Caucchioli Pietro",
+            "pais": "Italia",
+            "equipo": "Lampre - NGC",
+            "ventaja": "+ 1 min 55 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Rodríguez Jackson",
+            "pais": "Venezuela",
+            "equipo": "Serramenti PVC Diquigiovanni-Androni Giocattoli",
+            "ventaja": "+ 2 min 2 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Caruso Giampaolo",
+        "pais": "Italia",
+        "equipo": "Ceramica Flaminia - Bossini Docce"
+    },
+    "ganadorJovenes": {
+        "nombre": "Rodríguez Jackson",
+        "pais": "Venezuela",
+        "equipo": "Serramenti PVC Diquigiovanni-Androni Giocattoli"
+    },
+    "ganadorEquipos": {
+        "nombre": " Serramenti PVC Diquigiovanni-Androni Giocattoli",
+        "pais": "Venezuela"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Klöden Andreas",
+            "pais": "Alemania",
+            "distancia": 16.3,
+            "desnivel": 0,
+            "velocidadMedia": 53.3
+        },
+        {
+            "etapa": 2,
+            "nombre": "Niemiec Przemysław",
+            "pais": "Polonia",
+            "distancia": 141.0,
+            "desnivel": 0,
+            "velocidadMedia": 36.666
+        },
+        {
+            "etapa": 3,
+            "nombre": "Hunter Robert",
+            "pais": "Sudáfrica",
+            "distancia": 165.5,
+            "desnivel": 0,
+            "velocidadMedia": 39.837
+        },
+        {
+            "etapa": 4,
+            "nombre": "Di Luca Danilo",
+            "pais": "Italia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 40.3802
+        }
+    ]
+}

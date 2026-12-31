@@ -1,0 +1,138 @@
+{
+    "idCarrera": "tour-of-oman",
+    "anio": 2026,
+    "distancia": 856.3,
+    "desnivel": 6323,
+    "tiempo": "19h 33' 16\"",
+    "ciclistasInscritos": 123,
+    "ciclistasFinalizados": 109,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Scaroni Christian",
+            "pais": "Italia",
+            "equipo": "XDS Astana Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Rodríguez Cristián",
+            "pais": "España",
+            "equipo": "XDS Astana Team",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Yates Adam",
+            "pais": "Reino Unido",
+            "equipo": "UAE Team Emirates - XRG",
+            "ventaja": "+ 44 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Schmid Mauro",
+            "pais": "Suiza",
+            "equipo": "Team Jayco AlUla",
+            "ventaja": "+ 44 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Double Paul",
+            "pais": "Reino Unido",
+            "equipo": "Team Jayco AlUla",
+            "ventaja": "+ 44 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Berwick Sebastian",
+            "pais": "Australia",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "+ 45 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Quintana Nairo",
+            "pais": "Colombia",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 52 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Pescador Diego",
+            "pais": "Colombia",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 53 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Tjøtta Martin",
+            "pais": "Noruega",
+            "equipo": "Uno-X Mobility",
+            "ventaja": "+ 1 min 6 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Rouland Louis",
+            "pais": "Francia",
+            "equipo": "Cofidis",
+            "ventaja": "+ 1 min 7 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Scaroni Christian",
+        "pais": "Italia",
+        "equipo": "XDS Astana Team"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Pescador Diego",
+        "pais": "Colombia",
+        "equipo": "Movistar Team"
+    },
+    "ganadorEquipos": {
+        "nombre": " XDS Astana Team",
+        "pais": "Kazajistán"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Molano Juan Sebastián",
+            "pais": "Colombia",
+            "distancia": 170.9,
+            "desnivel": 1694,
+            "velocidadMedia": 38.709
+        },
+        {
+            "etapa": 2,
+            "nombre": "Veistroffer Baptiste",
+            "pais": "Francia",
+            "distancia": 191.4,
+            "desnivel": 1493,
+            "velocidadMedia": 43.712
+        },
+        {
+            "etapa": 3,
+            "nombre": "Schmid Mauro",
+            "pais": "Suiza",
+            "distancia": 191.3,
+            "desnivel": 1606,
+            "velocidadMedia": 45.317
+        },
+        {
+            "etapa": 4,
+            "nombre": "Blikra Erlend",
+            "pais": "Noruega",
+            "distancia": 146.8,
+            "desnivel": 161,
+            "velocidadMedia": 46.595
+        },
+        {
+            "etapa": 5,
+            "nombre": "Scaroni Christian",
+            "pais": "Italia",
+            "distancia": 155.9,
+            "desnivel": 1369,
+            "velocidadMedia": 46.007
+        }
+    ]
+}

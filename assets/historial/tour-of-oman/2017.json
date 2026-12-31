@@ -1,0 +1,146 @@
+{
+    "idCarrera": "tour-of-oman",
+    "anio": 2017,
+    "distancia": 751.0,
+    "desnivel": 7651,
+    "tiempo": "20h 56' 20\"",
+    "ciclistasInscritos": 143,
+    "ciclistasFinalizados": 139,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Hermans Ben",
+            "pais": "Bélgica",
+            "equipo": "BMC Racing Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Costa Rui",
+            "pais": "Portugal",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 22 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Aru Fabio",
+            "pais": "Italia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 35 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Kudus Merhawi",
+            "pais": "Eritrea",
+            "equipo": "Team Dimension Data",
+            "ventaja": "+ 58 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Grmay Tsgabu",
+            "pais": "Etiopía",
+            "equipo": "Bahrain Merida Pro Cycling Team",
+            "ventaja": "+ 1 min 12 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Bardet Romain",
+            "pais": "Francia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 1 min 17 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Frank Mathias",
+            "pais": "Suiza",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 1 min 19 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Morton Lachlan",
+            "pais": "Australia",
+            "equipo": "Team Dimension Data",
+            "ventaja": "+ 1 min 21 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Visconti Giovanni",
+            "pais": "Italia",
+            "equipo": "Bahrain Merida Pro Cycling Team",
+            "ventaja": "+ 1 min 33 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Haas Nathan",
+            "pais": "Australia",
+            "equipo": "Team Dimension Data",
+            "ventaja": "+ 1 min 38 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Kristoff Alexander",
+        "pais": "Noruega",
+        "equipo": "Team Katusha Alpecin"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Kudus Merhawi",
+        "pais": "Eritrea",
+        "equipo": "Team Dimension Data"
+    },
+    "ganadorEquipos": {
+        "nombre": " Team Dimension Data",
+        "pais": "Sudáfrica"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Kristoff Alexander",
+            "pais": "Noruega",
+            "distancia": 176.5,
+            "desnivel": 601,
+            "velocidadMedia": 46.76
+        },
+        {
+            "etapa": 2,
+            "nombre": "Hermans Ben",
+            "pais": "Bélgica",
+            "distancia": 142.0,
+            "desnivel": 1386,
+            "velocidadMedia": 42.43
+        },
+        {
+            "etapa": 3,
+            "nombre": "Kragh Andersen Søren",
+            "pais": "Dinamarca",
+            "distancia": 162.0,
+            "desnivel": 1393,
+            "velocidadMedia": 41.68
+        },
+        {
+            "etapa": 4,
+            "nombre": "Kristoff Alexander",
+            "pais": "Noruega",
+            "distancia": 118.0,
+            "desnivel": 2130,
+            "velocidadMedia": 41.53
+        },
+        {
+            "etapa": 5,
+            "nombre": "Hermans Ben",
+            "pais": "Bélgica",
+            "distancia": 152.5,
+            "desnivel": 2141,
+            "velocidadMedia": 36.78
+        },
+        {
+            "etapa": 6,
+            "nombre": "Kristoff Alexander",
+            "pais": "Noruega",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 42.0836
+        }
+    ]
+}

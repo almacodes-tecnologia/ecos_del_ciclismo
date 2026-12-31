@@ -1,0 +1,138 @@
+{
+    "idCarrera": "alula-tour",
+    "anio": 2024,
+    "distancia": 811.2,
+    "desnivel": 5351,
+    "tiempo": "18h 37' 05\"",
+    "ciclistasInscritos": 124,
+    "ciclistasFinalizados": 114,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Yates Simon",
+            "pais": "Reino Unido",
+            "equipo": "Team Jayco AlUla",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Lecerf Junior",
+            "pais": "Bélgica",
+            "equipo": "Soudal Quick-Step",
+            "ventaja": "+ 3 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Fisher-Black Finn",
+            "pais": "Nueva Zelanda",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 3 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Sobrero Matteo",
+            "pais": "Italia",
+            "equipo": "BORA - hansgrohe",
+            "ventaja": "+ 12 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Brambilla Gianluca",
+            "pais": "Italia",
+            "equipo": "Q36.5 Pro Cycling Team",
+            "ventaja": "+ 18 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Formolo Davide",
+            "pais": "Italia",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 22 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Coquard Bryan",
+            "pais": "Francia",
+            "equipo": "Cofidis",
+            "ventaja": "+ 32 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Pluimers Rick",
+            "pais": "Países Bajos",
+            "equipo": "Tudor Pro Cycling Team",
+            "ventaja": "+ 40 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Romeo Iván",
+            "pais": "España",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 40 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Kudus Merhawi",
+            "pais": "Eritrea",
+            "equipo": "Terengganu Cycling Team",
+            "ventaja": "+ 45 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Merlier Tim",
+        "pais": "Bélgica",
+        "equipo": "Soudal Quick-Step"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Lecerf Junior",
+        "pais": "Bélgica",
+        "equipo": "Soudal Quick-Step"
+    },
+    "ganadorEquipos": {
+        "nombre": " BORA - hansgrohe",
+        "pais": "Alemania"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "van Uden Casper",
+            "pais": "Países Bajos",
+            "distancia": 149.1,
+            "desnivel": 686,
+            "velocidadMedia": 44.974
+        },
+        {
+            "etapa": 2,
+            "nombre": "Wærenskjold Søren",
+            "pais": "Noruega",
+            "distancia": 199.1,
+            "desnivel": 1359,
+            "velocidadMedia": 42.352
+        },
+        {
+            "etapa": 3,
+            "nombre": "Merlier Tim",
+            "pais": "Bélgica",
+            "distancia": 170.6,
+            "desnivel": 953,
+            "velocidadMedia": 42.674
+        },
+        {
+            "etapa": 4,
+            "nombre": "Merlier Tim",
+            "pais": "Bélgica",
+            "distancia": 142.2,
+            "desnivel": 1023,
+            "velocidadMedia": 44.503
+        },
+        {
+            "etapa": 5,
+            "nombre": "Yates Simon",
+            "pais": "Reino Unido",
+            "distancia": 150.2,
+            "desnivel": 1330,
+            "velocidadMedia": 44.043
+        }
+    ]
+}

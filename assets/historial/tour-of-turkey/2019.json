@@ -1,0 +1,146 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2019,
+    "distancia": 821.0,
+    "desnivel": 8186,
+    "tiempo": "24h 53' 58\"",
+    "ciclistasInscritos": 119,
+    "ciclistasFinalizados": 110,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Großschartner Felix",
+            "pais": "Austria",
+            "equipo": "BORA - hansgrohe",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Conti Valerio",
+            "pais": "Italia",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 19 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Kudus Merhawi",
+            "pais": "Eritrea",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 25 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Evenepoel Remco",
+            "pais": "Bélgica",
+            "equipo": "Deceuninck - Quick Step",
+            "ventaja": "+ 53 s"
+        },
+        {
+            "puesto": null,
+            "nombre": "Pinto Edgar",
+            "pais": "Portugal",
+            "equipo": "W52 / FC Porto ",
+            "ventaja": "+ 59 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Polanc Jan",
+            "pais": "Eslovenia",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 1 min 12 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Restrepo Jhonatan",
+            "pais": "Colombia",
+            "equipo": "Manzana Postobon",
+            "ventaja": "+ 1 min 26 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Serrano Gonzalo",
+            "pais": "España",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "+ 1 min 29 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Finetto Mauro",
+            "pais": "Italia",
+            "equipo": "Delko Marseille Provence",
+            "ventaja": "+ 1 min 31 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Murphy Kyle",
+            "pais": "Estados Unidos",
+            "equipo": "Rally UHC Cycling",
+            "ventaja": "+ 1 min 42 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Bennett Sam",
+        "pais": "Irlanda",
+        "equipo": "BORA - hansgrohe"
+    },
+    "ganadorMontana": {
+        "nombre": "Willems Thimo",
+        "pais": "Bélgica",
+        "equipo": "Sport Vlaanderen - Baloise"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Manzana Postobon",
+        "pais": "Colombia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Bennett Sam",
+            "pais": "Irlanda",
+            "distancia": 156.7,
+            "desnivel": 1347,
+            "velocidadMedia": 44.231
+        },
+        {
+            "etapa": 2,
+            "nombre": "Bennett Sam",
+            "pais": "Irlanda",
+            "distancia": 183.3,
+            "desnivel": 2092,
+            "velocidadMedia": 39.028
+        },
+        {
+            "etapa": 3,
+            "nombre": "Jakobsen Fabio",
+            "pais": "Países Bajos",
+            "distancia": 122.6,
+            "desnivel": 1204,
+            "velocidadMedia": 43.22
+        },
+        {
+            "etapa": 4,
+            "nombre": "Ewan Caleb",
+            "pais": "Australia",
+            "distancia": 194.3,
+            "desnivel": 1303,
+            "velocidadMedia": 36.246
+        },
+        {
+            "etapa": 5,
+            "nombre": "Großschartner Felix",
+            "pais": "Austria",
+            "distancia": 164.1,
+            "desnivel": 2240,
+            "velocidadMedia": 38.279
+        },
+        {
+            "etapa": 6,
+            "nombre": "Ewan Caleb",
+            "pais": "Australia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.8894
+        }
+    ]
+}

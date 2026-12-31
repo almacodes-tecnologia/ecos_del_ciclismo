@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2013,
+    "distancia": 1101.8,
+    "desnivel": 0,
+    "tiempo": "29h 13' 13\"",
+    "ciclistasInscritos": 193,
+    "ciclistasFinalizados": 175,
+    "clasificacionGeneral": [
+        {
+            "puesto": null,
+            "nombre": "Sayar Mustafa",
+            "pais": "Turquía",
+            "equipo": "Konya Torku Şekerspor",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 1,
+            "nombre": "Berhane Natnael",
+            "pais": "Eritrea",
+            "equipo": "Team Europcar",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Bagot Yoann",
+            "pais": "Francia",
+            "equipo": "Cofidis, Solutions Crédits",
+            "ventaja": "+ 44 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Méderel Maxime",
+            "pais": "Francia",
+            "equipo": "Sojasun",
+            "ventaja": "+ 57 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Edet Nicolas",
+            "pais": "Francia",
+            "equipo": "Cofidis, Solutions Crédits",
+            "ventaja": "+ 1 min 0 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Meyer Cameron",
+            "pais": "Australia",
+            "equipo": "Orica GreenEDGE",
+            "ventaja": "+ 1 min 2 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Atapuma Darwin",
+            "pais": "Colombia",
+            "equipo": "Team Colombia",
+            "ventaja": "+ 1 min 8 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Guillou Florian",
+            "pais": "Francia",
+            "equipo": "Bretagne - Séché Environnement",
+            "ventaja": "+ 1 min 9 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Petrov Danail Andonov",
+            "pais": "BG",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "+ 1 min 13 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Sutherland Rory",
+            "pais": "Australia",
+            "equipo": "Team Saxo - Tinkoff",
+            "ventaja": "+ 1 min 15 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Greipel André",
+        "pais": "Alemania",
+        "equipo": "Lotto Belisol Team"
+    },
+    "ganadorMontana": {
+        "nombre": "Grechyn Serhiy",
+        "pais": "Ucrania",
+        "equipo": "Konya Torku Şekerspor"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Cofidis, Solutions Crédits",
+        "pais": "Francia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Kittel Marcel",
+            "pais": "Alemania",
+            "distancia": 143.3,
+            "desnivel": 0,
+            "velocidadMedia": 45.58
+        },
+        {
+            "etapa": 2,
+            "nombre": "Kruopis Aidis",
+            "pais": "Lituania",
+            "distancia": 153.0,
+            "desnivel": 0,
+            "velocidadMedia": 45.02
+        },
+        {
+            "etapa": 3,
+            "nombre": "Berhane Natnael",
+            "pais": "Eritrea",
+            "distancia": 152.0,
+            "desnivel": 0,
+            "velocidadMedia": 35.61
+        },
+        {
+            "etapa": 4,
+            "nombre": null,
+            "pais": null,
+            "distancia": 164.0,
+            "desnivel": 0,
+            "velocidadMedia": 44.98
+        },
+        {
+            "etapa": 5,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 183.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.94
+        },
+        {
+            "etapa": 6,
+            "nombre": "Sayar Mustafa",
+            "pais": "Turquía",
+            "distancia": 182.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.98
+        },
+        {
+            "etapa": 7,
+            "nombre": "Kittel Marcel",
+            "pais": "Alemania",
+            "distancia": 124.5,
+            "desnivel": 0,
+            "velocidadMedia": 46.67
+        },
+        {
+            "etapa": 8,
+            "nombre": "Kittel Marcel",
+            "pais": "Alemania",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 20.9174
+        }
+    ]
+}

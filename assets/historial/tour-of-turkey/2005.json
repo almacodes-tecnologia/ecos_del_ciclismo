@@ -1,0 +1,151 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2005,
+    "distancia": 874.0,
+    "desnivel": 0,
+    "tiempo": "25h 33' 42\"",
+    "ciclistasInscritos": 104,
+    "ciclistasFinalizados": 10,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Kirilov Tchanliev Svetoslav",
+            "pais": "BG",
+            "equipo": "",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Prázdnovský Martin",
+            "pais": "Eslovaquia",
+            "equipo": "CK ŽP Šport A.S. Podbrezová",
+            "ventaja": "+ 15 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Gerganov Evgeni",
+            "pais": "BG",
+            "equipo": "",
+            "ventaja": "+ 21 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Mutlu Mert",
+            "pais": "Turquía",
+            "equipo": "",
+            "ventaja": "+ 32 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Remák Zoltán",
+            "pais": "Eslovaquia",
+            "equipo": "CK ŽP Šport A.S. Podbrezová",
+            "ventaja": "+ 38 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Zargari Amir",
+            "pais": "Irán",
+            "equipo": "Paykan",
+            "ventaja": "+ 39 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Barry Tim",
+            "pais": "Irlanda",
+            "equipo": "",
+            "ventaja": "+ 1 min 3 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Chumanov Pavel",
+            "pais": "BG",
+            "equipo": "",
+            "ventaja": "+ 1 min 22 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Küçükbay Kemal",
+            "pais": "Turquía",
+            "equipo": "",
+            "ventaja": "+ 1 min 26 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Dér Zsolt",
+            "pais": "CS",
+            "equipo": "",
+            "ventaja": "+ 1 min 47 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {},
+    "ganadorJovenes": {},
+    "ganadorEquipos": {},
+    "etapas": [
+        {
+            "etapa": null,
+            "nombre": "Tretyakov Sergey",
+            "pais": "Kazajistán",
+            "distancia": 6.0,
+            "desnivel": 0,
+            "velocidadMedia": 45.19
+        },
+        {
+            "etapa": 1,
+            "nombre": "Mutlu Mehmet",
+            "pais": "Turquía",
+            "distancia": 96.0,
+            "desnivel": 0,
+            "velocidadMedia": 43.83
+        },
+        {
+            "etapa": 2,
+            "nombre": "Kirilov Tchanliev Svetoslav",
+            "pais": null,
+            "distancia": 165.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.9
+        },
+        {
+            "etapa": 3,
+            "nombre": "Kirilov Tchanliev Svetoslav",
+            "pais": null,
+            "distancia": 168.0,
+            "desnivel": 0,
+            "velocidadMedia": 35.82
+        },
+        {
+            "etapa": 4,
+            "nombre": "Gerganov Evgeni",
+            "pais": null,
+            "distancia": 135.0,
+            "desnivel": 0,
+            "velocidadMedia": 37.9
+        },
+        {
+            "etapa": 5,
+            "nombre": "Kirilov Tchanliev Svetoslav",
+            "pais": null,
+            "distancia": 189.0,
+            "desnivel": 0,
+            "velocidadMedia": 40.29
+        },
+        {
+            "etapa": 6,
+            "nombre": "Onoshko Oleksandr",
+            "pais": "Ucrania",
+            "distancia": 115.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.51
+        },
+        {
+            "etapa": 7,
+            "nombre": "Alphan M. Berat",
+            "pais": "Turquía",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 51.7573
+        }
+    ]
+}

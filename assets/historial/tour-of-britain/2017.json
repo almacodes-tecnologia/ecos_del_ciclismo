@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2017,
+    "distancia": 1311.8,
+    "desnivel": 9601,
+    "tiempo": "30h 56' 24\"",
+    "ciclistasInscritos": 120,
+    "ciclistasFinalizados": 92,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Boom Lars",
+            "pais": "Países Bajos",
+            "equipo": "Team LottoNL-Jumbo",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "equipo": "Team Dimension Data",
+            "ventaja": "+ 8 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Küng Stefan",
+            "pais": "Suiza",
+            "equipo": "BMC Racing Team",
+            "ventaja": "+ 10 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Campenaerts Victor",
+            "pais": "Bélgica",
+            "equipo": "Team LottoNL-Jumbo",
+            "ventaja": "+ 13 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Kwiatkowski Michał",
+            "pais": "Polonia",
+            "equipo": "Team Sky",
+            "ventaja": "+ 18 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "van Emden Jos",
+            "pais": "Países Bajos",
+            "equipo": "Team LottoNL-Jumbo",
+            "ventaja": "+ 18 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Thomas Geraint",
+            "pais": "Reino Unido",
+            "equipo": "Team Sky",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Martin Tony",
+            "pais": "Alemania",
+            "equipo": "Team Katusha Alpecin",
+            "ventaja": "+ 25 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Doull Owain",
+            "pais": "Reino Unido",
+            "equipo": "Team Sky",
+            "ventaja": "+ 33 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Mullen Ryan",
+            "pais": "Irlanda",
+            "equipo": "Cannondale - Drapac Pro Cycling Team",
+            "ventaja": "+ 38 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Kristoff Alexander",
+        "pais": "Noruega",
+        "equipo": "Team Katusha Alpecin"
+    },
+    "ganadorMontana": {
+        "nombre": "Owsian Łukasz",
+        "pais": "Polonia",
+        "equipo": "CCC Sprandi Polkowice "
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Team LottoNL-Jumbo",
+        "pais": "Países Bajos"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Ewan Caleb",
+            "pais": "Australia",
+            "distancia": 190.1,
+            "desnivel": 1784,
+            "velocidadMedia": 41.58
+        },
+        {
+            "etapa": 2,
+            "nombre": "Viviani Elia",
+            "pais": "Italia",
+            "distancia": 211.7,
+            "desnivel": 2015,
+            "velocidadMedia": 40.13
+        },
+        {
+            "etapa": 3,
+            "nombre": "Ewan Caleb",
+            "pais": "Australia",
+            "distancia": 176.9,
+            "desnivel": 780,
+            "velocidadMedia": 43.49
+        },
+        {
+            "etapa": 4,
+            "nombre": "Gaviria Fernando",
+            "pais": "Colombia",
+            "distancia": 164.7,
+            "desnivel": 933,
+            "velocidadMedia": 44.21
+        },
+        {
+            "etapa": 5,
+            "nombre": "Boom Lars",
+            "pais": "Países Bajos",
+            "distancia": 16.2,
+            "desnivel": 76,
+            "velocidadMedia": 51.07
+        },
+        {
+            "etapa": 6,
+            "nombre": "Ewan Caleb",
+            "pais": "Australia",
+            "distancia": 186.9,
+            "desnivel": 817,
+            "velocidadMedia": 44.31
+        },
+        {
+            "etapa": 7,
+            "nombre": "Groenewegen Dylan",
+            "pais": "Países Bajos",
+            "distancia": 185.1,
+            "desnivel": 1810,
+            "velocidadMedia": 41.6
+        },
+        {
+            "etapa": 8,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "distancia": 180.2,
+            "desnivel": 1386,
+            "velocidadMedia": 41.75
+        }
+    ]
+}

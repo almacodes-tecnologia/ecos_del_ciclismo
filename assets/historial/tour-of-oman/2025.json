@@ -1,0 +1,138 @@
+{
+    "idCarrera": "tour-of-oman",
+    "anio": 2025,
+    "distancia": 881.4,
+    "desnivel": 8031,
+    "tiempo": "21h 13' 18\"",
+    "ciclistasInscritos": 122,
+    "ciclistasFinalizados": 110,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Yates Adam",
+            "pais": "Reino Unido",
+            "equipo": "UAE Team Emirates - XRG",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Paret-Peintre Valentin",
+            "pais": "Francia",
+            "equipo": "Soudal Quick-Step",
+            "ventaja": "+ 6 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Gaudu David",
+            "pais": "Francia",
+            "equipo": "Groupama - FDJ",
+            "ventaja": "+ 39 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Howson Damien",
+            "pais": "Australia",
+            "equipo": "Q36.5 Pro Cycling Team",
+            "ventaja": "+ 1 min 7 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Uijtdebroeks Cian",
+            "pais": "Bélgica",
+            "equipo": "Team Visma | Lease a Bike",
+            "ventaja": "+ 1 min 16 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Harper Chris",
+            "pais": "Australia",
+            "equipo": "Team Jayco AlUla",
+            "ventaja": "+ 1 min 22 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Poels Wout",
+            "pais": "Países Bajos",
+            "equipo": "XDS Astana Team",
+            "ventaja": "+ 1 min 23 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Svestad-Bårdseng Embret",
+            "pais": "Noruega",
+            "equipo": "Arkéa - B&B Hotels",
+            "ventaja": "+ 1 min 27 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Brenner Marco",
+            "pais": "Alemania",
+            "equipo": "Tudor Pro Cycling Team",
+            "ventaja": "+ 1 min 37 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Dalby Simon",
+            "pais": "Dinamarca",
+            "equipo": "Uno-X Mobility",
+            "ventaja": "+ 2 min 5 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Paret-Peintre Valentin",
+        "pais": "Francia",
+        "equipo": "Soudal Quick-Step"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Paret-Peintre Valentin",
+        "pais": "Francia",
+        "equipo": "Soudal Quick-Step"
+    },
+    "ganadorEquipos": {
+        "nombre": " Q36.5 Pro Cycling Team",
+        "pais": "Suiza"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Kooij Olav",
+            "pais": "Países Bajos",
+            "distancia": 177.7,
+            "desnivel": 1779,
+            "velocidadMedia": 39.885
+        },
+        {
+            "etapa": 2,
+            "nombre": "Vervaeke Louis",
+            "pais": "Bélgica",
+            "distancia": 202.9,
+            "desnivel": 1801,
+            "velocidadMedia": 42.701
+        },
+        {
+            "etapa": 3,
+            "nombre": "Gaudu David",
+            "pais": "Francia",
+            "distancia": 180.8,
+            "desnivel": 1838,
+            "velocidadMedia": 42.347
+        },
+        {
+            "etapa": 4,
+            "nombre": "Kooij Olav",
+            "pais": "Países Bajos",
+            "distancia": 181.5,
+            "desnivel": 907,
+            "velocidadMedia": 40.098
+        },
+        {
+            "etapa": 5,
+            "nombre": "Paret-Peintre Valentin",
+            "pais": "Francia",
+            "distancia": 138.5,
+            "desnivel": 1706,
+            "velocidadMedia": 43.001
+        }
+    ]
+}

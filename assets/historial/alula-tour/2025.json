@@ -1,0 +1,138 @@
+{
+    "idCarrera": "alula-tour",
+    "anio": 2025,
+    "distancia": 764.4,
+    "desnivel": 5907,
+    "tiempo": "17h 26' 25\"",
+    "ciclistasInscritos": 118,
+    "ciclistasFinalizados": 106,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Pidcock Tom",
+            "pais": "Reino Unido",
+            "equipo": "Q36.5 Pro Cycling Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Dversnes Lavik Fredrik",
+            "pais": "Noruega",
+            "equipo": "Uno-X Mobility",
+            "ventaja": "+ 1 min 9 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Kulset Johannes",
+            "pais": "Noruega",
+            "equipo": "Uno-X Mobility",
+            "ventaja": "+ 1 min 12 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Holter Ådne",
+            "pais": "Noruega",
+            "equipo": "Uno-X Mobility",
+            "ventaja": "+ 1 min 22 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Kepplinger Rainer",
+            "pais": "Austria",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 1 min 23 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Hatherly Alan",
+            "pais": "Sudáfrica",
+            "equipo": "Team Jayco AlUla",
+            "ventaja": "+ 1 min 26 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "van den Broek Frank",
+            "pais": "Países Bajos",
+            "equipo": "Team Picnic PostNL",
+            "ventaja": "+ 1 min 26 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Fancellu Alessandro",
+            "pais": "Italia",
+            "equipo": "JCL Team UKYO",
+            "ventaja": "+ 1 min 39 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Uriarte Diego",
+            "pais": "España",
+            "equipo": "Equipo Kern Pharma",
+            "ventaja": "+ 1 min 51 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Jegat Jordan",
+            "pais": "Francia",
+            "equipo": "TotalEnergies",
+            "ventaja": "+ 1 min 58 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Pidcock Tom",
+        "pais": "Reino Unido",
+        "equipo": "Q36.5 Pro Cycling Team"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Kulset Johannes",
+        "pais": "Noruega",
+        "equipo": "Uno-X Mobility"
+    },
+    "ganadorEquipos": {
+        "nombre": " Uno-X Mobility",
+        "pais": "Noruega"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Merlier Tim",
+            "pais": "Bélgica",
+            "distancia": 142.7,
+            "desnivel": 914,
+            "velocidadMedia": 44.98
+        },
+        {
+            "etapa": 2,
+            "nombre": "Pidcock Tom",
+            "pais": "Reino Unido",
+            "distancia": 130.6,
+            "desnivel": 1869,
+            "velocidadMedia": 39.526
+        },
+        {
+            "etapa": 3,
+            "nombre": "Merlier Tim",
+            "pais": "Bélgica",
+            "distancia": 180.6,
+            "desnivel": 974,
+            "velocidadMedia": 42.265
+        },
+        {
+            "etapa": 4,
+            "nombre": "Pidcock Tom",
+            "pais": "Reino Unido",
+            "distancia": 140.9,
+            "desnivel": 1254,
+            "velocidadMedia": 44.549
+        },
+        {
+            "etapa": 5,
+            "nombre": "Moschetti Matteo",
+            "pais": "Italia",
+            "distancia": 169.6,
+            "desnivel": 896,
+            "velocidadMedia": 48.0
+        }
+    ]
+}

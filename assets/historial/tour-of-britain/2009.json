@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2009,
+    "distancia": 1200.9,
+    "desnivel": 0,
+    "tiempo": "28h 06' 24\"",
+    "ciclistasInscritos": 100,
+    "ciclistasFinalizados": 91,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "equipo": "Team Columbia - HTC",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Sutton Chris",
+            "pais": "Australia",
+            "equipo": "Team Garmin - Slipstream",
+            "ventaja": "+ 23 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Reimer Martin",
+            "pais": "Alemania",
+            "equipo": "Cervelo Test Team",
+            "ventaja": "+ 25 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Reus Kai",
+            "pais": "Países Bajos",
+            "equipo": "Rabobank ProTeam",
+            "ventaja": "+ 26 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Downing Russell",
+            "pais": "Reino Unido",
+            "equipo": "CandiTV - Marshalls Pasta",
+            "ventaja": "+ 39 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Thomas Geraint",
+            "pais": "Reino Unido",
+            "equipo": "Barloworld - Bianchi",
+            "ventaja": "+ 43 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Lequatre Geoffroy",
+            "pais": "Francia",
+            "equipo": "Agritubel",
+            "ventaja": "+ 43 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Clarke Simon",
+            "pais": "Australia",
+            "equipo": "ISD - Neri",
+            "ventaja": "+ 47 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Honig Reinier",
+            "pais": "Países Bajos",
+            "equipo": "Vacansoleil",
+            "ventaja": "+ 49 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "House Kristian",
+            "pais": "Reino Unido",
+            "equipo": "Rapha - Condor - Recycling.co.uk",
+            "ventaja": "+ 49 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Boasson Hagen Edvald",
+        "pais": "Noruega",
+        "equipo": "Team Columbia - HTC"
+    },
+    "ganadorMontana": {
+        "nombre": "De Gendt Thomas",
+        "pais": "Bélgica",
+        "equipo": "Topsport Vlaanderen - Mercator"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Rabobank ProTeam",
+        "pais": "Países Bajos"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Sutton Chris",
+            "pais": "Australia",
+            "distancia": 172.6,
+            "desnivel": 0,
+            "velocidadMedia": 41.76
+        },
+        {
+            "etapa": 2,
+            "nombre": "Reus Kai",
+            "pais": "Países Bajos",
+            "distancia": 153.3,
+            "desnivel": 0,
+            "velocidadMedia": 42.09
+        },
+        {
+            "etapa": 3,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "distancia": 153.8,
+            "desnivel": 0,
+            "velocidadMedia": 42.33
+        },
+        {
+            "etapa": 4,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "distancia": 151.3,
+            "desnivel": 0,
+            "velocidadMedia": 41.87
+        },
+        {
+            "etapa": 5,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "distancia": 134.0,
+            "desnivel": 0,
+            "velocidadMedia": 41.03
+        },
+        {
+            "etapa": 6,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "distancia": 183.7,
+            "desnivel": 0,
+            "velocidadMedia": 44.93
+        },
+        {
+            "etapa": 7,
+            "nombre": "Swift Ben",
+            "pais": "Reino Unido",
+            "distancia": 159.7,
+            "desnivel": 0,
+            "velocidadMedia": 41.25
+        },
+        {
+            "etapa": 8,
+            "nombre": "Merlo Michele",
+            "pais": "Italia",
+            "distancia": 92.5,
+            "desnivel": 0,
+            "velocidadMedia": 47.47
+        }
+    ]
+}

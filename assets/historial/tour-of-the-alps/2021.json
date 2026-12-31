@@ -1,0 +1,138 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2021,
+    "distancia": 592.7,
+    "desnivel": 12448,
+    "tiempo": "18h 36' 06\"",
+    "ciclistasInscritos": 143,
+    "ciclistasFinalizados": 116,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Yates Simon",
+            "pais": "Reino Unido",
+            "equipo": "Team BikeExchange",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Bilbao Pello",
+            "pais": "España",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 58 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Vlasov Aleksandr",
+            "pais": "Rusia",
+            "equipo": "Astana - Premier Tech",
+            "ventaja": "+ 1 min 6 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Cepeda Jefferson Alexander",
+            "pais": "Ecuador",
+            "equipo": "Androni Giocattoli - Sidermec",
+            "ventaja": "+ 2 min 25 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Carthy Hugh",
+            "pais": "Reino Unido",
+            "equipo": "EF Education - Nippo",
+            "ventaja": "+ 2 min 37 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Sivakov Pavel",
+            "pais": "Rusia",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 2 min 44 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Quintana Nairo",
+            "pais": "Colombia",
+            "equipo": "Team Arkéa Samsic",
+            "ventaja": "+ 2 min 54 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Guerreiro Ruben",
+            "pais": "Portugal",
+            "equipo": "EF Education - Nippo",
+            "ventaja": "+ 3 min 12 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Bardet Romain",
+            "pais": "Francia",
+            "equipo": "Team DSM",
+            "ventaja": "+ 3 min 12 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Schultz Nick",
+            "pais": "Australia",
+            "equipo": "Team BikeExchange",
+            "ventaja": "+ 3 min 36 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "De Marchi Alessandro",
+        "pais": "Italia",
+        "equipo": "Israel Start-Up Nation"
+    },
+    "ganadorJovenes": {
+        "nombre": "Cepeda Jefferson Alexander",
+        "pais": "Ecuador",
+        "equipo": "Androni Giocattoli - Sidermec"
+    },
+    "ganadorEquipos": {
+        "nombre": " INEOS Grenadiers",
+        "pais": "Reino Unido"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Moscon Gianni",
+            "pais": "Italia",
+            "distancia": 140.6,
+            "desnivel": 1951,
+            "velocidadMedia": 40.287
+        },
+        {
+            "etapa": 2,
+            "nombre": null,
+            "pais": null,
+            "distancia": 121.5,
+            "desnivel": 2922,
+            "velocidadMedia": 36.874
+        },
+        {
+            "etapa": 3,
+            "nombre": "Moscon Gianni",
+            "pais": "Italia",
+            "distancia": 162.0,
+            "desnivel": 2998,
+            "velocidadMedia": 39.768
+        },
+        {
+            "etapa": 4,
+            "nombre": "Bilbao Pello",
+            "pais": "España",
+            "distancia": 168.6,
+            "desnivel": 4577,
+            "velocidadMedia": 36.167
+        },
+        {
+            "etapa": 5,
+            "nombre": "Großschartner Felix",
+            "pais": "Austria",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.3541
+        }
+    ]
+}

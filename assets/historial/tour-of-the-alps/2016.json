@@ -1,0 +1,130 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2016,
+    "distancia": 436.7,
+    "desnivel": 6286,
+    "tiempo": "14h 44' 48\"",
+    "ciclistasInscritos": 142,
+    "ciclistasFinalizados": 84,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Landa Mikel",
+            "pais": "España",
+            "equipo": "Team Sky",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Kangert Tanel",
+            "pais": "Estonia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 2 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Fuglsang Jakob",
+            "pais": "Dinamarca",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 14 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Firsanov Sergei",
+            "pais": "Rusia",
+            "equipo": "Gazprom-RusVelo",
+            "ventaja": "+ 19 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Konrad Patrick",
+            "pais": "Austria",
+            "equipo": "Bora - Argon 18",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Bardet Romain",
+            "pais": "Francia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 28 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Buchmann Emanuel",
+            "pais": "Alemania",
+            "equipo": "Bora - Argon 18",
+            "ventaja": "+ 30 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Peraud Jean-Christophe",
+            "pais": "Francia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 42 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Dupont Hubert",
+            "pais": "Francia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 56 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Landa Mikel",
+        "pais": "España",
+        "equipo": "Team Sky"
+    },
+    "ganadorJovenes": {
+        "nombre": "Bernal Egan",
+        "pais": "Colombia",
+        "equipo": "Androni Giocattoli - Sidermec"
+    },
+    "ganadorEquipos": {
+        "nombre": " AG2R La Mondiale",
+        "pais": "Francia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Fuglsang Jakob",
+            "pais": "Dinamarca",
+            "distancia": 12.1,
+            "desnivel": 107,
+            "velocidadMedia": 53.78
+        },
+        {
+            "etapa": 2,
+            "nombre": "Landa Mikel",
+            "pais": "España",
+            "distancia": 220.0,
+            "desnivel": 2895,
+            "velocidadMedia": 41.48
+        },
+        {
+            "etapa": 3,
+            "nombre": "Kangert Tanel",
+            "pais": "Estonia",
+            "distancia": 204.6,
+            "desnivel": 3284,
+            "velocidadMedia": 40.19
+        },
+        {
+            "etapa": 4,
+            "nombre": "Kangert Tanel",
+            "pais": "Estonia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 40.5137
+        }
+    ]
+}

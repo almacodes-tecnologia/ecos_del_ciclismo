@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2023,
+    "distancia": 1235.1,
+    "desnivel": 16561,
+    "tiempo": "30h 10' 14\"",
+    "ciclistasInscritos": 164,
+    "ciclistasFinalizados": 130,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Lutsenko Alexey",
+            "pais": "Kazajistán",
+            "equipo": "Astana Qazaqstan Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Zwiehoff Ben",
+            "pais": "Alemania",
+            "equipo": "BORA - hansgrohe",
+            "ventaja": "+ 26 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Tejada Harold",
+            "pais": "Colombia",
+            "equipo": "Astana Qazaqstan Team",
+            "ventaja": "+ 51 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Lipowitz Florian",
+            "pais": "Alemania",
+            "equipo": "BORA - hansgrohe",
+            "ventaja": "+ 1 min 24 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Badilatti Matteo",
+            "pais": "Suiza",
+            "equipo": "Q36.5 Pro Cycling Team",
+            "ventaja": "+ 1 min 31 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Pellizzari Giulio",
+            "pais": "Italia",
+            "equipo": "Green Project - Bardiani CSF - Faizanè",
+            "ventaja": "+ 1 min 37 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Okamika Ander",
+            "pais": "España",
+            "equipo": "Burgos - BH",
+            "ventaja": "+ 3 min 41 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Guerin Alexis",
+            "pais": "Francia",
+            "equipo": "Bingoal WB",
+            "ventaja": "+ 3 min 52 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Meurisse Xandro",
+            "pais": "Bélgica",
+            "equipo": "Alpecin - Deceuninck",
+            "ventaja": "+ 5 min 2 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Palzer Anton",
+            "pais": "Alemania",
+            "equipo": "BORA - hansgrohe",
+            "ventaja": "+ 5 min 16 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Philipsen Jasper",
+        "pais": "Bélgica",
+        "equipo": "Alpecin - Deceuninck"
+    },
+    "ganadorMontana": {
+        "nombre": "Vine Jay",
+        "pais": "Australia",
+        "equipo": "UAE Team Emirates"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " BORA - hansgrohe",
+        "pais": "Alemania"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Philipsen Jasper",
+            "pais": "Bélgica",
+            "distancia": 135.0,
+            "desnivel": 498,
+            "velocidadMedia": 49.24
+        },
+        {
+            "etapa": 2,
+            "nombre": "Philipsen Jasper",
+            "pais": "Bélgica",
+            "distancia": 166.5,
+            "desnivel": 2674,
+            "velocidadMedia": 39.346
+        },
+        {
+            "etapa": 3,
+            "nombre": "Lutsenko Alexey",
+            "pais": "Kazajistán",
+            "distancia": 104.1,
+            "desnivel": 3499,
+            "velocidadMedia": 29.148
+        },
+        {
+            "etapa": 4,
+            "nombre": "Philipsen Jasper",
+            "pais": "Bélgica",
+            "distancia": 165.3,
+            "desnivel": 2003,
+            "velocidadMedia": 43.069
+        },
+        {
+            "etapa": 5,
+            "nombre": "Denz Nico",
+            "pais": "Alemania",
+            "distancia": 180.6,
+            "desnivel": 2861,
+            "velocidadMedia": 40.668
+        },
+        {
+            "etapa": 6,
+            "nombre": "Langellotti Victor",
+            "pais": "Mónaco",
+            "distancia": 193.3,
+            "desnivel": 2301,
+            "velocidadMedia": 40.472
+        },
+        {
+            "etapa": 7,
+            "nombre": "Vine Jay",
+            "pais": "Australia",
+            "distancia": 159.8,
+            "desnivel": 1383,
+            "velocidadMedia": 44.215
+        },
+        {
+            "etapa": 8,
+            "nombre": "Philipsen Jasper",
+            "pais": "Bélgica",
+            "distancia": 130.5,
+            "desnivel": 1342,
+            "velocidadMedia": 44.121
+        }
+    ]
+}

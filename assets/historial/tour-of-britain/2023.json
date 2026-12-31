@@ -1,0 +1,166 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2023,
+    "distancia": 1269.1,
+    "desnivel": 10776,
+    "tiempo": "28h 43' 57\"",
+    "ciclistasInscritos": 96,
+    "ciclistasFinalizados": 75,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "van Aert Wout",
+            "pais": "Bélgica",
+            "equipo": "Jumbo-Visma",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Johannessen Tobias Halland",
+            "pais": "Noruega",
+            "equipo": "Uno-X Pro Cycling Team",
+            "ventaja": "+ 3 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Howson Damien",
+            "pais": "Australia",
+            "equipo": "Q36.5 Pro Cycling Team",
+            "ventaja": "+ 3 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Sheffield Magnus",
+            "pais": "Estados Unidos",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 3 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Donovan Mark",
+            "pais": "Reino Unido",
+            "equipo": "Q36.5 Pro Cycling Team",
+            "ventaja": "+ 23 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Kyffin Zeb",
+            "pais": "Reino Unido",
+            "equipo": "Saint Piran",
+            "ventaja": "+ 23 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Mühlberger Gregor",
+            "pais": "Austria",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 23 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Bonneu Kamiel",
+            "pais": "Bélgica",
+            "equipo": "Team Flanders - Baloise",
+            "ventaja": "+ 23 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Politt Nils",
+            "pais": "Alemania",
+            "equipo": "BORA - hansgrohe",
+            "ventaja": "+ 28 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Rodríguez Carlos",
+            "pais": "España",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 28 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Kooij Olav",
+        "pais": "Países Bajos",
+        "equipo": "Jumbo-Visma"
+    },
+    "ganadorMontana": {
+        "nombre": "Fouché James",
+        "pais": "Nueva Zelanda",
+        "equipo": "Bolton Equities Black Spoke"
+    },
+    "ganadorJovenes": {
+        "nombre": "Sheffield Magnus",
+        "pais": "Estados Unidos",
+        "equipo": "INEOS Grenadiers"
+    },
+    "ganadorEquipos": {
+        "nombre": " Q36.5 Pro Cycling Team",
+        "pais": "Suiza"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Kooij Olav",
+            "pais": "Países Bajos",
+            "distancia": 161.6,
+            "desnivel": 2032,
+            "velocidadMedia": 41.968
+        },
+        {
+            "etapa": 2,
+            "nombre": "Kooij Olav",
+            "pais": "Países Bajos",
+            "distancia": 109.9,
+            "desnivel": 830,
+            "velocidadMedia": 46.16
+        },
+        {
+            "etapa": 3,
+            "nombre": "Kooij Olav",
+            "pais": "Países Bajos",
+            "distancia": 154.7,
+            "desnivel": 699,
+            "velocidadMedia": 45.066
+        },
+        {
+            "etapa": 4,
+            "nombre": "Kooij Olav",
+            "pais": "Países Bajos",
+            "distancia": 166.6,
+            "desnivel": 975,
+            "velocidadMedia": 44.295
+        },
+        {
+            "etapa": 5,
+            "nombre": "van Aert Wout",
+            "pais": "Bélgica",
+            "distancia": 192.4,
+            "desnivel": 1000,
+            "velocidadMedia": 44.386
+        },
+        {
+            "etapa": 6,
+            "nombre": "van Poppel Danny",
+            "pais": "Países Bajos",
+            "distancia": 146.2,
+            "desnivel": 850,
+            "velocidadMedia": 45.085
+        },
+        {
+            "etapa": 7,
+            "nombre": "Tiller Rasmus",
+            "pais": "Noruega",
+            "distancia": 170.9,
+            "desnivel": 1865,
+            "velocidadMedia": 44.412
+        },
+        {
+            "etapa": 8,
+            "nombre": "Rodríguez Carlos",
+            "pais": "España",
+            "distancia": 166.8,
+            "desnivel": 2525,
+            "velocidadMedia": 43.005
+        }
+    ]
+}

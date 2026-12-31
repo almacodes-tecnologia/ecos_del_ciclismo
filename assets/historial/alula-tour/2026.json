@@ -1,0 +1,138 @@
+{
+    "idCarrera": "alula-tour",
+    "anio": 2026,
+    "distancia": 789.4,
+    "desnivel": 4751,
+    "tiempo": "17h 23' 43\"",
+    "ciclistasInscritos": 116,
+    "ciclistasFinalizados": 104,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Christen Jan",
+            "pais": "Suiza",
+            "equipo": "UAE Team Emirates - XRG",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Higuita Sergio",
+            "pais": "Colombia",
+            "equipo": "XDS Astana Team",
+            "ventaja": "+ 13 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Arrieta Igor",
+            "pais": "España",
+            "equipo": "UAE Team Emirates - XRG",
+            "ventaja": "+ 21 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "de Bod Stefan",
+            "pais": "Sudáfrica",
+            "equipo": "Modern Adventure Pro Cycling",
+            "ventaja": "+ 25 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Eulálio Afonso",
+            "pais": "Portugal",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 29 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Voisard Yannis",
+            "pais": "Suiza",
+            "equipo": "Tudor Pro Cycling Team",
+            "ventaja": "+ 34 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Vinokurov Nicolas",
+            "pais": "Kazajistán",
+            "equipo": "XDS Astana Team",
+            "ventaja": "+ 35 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Vansevenant Mauri",
+            "pais": "Bélgica",
+            "equipo": "Soudal Quick-Step",
+            "ventaja": "+ 36 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Castellon Jan",
+            "pais": "España",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "+ 37 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Koerdt Bjorn",
+            "pais": "Reino Unido",
+            "equipo": "Team Picnic PostNL",
+            "ventaja": "+ 38 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Milan Jonathan",
+        "pais": "Italia",
+        "equipo": "Lidl - Trek"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Christen Jan",
+        "pais": "Suiza",
+        "equipo": "UAE Team Emirates - XRG"
+    },
+    "ganadorEquipos": {
+        "nombre": " UAE Team Emirates - XRG",
+        "pais": null
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Milan Jonathan",
+            "pais": "Italia",
+            "distancia": 158.0,
+            "desnivel": 779,
+            "velocidadMedia": 43.781
+        },
+        {
+            "etapa": 2,
+            "nombre": "Milan Jonathan",
+            "pais": "Italia",
+            "distancia": 152.0,
+            "desnivel": 685,
+            "velocidadMedia": 46.064
+        },
+        {
+            "etapa": 3,
+            "nombre": "Voisard Yannis",
+            "pais": "Suiza",
+            "distancia": 142.1,
+            "desnivel": 1273,
+            "velocidadMedia": 42.208
+        },
+        {
+            "etapa": 4,
+            "nombre": "Malucelli Matteo",
+            "pais": "Italia",
+            "distancia": 173.4,
+            "desnivel": 883,
+            "velocidadMedia": 49.374
+        },
+        {
+            "etapa": 5,
+            "nombre": "Christen Jan",
+            "pais": "Suiza",
+            "distancia": 163.9,
+            "desnivel": 1131,
+            "velocidadMedia": 45.51
+        }
+    ]
+}

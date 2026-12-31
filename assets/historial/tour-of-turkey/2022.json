@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2022,
+    "distancia": 1279.2,
+    "desnivel": 12444,
+    "tiempo": "27h 33' 10\"",
+    "ciclistasInscritos": 169,
+    "ciclistasFinalizados": 150,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Bevin Patrick",
+            "pais": "Nueva Zelanda",
+            "equipo": "Israel - Premier Tech",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Vine Jay",
+            "pais": "Australia",
+            "equipo": "Alpecin - Fenix",
+            "ventaja": "+ 20 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Sepúlveda Eduardo",
+            "pais": "Argentina",
+            "equipo": "Drone Hopper -  Androni Giocattoli",
+            "ventaja": "+ 40 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Edet Nicolas",
+            "pais": "Francia",
+            "equipo": "Team Arkéa Samsic",
+            "ventaja": "+ 52 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Vanhoucke Harm",
+            "pais": "Bélgica",
+            "equipo": "Lotto Soudal",
+            "ventaja": "+ 1 min 17 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Johannessen Anders Halland",
+            "pais": "Noruega",
+            "equipo": "Uno-X Pro Cycling Team",
+            "ventaja": "+ 1 min 26 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Yemane Dawit",
+            "pais": "Eritrea",
+            "equipo": "BIKE AID",
+            "ventaja": "+ 1 min 33 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Bennett Sean",
+            "pais": "Estados Unidos",
+            "equipo": "China Glory Continental Cycling Team",
+            "ventaja": "+ 1 min 37 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Sayar Mustafa",
+            "pais": "Turquía",
+            "equipo": "Sakarya BB Pro Team",
+            "ventaja": "+ 1 min 50 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Vandenabeele Henri",
+            "pais": "Bélgica",
+            "equipo": "Team DSM",
+            "ventaja": "+ 1 min 52 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Philipsen Jasper",
+        "pais": "Bélgica",
+        "equipo": "Alpecin - Fenix"
+    },
+    "ganadorMontana": {
+        "nombre": "Granigan Noah",
+        "pais": "Estados Unidos",
+        "equipo": "Wildlife Generation Pro Cycling"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Equipo Kern Pharma",
+        "pais": "España"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Ewan Caleb",
+            "pais": "Australia",
+            "distancia": 202.0,
+            "desnivel": 2046,
+            "velocidadMedia": 43.558
+        },
+        {
+            "etapa": 2,
+            "nombre": "Groves Kaden",
+            "pais": "Australia",
+            "distancia": 156.4,
+            "desnivel": 1492,
+            "velocidadMedia": 38.748
+        },
+        {
+            "etapa": 3,
+            "nombre": "Philipsen Jasper",
+            "pais": "Bélgica",
+            "distancia": 117.9,
+            "desnivel": 778,
+            "velocidadMedia": 45.546
+        },
+        {
+            "etapa": 4,
+            "nombre": "Sepúlveda Eduardo",
+            "pais": "Argentina",
+            "distancia": 146.2,
+            "desnivel": 1831,
+            "velocidadMedia": 38.367
+        },
+        {
+            "etapa": 5,
+            "nombre": "Welsford Sam",
+            "pais": "Australia",
+            "distancia": 186.1,
+            "desnivel": 845,
+            "velocidadMedia": 43.99
+        },
+        {
+            "etapa": 6,
+            "nombre": "Ewan Caleb",
+            "pais": "Australia",
+            "distancia": 201.5,
+            "desnivel": 2127,
+            "velocidadMedia": 41.122
+        },
+        {
+            "etapa": 7,
+            "nombre": "Bevin Patrick",
+            "pais": "Nueva Zelanda",
+            "distancia": 131.3,
+            "desnivel": 2268,
+            "velocidadMedia": 39.188
+        },
+        {
+            "etapa": 8,
+            "nombre": "Bevin Patrick",
+            "pais": "Nueva Zelanda",
+            "distancia": 137.8,
+            "desnivel": 1057,
+            "velocidadMedia": null
+        }
+    ]
+}

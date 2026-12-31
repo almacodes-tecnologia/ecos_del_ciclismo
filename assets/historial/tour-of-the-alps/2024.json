@@ -1,0 +1,142 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2024,
+    "distancia": 708.7,
+    "desnivel": 14148,
+    "tiempo": "18h 20' 43\"",
+    "ciclistasInscritos": 121,
+    "ciclistasFinalizados": 92,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "López Juan Pedro",
+            "pais": "España",
+            "equipo": "Lidl - Trek",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "O'Connor Ben",
+            "pais": "Australia",
+            "equipo": "Decathlon AG2R La Mondiale Team",
+            "ventaja": "+ 38 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Tiberi Antonio",
+            "pais": "Italia",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 42 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Paret-Peintre Valentin",
+            "pais": "Francia",
+            "equipo": "Decathlon AG2R La Mondiale Team",
+            "ventaja": "+ 44 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Bardet Romain",
+            "pais": "Francia",
+            "equipo": "Team dsm-firmenich PostNL",
+            "ventaja": "+ 48 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Poels Wout",
+            "pais": "Países Bajos",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 48 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Storer Michael",
+            "pais": "Australia",
+            "equipo": "Tudor Pro Cycling Team",
+            "ventaja": "+ 1 min 40 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Pellizzari Giulio",
+            "pais": "Italia",
+            "equipo": "VF Group - Bardiani CSF - Faizanè",
+            "ventaja": "+ 1 min 54 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Sosa Iván Ramiro",
+            "pais": "Colombia",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 2 min 55 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Piganzoli Davide",
+            "pais": "Italia",
+            "equipo": "Team Polti Kometa",
+            "ventaja": "+ 2 min 58 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Foss Tobias",
+        "pais": "Noruega",
+        "equipo": "INEOS Grenadiers"
+    },
+    "ganadorMontana": {
+        "nombre": "Carr Simon",
+        "pais": "Reino Unido",
+        "equipo": "EF Education - EasyPost"
+    },
+    "ganadorJovenes": {
+        "nombre": "Tiberi Antonio",
+        "pais": "Italia",
+        "equipo": "Bahrain - Victorious"
+    },
+    "ganadorEquipos": {
+        "nombre": " Bahrain - Victorious",
+        "pais": "Baréin"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Foss Tobias",
+            "pais": "Noruega",
+            "distancia": 133.3,
+            "desnivel": 2259,
+            "velocidadMedia": 40.578
+        },
+        {
+            "etapa": 2,
+            "nombre": "De Marchi Alessandro",
+            "pais": "Italia",
+            "distancia": 190.7,
+            "desnivel": 2738,
+            "velocidadMedia": 39.782
+        },
+        {
+            "etapa": 3,
+            "nombre": "López Juan Pedro",
+            "pais": "España",
+            "distancia": 124.8,
+            "desnivel": 2287,
+            "velocidadMedia": 38.168
+        },
+        {
+            "etapa": 4,
+            "nombre": "Carr Simon",
+            "pais": "Reino Unido",
+            "distancia": 141.3,
+            "desnivel": 4219,
+            "velocidadMedia": 34.4
+        },
+        {
+            "etapa": 5,
+            "nombre": "Paret-Peintre Aurélien",
+            "pais": "Francia",
+            "distancia": 118.6,
+            "desnivel": 2645,
+            "velocidadMedia": 41.777
+        }
+    ]
+}

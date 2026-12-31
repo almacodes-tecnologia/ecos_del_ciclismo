@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2021,
+    "distancia": 1083.7,
+    "desnivel": 12558,
+    "tiempo": "29h 19' 40\"",
+    "ciclistasInscritos": 172,
+    "ciclistasFinalizados": 139,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Díaz José Manuel",
+            "pais": "España",
+            "equipo": "DELKO",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Vine Jay",
+            "pais": "Australia",
+            "equipo": "Alpecin - Fenix",
+            "ventaja": "+ 1 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Sepúlveda Eduardo",
+            "pais": "Argentina",
+            "equipo": "Androni Giocattoli - Sidermec",
+            "ventaja": "+ 6 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "García Jhojan",
+            "pais": "Colombia",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "+ 25 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Kudus Merhawi",
+            "pais": "Eritrea",
+            "equipo": "Astana - Premier Tech",
+            "ventaja": "+ 28 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Charmig Anthon",
+            "pais": "Dinamarca",
+            "equipo": "Uno-X Pro Cycling Team",
+            "ventaja": "+ 30 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Fernández Delio",
+            "pais": "España",
+            "equipo": "DELKO",
+            "ventaja": "+ 33 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Nych Artem",
+            "pais": "Rusia",
+            "equipo": "Gazprom - RusVelo",
+            "ventaja": "+ 52 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Johannessen Anders Halland",
+            "pais": "Noruega",
+            "equipo": "Uno-X Pro Cycling Team",
+            "ventaja": "+ 55 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Bravo Garikoitz",
+            "pais": "España",
+            "equipo": "Euskaltel - Euskadi",
+            "ventaja": "+ 1 min 1 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Philipsen Jasper",
+        "pais": "Bélgica",
+        "equipo": "Alpecin - Fenix"
+    },
+    "ganadorMontana": {
+        "nombre": "Buts Vitaliy",
+        "pais": "Ucrania",
+        "equipo": "Salcano Sakarya BB Team"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " DELKO",
+        "pais": "Francia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "de Kleijn Arvid",
+            "pais": "Países Bajos",
+            "distancia": 72.4,
+            "desnivel": 291,
+            "velocidadMedia": 45.42
+        },
+        {
+            "etapa": 2,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 144.9,
+            "desnivel": 1313,
+            "velocidadMedia": 44.035
+        },
+        {
+            "etapa": 3,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 212.6,
+            "desnivel": 2351,
+            "velocidadMedia": 41.082
+        },
+        {
+            "etapa": 4,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 184.4,
+            "desnivel": 890,
+            "velocidadMedia": 44.321
+        },
+        {
+            "etapa": 5,
+            "nombre": "Díaz José Manuel",
+            "pais": "España",
+            "distancia": 160.3,
+            "desnivel": 3242,
+            "velocidadMedia": 36.237
+        },
+        {
+            "etapa": 6,
+            "nombre": "Philipsen Jasper",
+            "pais": "Bélgica",
+            "distancia": 129.1,
+            "desnivel": 1637,
+            "velocidadMedia": 44.053
+        },
+        {
+            "etapa": 7,
+            "nombre": "Philipsen Jasper",
+            "pais": "Bélgica",
+            "distancia": 180.0,
+            "desnivel": 2834,
+            "velocidadMedia": 41.419
+        },
+        {
+            "etapa": 8,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 42.4131
+        }
+    ]
+}

@@ -1,0 +1,298 @@
+{
+    "idCarrera": "tour-of-croatia",
+    "anio": 2024,
+    "distancia": 785.0,
+    "desnivel": 9437,
+    "tiempo": "17 h 23 min 53 s",
+    "ciclistasInscritos": 151,
+    "ciclistasFinalizados": 111,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "MCNULTY Brandon",
+            "pais": "Estados Unidos",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "ANDRESEN Tobias Lund",
+            "pais": "Dinamarca",
+            "equipo": "Team dsm-firmenich PostNL",
+            "ventaja": "+ 8 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "WRIGHT Fred",
+            "pais": "Reino Unido",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 27 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "ZAMBANINI Edoardo",
+            "pais": "Italia",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 28 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "CÔTÉ Pier-André",
+            "pais": "Canadá",
+            "equipo": "Israel - Premier Tech",
+            "ventaja": "+ 34 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "FOLDAGER Anders",
+            "pais": "Dinamarca",
+            "equipo": "Team Jayco AlUla",
+            "ventaja": "+ 35 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "CASTRILLO Pablo",
+            "pais": "España",
+            "equipo": "Equipo Kern Pharma",
+            "ventaja": "+ 37 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "BARGUIL Warren",
+            "pais": "Francia",
+            "equipo": "Team dsm-firmenich PostNL",
+            "ventaja": "mt"
+        },
+        {
+            "puesto": 9,
+            "nombre": "WANDAHL Frederik",
+            "pais": "Dinamarca",
+            "equipo": "Red Bull - BORA - hansgrohe",
+            "ventaja": "mt"
+        },
+        {
+            "puesto": 10,
+            "nombre": "BAIS Mattia",
+            "pais": "Italia",
+            "equipo": "Team Polti Kometa",
+            "ventaja": "+ 41 s"
+        },
+        {
+            "puesto": 11,
+            "nombre": "BUDZIŃSKI Marcin",
+            "pais": "Polonia",
+            "equipo": "Mazowsze Serce Polski",
+            "ventaja": "+ 42 s"
+        },
+        {
+            "puesto": 12,
+            "nombre": "HEIDUK Kim",
+            "pais": "Alemania",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "mt"
+        },
+        {
+            "puesto": 13,
+            "nombre": "FLYNN Sean",
+            "pais": "Reino Unido",
+            "equipo": "Team dsm-firmenich PostNL",
+            "ventaja": "+ 44 s"
+        },
+        {
+            "puesto": 14,
+            "nombre": "BARCELÓ Fernando",
+            "pais": "España",
+            "equipo": "Caja Rural - Seguros RGA",
+            "ventaja": "mt"
+        },
+        {
+            "puesto": 15,
+            "nombre": "DE LA CRUZ David",
+            "pais": "España",
+            "equipo": "Q36.5 Pro Cycling Team",
+            "ventaja": "+ 47 s"
+        },
+        {
+            "puesto": 16,
+            "nombre": "PARRA José Félix",
+            "pais": "España",
+            "equipo": "Equipo Kern Pharma",
+            "ventaja": "+ 53 s"
+        },
+        {
+            "puesto": 17,
+            "nombre": "LØLAND Sakarias Koller",
+            "pais": "Noruega",
+            "equipo": "Uno-X Mobility",
+            "ventaja": "+ 1 min 5 s"
+        },
+        {
+            "puesto": 18,
+            "nombre": "JOHANNINK Jelle",
+            "pais": "Países Bajos",
+            "equipo": "TDT - Unibet Cycling Team",
+            "ventaja": "mt"
+        },
+        {
+            "puesto": 19,
+            "nombre": "ARRIETA Igor",
+            "pais": "España",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 1 min 7 s"
+        },
+        {
+            "puesto": 20,
+            "nombre": "FROIDEVAUX Robin",
+            "pais": "Suiza",
+            "equipo": "Tudor Pro Cycling Team",
+            "ventaja": "+ 1 min 20 s"
+        },
+        {
+            "puesto": 21,
+            "nombre": "DVERSNES LAVIK Fredrik",
+            "pais": "Noruega",
+            "equipo": "Uno-X Mobility",
+            "ventaja": "+ 1 min 23 s"
+        },
+        {
+            "puesto": 22,
+            "nombre": "TURNER Ben",
+            "pais": "Reino Unido",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 1 min 26 s"
+        },
+        {
+            "puesto": 23,
+            "nombre": "HAJEK Alexander",
+            "pais": "Austria",
+            "equipo": "Red Bull - BORA - hansgrohe",
+            "ventaja": "+ 1 min 40 s"
+        },
+        {
+            "puesto": 24,
+            "nombre": "MIHOLJEVIĆ Fran",
+            "pais": "Croacia",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 1 min 55 s"
+        },
+        {
+            "puesto": 25,
+            "nombre": "STANNARD Robert",
+            "pais": "Australia",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 5 min 20 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "ANDRESEN Tobias Lund",
+        "pais": "Dinamarca",
+        "equipo": "Team dsm-firmenich PostNL"
+    },
+    "ganadorMontana": {
+        "nombre": "VAN DER TUUK Axel",
+        "pais": "Países Bajos",
+        "equipo": "Metec - SOLARWATT p/b Mantel"
+    },
+    "ganadorJovenes": {
+        "nombre": "ANDRESEN Tobias Lund",
+        "pais": "Dinamarca",
+        "equipo": "Team dsm-firmenich PostNL"
+    },
+    "ganadorEquipos": {
+        "nombre": "",
+        "pais": "Países Bajos",
+        "equipo": "Team dsm-firmenich PostNL"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "KRISTOFF Alexander",
+            "pais": "Noruega",
+            "distancia": 162.5,
+            "desnivel": 2309,
+            "fecha": "1 October 2024",
+            "horaSalida": "",
+            "velocidadMedia": 41.84,
+            "salida": "Vodice",
+            "llegada": "Sinj",
+            "tipoPerfil": "Hills, flat finish",
+            "tipoVictoria": "Bunchsprint",
+            "temperaturaMedia": "19.2 °C"
+        },
+        {
+            "etapa": 2,
+            "nombre": "MOLANO Juan Sebastián",
+            "pais": "Colombia",
+            "distancia": 114.5,
+            "desnivel": 1010,
+            "fecha": "2 October 2024",
+            "horaSalida": "",
+            "velocidadMedia": 50.397,
+            "salida": "Biograd na Moru",
+            "llegada": "Novalja",
+            "tipoPerfil": "Hills, flat finish",
+            "tipoVictoria": "Bunchsprint",
+            "temperaturaMedia": "21.8 °C"
+        },
+        {
+            "etapa": 3,
+            "nombre": "MCNULTY Brandon",
+            "pais": "Estados Unidos",
+            "distancia": 89.5,
+            "desnivel": 1520,
+            "fecha": "3 October 2024",
+            "horaSalida": "",
+            "velocidadMedia": 50.008,
+            "salida": "Novi Vinodolski",
+            "llegada": "Opatija",
+            "tipoPerfil": "Hills, flat finish",
+            "tipoVictoria": "41.5 km solo",
+            "temperaturaMedia": "12.4 °C"
+        },
+        {
+            "etapa": 4,
+            "nombre": "ANDRESEN Tobias Lund",
+            "pais": "Dinamarca",
+            "distancia": 160.5,
+            "desnivel": 2990,
+            "fecha": "4 October 2024",
+            "horaSalida": "",
+            "velocidadMedia": 40.355,
+            "salida": "Krk",
+            "llegada": "Labin",
+            "tipoPerfil": "Hills, uphill finish",
+            "tipoVictoria": "Sprint of small group",
+            "temperaturaMedia": "13.4 °C"
+        },
+        {
+            "etapa": 5,
+            "nombre": "KRISTOFF Alexander",
+            "pais": "Noruega",
+            "distancia": 100.5,
+            "desnivel": 1069,
+            "fecha": "5 October 2024",
+            "horaSalida": "",
+            "velocidadMedia": 45.544,
+            "salida": "Ozalj",
+            "llegada": "Karlovac",
+            "tipoPerfil": "Flat",
+            "tipoVictoria": "Bunchsprint",
+            "temperaturaMedia": "11 °C"
+        },
+        {
+            "etapa": 6,
+            "nombre": "KOGUT Oded",
+            "pais": "Israel",
+            "distancia": 157.5,
+            "desnivel": 539,
+            "fecha": "6 October 2024",
+            "horaSalida": "",
+            "velocidadMedia": 48.186,
+            "salida": "Sveta Nedelja",
+            "llegada": "Zagreb",
+            "tipoPerfil": "Flat",
+            "tipoVictoria": "Bunchsprint",
+            "temperaturaMedia": "14.9 °C"
+        }
+    ]
+}

@@ -1,0 +1,138 @@
+{
+    "idCarrera": "alula-tour",
+    "anio": 2023,
+    "distancia": 830.0,
+    "desnivel": 5843,
+    "tiempo": "20h 20' 04\"",
+    "ciclistasInscritos": 111,
+    "ciclistasFinalizados": 102,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Guerreiro Ruben",
+            "pais": "Portugal",
+            "equipo": "Movistar Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Formolo Davide",
+            "pais": "Italia",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 8 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Buitrago Santiago",
+            "pais": "Colombia",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 9 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Großschartner Felix",
+            "pais": "Austria",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 18 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Milan Jonathan",
+            "pais": "Italia",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Bol Cees",
+            "pais": "Países Bajos",
+            "equipo": "Astana Qazaqstan Team",
+            "ventaja": "+ 32 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Consonni Simone",
+            "pais": "Italia",
+            "equipo": "Cofidis",
+            "ventaja": "+ 33 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Barta Will",
+            "pais": "Estados Unidos",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 37 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Azparren Xabier Mikel",
+            "pais": "España",
+            "equipo": "Euskaltel - Euskadi",
+            "ventaja": "+ 38 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Tizza Marco",
+            "pais": "Italia",
+            "equipo": "Bingoal WB",
+            "ventaja": "+ 43 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Groenewegen Dylan",
+        "pais": "Países Bajos",
+        "equipo": "Team Jayco AlUla"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Buitrago Santiago",
+        "pais": "Colombia",
+        "equipo": "Bahrain - Victorious"
+    },
+    "ganadorEquipos": {
+        "nombre": " UAE Team Emirates",
+        "pais": null
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Groenewegen Dylan",
+            "pais": "Países Bajos",
+            "distancia": 180.5,
+            "desnivel": 1044,
+            "velocidadMedia": 43.643
+        },
+        {
+            "etapa": 2,
+            "nombre": "Milan Jonathan",
+            "pais": "Italia",
+            "distancia": 184.0,
+            "desnivel": 1066,
+            "velocidadMedia": 37.604
+        },
+        {
+            "etapa": 3,
+            "nombre": "Wærenskjold Søren",
+            "pais": "Noruega",
+            "distancia": 159.2,
+            "desnivel": 1473,
+            "velocidadMedia": 36.278
+        },
+        {
+            "etapa": 4,
+            "nombre": "Guerreiro Ruben",
+            "pais": "Portugal",
+            "distancia": 163.4,
+            "desnivel": 1350,
+            "velocidadMedia": 43.57
+        },
+        {
+            "etapa": 5,
+            "nombre": "Consonni Simone",
+            "pais": "Italia",
+            "distancia": 142.9,
+            "desnivel": 910,
+            "velocidadMedia": 45.075
+        }
+    ]
+}

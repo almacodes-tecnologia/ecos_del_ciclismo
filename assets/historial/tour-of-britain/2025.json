@@ -1,0 +1,150 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2025,
+    "distancia": 886.2,
+    "desnivel": 7606,
+    "tiempo": "19h 31' 23\"",
+    "ciclistasInscritos": 114,
+    "ciclistasFinalizados": 105,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Grégoire Romain",
+            "pais": "Francia",
+            "equipo": "Groupama - FDJ",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Evenepoel Remco",
+            "pais": "Bélgica",
+            "equipo": "Soudal Quick-Step",
+            "ventaja": "+ 2 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Alaphilippe Julian",
+            "pais": "Francia",
+            "equipo": "Tudor Pro Cycling Team",
+            "ventaja": "+ 4 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Onley Oscar",
+            "pais": "Reino Unido",
+            "equipo": "Team Picnic PostNL",
+            "ventaja": "+ 8 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Paret-Peintre Aurélien",
+            "pais": "Francia",
+            "equipo": "Decathlon AG2R La Mondiale Team",
+            "ventaja": "+ 12 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Eulálio Afonso",
+            "pais": "Portugal",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 12 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Van Wilder Ilan",
+            "pais": "Bélgica",
+            "equipo": "Soudal Quick-Step",
+            "ventaja": "+ 12 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Mollema Bauke",
+            "pais": "Países Bajos",
+            "equipo": "Lidl - Trek",
+            "ventaja": "+ 12 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Bilbao Pello",
+            "pais": "España",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 17 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Sivakov Pavel",
+            "pais": "Francia",
+            "equipo": "UAE Team Emirates - XRG",
+            "ventaja": "+ 17 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Kooij Olav",
+        "pais": "Países Bajos",
+        "equipo": "Team Visma | Lease a Bike"
+    },
+    "ganadorMontana": {
+        "nombre": "Vercouillie Victor",
+        "pais": "Bélgica",
+        "equipo": "Team Flanders - Baloise"
+    },
+    "ganadorJovenes": {
+        "nombre": "Grégoire Romain",
+        "pais": "Francia",
+        "equipo": "Groupama - FDJ"
+    },
+    "ganadorEquipos": {
+        "nombre": " Bahrain - Victorious",
+        "pais": "Baréin"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Kooij Olav",
+            "pais": "Países Bajos",
+            "distancia": 161.4,
+            "desnivel": 831,
+            "velocidadMedia": 46.331
+        },
+        {
+            "etapa": 2,
+            "nombre": "Kooij Olav",
+            "pais": "Países Bajos",
+            "distancia": 169.3,
+            "desnivel": 873,
+            "velocidadMedia": 45.301
+        },
+        {
+            "etapa": 3,
+            "nombre": "Brennan Matthew",
+            "pais": "Reino Unido",
+            "distancia": 122.8,
+            "desnivel": 853,
+            "velocidadMedia": 47.307
+        },
+        {
+            "etapa": 4,
+            "nombre": "Grégoire Romain",
+            "pais": "Francia",
+            "distancia": 186.9,
+            "desnivel": 1518,
+            "velocidadMedia": 45.53
+        },
+        {
+            "etapa": 5,
+            "nombre": "Evenepoel Remco",
+            "pais": "Bélgica",
+            "distancia": 133.6,
+            "desnivel": 2081,
+            "velocidadMedia": 42.653
+        },
+        {
+            "etapa": 6,
+            "nombre": "Kooij Olav",
+            "pais": "Países Bajos",
+            "distancia": 112.2,
+            "desnivel": 1450,
+            "velocidadMedia": 45.389
+        }
+    ]
+}

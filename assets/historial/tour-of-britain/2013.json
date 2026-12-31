@@ -1,0 +1,166 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2013,
+    "distancia": 1097.4,
+    "desnivel": 0,
+    "tiempo": "29h 45' 22\"",
+    "ciclistasInscritos": 114,
+    "ciclistasFinalizados": 97,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Wiggins Bradley",
+            "pais": "Reino Unido",
+            "equipo": "Sky Procycling",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Elmiger Martin",
+            "pais": "Suiza",
+            "equipo": "IAM Cycling",
+            "ventaja": "+ 26 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Yates Simon",
+            "pais": "Reino Unido",
+            "equipo": "Great Britain",
+            "ventaja": "+ 1 min 3 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "López David",
+            "pais": "España",
+            "equipo": "Sky Procycling",
+            "ventaja": "+ 1 min 8 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Bauer Jack",
+            "pais": "Nueva Zelanda",
+            "equipo": "Garmin Sharp",
+            "ventaja": "+ 1 min 13 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Pardilla Sergio",
+            "pais": "España",
+            "equipo": "MTN - Qhubeka",
+            "ventaja": "+ 1 min 16 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Stannard Ian",
+            "pais": "Reino Unido",
+            "equipo": "Sky Procycling",
+            "ventaja": "+ 1 min 34 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Reichenbach Sébastien",
+            "pais": "Suiza",
+            "equipo": "IAM Cycling",
+            "ventaja": "+ 1 min 42 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Gołaś Michał",
+            "pais": "Polonia",
+            "equipo": "Omega Pharma - Quick-Step",
+            "ventaja": "+ 1 min 46 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Wyss Marcel",
+            "pais": "Suiza",
+            "equipo": "IAM Cycling",
+            "ventaja": "+ 1 min 57 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Elmiger Martin",
+        "pais": "Suiza",
+        "equipo": "IAM Cycling"
+    },
+    "ganadorMontana": {
+        "nombre": "Madrazo Ángel",
+        "pais": "España",
+        "equipo": "Movistar Team"
+    },
+    "ganadorJovenes": {
+        "nombre": "Yates Simon",
+        "pais": "Reino Unido",
+        "equipo": "Great Britain"
+    },
+    "ganadorEquipos": {
+        "nombre": " Sky Procycling",
+        "pais": "Reino Unido"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Viviani Elia",
+            "pais": "Italia",
+            "distancia": 201.0,
+            "desnivel": 0,
+            "velocidadMedia": 33.07
+        },
+        {
+            "etapa": 2,
+            "nombre": "Ciolek Gerald",
+            "pais": "Alemania",
+            "distancia": 225.0,
+            "desnivel": 0,
+            "velocidadMedia": 44.85
+        },
+        {
+            "etapa": 3,
+            "nombre": "Wiggins Bradley",
+            "pais": "Reino Unido",
+            "distancia": 16.0,
+            "desnivel": 0,
+            "velocidadMedia": 48.24
+        },
+        {
+            "etapa": 4,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 190.9,
+            "desnivel": 0,
+            "velocidadMedia": 40.09
+        },
+        {
+            "etapa": 5,
+            "nombre": "Bennett Sam",
+            "pais": "Irlanda",
+            "distancia": 177.1,
+            "desnivel": 0,
+            "velocidadMedia": 38.57
+        },
+        {
+            "etapa": 6,
+            "nombre": "Yates Simon",
+            "pais": "Reino Unido",
+            "distancia": 137.0,
+            "desnivel": 0,
+            "velocidadMedia": 40.35
+        },
+        {
+            "etapa": 7,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 150.4,
+            "desnivel": 0,
+            "velocidadMedia": 39.76
+        },
+        {
+            "etapa": 8,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.8372
+        }
+    ]
+}

@@ -1,0 +1,138 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2022,
+    "distancia": 726.5,
+    "desnivel": 15041,
+    "tiempo": "18h 59' 29\"",
+    "ciclistasInscritos": 118,
+    "ciclistasFinalizados": 64,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Bardet Romain",
+            "pais": "Francia",
+            "equipo": "Team DSM",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Storer Michael",
+            "pais": "Australia",
+            "equipo": "Groupama - FDJ",
+            "ventaja": "+ 14 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Arensman Thymen",
+            "pais": "Países Bajos",
+            "equipo": "Team DSM",
+            "ventaja": "+ 16 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Bilbao Pello",
+            "pais": "España",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 37 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Valter Attila",
+            "pais": "Hungría",
+            "equipo": "Groupama - FDJ",
+            "ventaja": "+ 49 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Gall Felix",
+            "pais": "Austria",
+            "equipo": "AG2R Citroën Team",
+            "ventaja": "+ 53 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Porte Richie",
+            "pais": "Australia",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 1 min 0 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Buitrago Santiago",
+            "pais": "Colombia",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 1 min 57 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Carthy Hugh",
+            "pais": "Reino Unido",
+            "equipo": "EF Education - EasyPost",
+            "ventaja": "+ 2 min 8 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Sivakov Pavel",
+            "pais": "Francia",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 2 min 13 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Træen Torstein",
+        "pais": "Noruega",
+        "equipo": "Uno-X Pro Cycling Team"
+    },
+    "ganadorJovenes": {
+        "nombre": "Arensman Thymen",
+        "pais": "Países Bajos",
+        "equipo": "Team DSM"
+    },
+    "ganadorEquipos": {
+        "nombre": " Groupama - FDJ",
+        "pais": "Francia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Bouchard Geoffrey",
+            "pais": "Francia",
+            "distancia": 160.9,
+            "desnivel": 3693,
+            "velocidadMedia": 38.254
+        },
+        {
+            "etapa": 2,
+            "nombre": "Bilbao Pello",
+            "pais": "España",
+            "distancia": 154.1,
+            "desnivel": 3228,
+            "velocidadMedia": 39.167
+        },
+        {
+            "etapa": 3,
+            "nombre": "Kämna Lennard",
+            "pais": "Alemania",
+            "distancia": 154.6,
+            "desnivel": 3287,
+            "velocidadMedia": 38.183
+        },
+        {
+            "etapa": 4,
+            "nombre": "López Miguel Ángel",
+            "pais": "Colombia",
+            "distancia": 142.4,
+            "desnivel": 2386,
+            "velocidadMedia": 40.867
+        },
+        {
+            "etapa": 5,
+            "nombre": "Pinot Thibaut",
+            "pais": "Francia",
+            "distancia": 114.5,
+            "desnivel": 2447,
+            "velocidadMedia": 36.272
+        }
+    ]
+}

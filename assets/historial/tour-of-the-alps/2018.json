@@ -1,0 +1,138 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2018,
+    "distancia": 552.7,
+    "desnivel": 11170,
+    "tiempo": "18h 28' 48\"",
+    "ciclistasInscritos": 140,
+    "ciclistasFinalizados": 90,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Pinot Thibaut",
+            "pais": "Francia",
+            "equipo": "Groupama - FDJ",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "equipo": "Bahrain Merida Pro Cycling Team",
+            "ventaja": "+ 15 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "López Miguel Ángel",
+            "pais": "Colombia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 15 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Froome Chris",
+            "pais": "Reino Unido",
+            "equipo": "Team Sky",
+            "ventaja": "+ 16 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Bennett George",
+            "pais": "Nueva Zelanda",
+            "equipo": "Team LottoNL-Jumbo",
+            "ventaja": "+ 1 min 0 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Aru Fabio",
+            "pais": "Italia",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 1 min 19 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "O'Connor Ben",
+            "pais": "Australia",
+            "equipo": "Team Dimension Data",
+            "ventaja": "+ 1 min 33 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Sánchez Luis León",
+            "pais": "España",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 1 min 35 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Ciccone Giulio",
+            "pais": "Italia",
+            "equipo": "Bardiani - CSF",
+            "ventaja": "+ 1 min 42 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Hirt Jan",
+            "pais": "República Checa",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 1 min 48 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Rodríguez Óscar",
+        "pais": "España",
+        "equipo": "Euskadi - Murias"
+    },
+    "ganadorJovenes": {
+        "nombre": "O'Connor Ben",
+        "pais": "Australia",
+        "equipo": "Team Dimension Data"
+    },
+    "ganadorEquipos": {
+        "nombre": " Astana Pro Team",
+        "pais": "Kazajistán"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Bilbao Pello",
+            "pais": "España",
+            "distancia": 134.6,
+            "desnivel": 2804,
+            "velocidadMedia": 39.07
+        },
+        {
+            "etapa": 2,
+            "nombre": "López Miguel Ángel",
+            "pais": "Colombia",
+            "distancia": 145.5,
+            "desnivel": 3293,
+            "velocidadMedia": 37.07
+        },
+        {
+            "etapa": 3,
+            "nombre": "O'Connor Ben",
+            "pais": "Australia",
+            "distancia": 138.3,
+            "desnivel": 2665,
+            "velocidadMedia": 39.5
+        },
+        {
+            "etapa": 4,
+            "nombre": "Sánchez Luis León",
+            "pais": "España",
+            "distancia": 134.3,
+            "desnivel": 2408,
+            "velocidadMedia": 40.29
+        },
+        {
+            "etapa": 5,
+            "nombre": "Padun Mark",
+            "pais": "Ucrania",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.7863
+        }
+    ]
+}

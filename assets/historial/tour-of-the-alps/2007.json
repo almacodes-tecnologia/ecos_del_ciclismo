@@ -1,0 +1,130 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2007,
+    "distancia": 485.8,
+    "desnivel": 0,
+    "tiempo": "16h 22' 20\"",
+    "ciclistasInscritos": 145,
+    "ciclistasFinalizados": 120,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Cunego Damiano",
+            "pais": "Italia",
+            "equipo": "Lampre-Fondital",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Scarponi Michele",
+            "pais": "Italia",
+            "equipo": "Acqua & Sapone - Caffè Mokambo",
+            "ventaja": "+ 18 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Mazzanti Luca",
+            "pais": "Italia",
+            "equipo": "Ceramica Panaria - Navigare",
+            "ventaja": "+ 40 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Rohregger Thomas",
+            "pais": "Austria",
+            "equipo": "ELK Haus-Simplon",
+            "ventaja": "+ 42 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Pellizotti Franco",
+            "pais": "Italia",
+            "equipo": "Liquigas",
+            "ventaja": "+ 45 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Baliani Fortunato",
+            "pais": "Italia",
+            "equipo": "Ceramica Panaria - Navigare",
+            "ventaja": "+ 54 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Noè Andrea",
+            "pais": "Italia",
+            "equipo": "Liquigas",
+            "ventaja": "+ 1 min 12 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Nibali Vincenzo",
+            "pais": "Italia",
+            "equipo": "Liquigas",
+            "ventaja": "+ 1 min 12 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Sobal Yauhen",
+            "pais": "Bielorrusia",
+            "equipo": "Cinelli-OPD",
+            "ventaja": "+ 1 min 17 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Giunti Massimo",
+            "pais": "Italia",
+            "equipo": "Miche",
+            "ventaja": "+ 1 min 28 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Kišerlovski Robert",
+        "pais": "Croacia",
+        "equipo": "Adria Mobil"
+    },
+    "ganadorJovenes": {
+        "nombre": "Nibali Vincenzo",
+        "pais": "Italia",
+        "equipo": "Liquigas"
+    },
+    "ganadorEquipos": {
+        "nombre": " Liquigas",
+        "pais": "Italia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Cunego Damiano",
+            "pais": "Italia",
+            "distancia": 165.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.93
+        },
+        {
+            "etapa": 2,
+            "nombre": "Cunego Damiano",
+            "pais": "Italia",
+            "distancia": 144.4,
+            "desnivel": 0,
+            "velocidadMedia": 35.23
+        },
+        {
+            "etapa": 3,
+            "nombre": "Garzelli Stefano",
+            "pais": "Italia",
+            "distancia": 176.4,
+            "desnivel": 0,
+            "velocidadMedia": 40.42
+        },
+        {
+            "etapa": 4,
+            "nombre": "Richeze Maximiliano",
+            "pais": "Argentina",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.7097
+        }
+    ]
+}

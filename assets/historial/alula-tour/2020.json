@@ -1,0 +1,138 @@
+{
+    "idCarrera": "alula-tour",
+    "anio": 2020,
+    "distancia": 616.0,
+    "desnivel": 4901,
+    "tiempo": "17h 53' 38\"",
+    "ciclistasInscritos": 124,
+    "ciclistasFinalizados": 114,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Bauhaus Phil",
+            "pais": "Alemania",
+            "equipo": "Bahrain - McLaren",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Bouhanni Nacer",
+            "pais": "Francia",
+            "equipo": "Team Arkéa Samsic",
+            "ventaja": "+ 2 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Costa Rui",
+            "pais": "Portugal",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 13 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Reguigui Youcef",
+            "pais": "Argelia",
+            "equipo": "Terengganu Inc. TSG Cycling Team",
+            "ventaja": "+ 22 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Haussler Heinrich",
+            "pais": "Australia",
+            "equipo": "Bahrain - McLaren",
+            "ventaja": "+ 23 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Barbero Carlos",
+            "pais": "España",
+            "equipo": "NTT Pro Cycling",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Chernetskii Sergei",
+            "pais": "Rusia",
+            "equipo": "Gazprom - RusVelo",
+            "ventaja": "+ 25 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Kron Andreas",
+            "pais": "Dinamarca",
+            "equipo": "Riwal Readynez Cycling Team",
+            "ventaja": "+ 25 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Soupe Geoffrey",
+            "pais": "Francia",
+            "equipo": "Team Total Direct Energie",
+            "ventaja": "+ 26 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Jensen August",
+            "pais": "Noruega",
+            "equipo": "Riwal Readynez Cycling Team",
+            "ventaja": "+ 26 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Bouhanni Nacer",
+        "pais": "Francia",
+        "equipo": "Team Arkéa Samsic"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Kron Andreas",
+        "pais": "Dinamarca",
+        "equipo": "Riwal Readynez Cycling Team"
+    },
+    "ganadorEquipos": {
+        "nombre": " Riwal Readynez Cycling Team",
+        "pais": "Dinamarca"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Costa Rui",
+            "pais": "Portugal",
+            "distancia": 173.0,
+            "desnivel": 1299,
+            "velocidadMedia": 44.7
+        },
+        {
+            "etapa": 2,
+            "nombre": "Bonifazio Niccolò",
+            "pais": "Italia",
+            "distancia": 187.0,
+            "desnivel": 956,
+            "velocidadMedia": 41.17
+        },
+        {
+            "etapa": 3,
+            "nombre": "Bauhaus Phil",
+            "pais": "Alemania",
+            "distancia": 119.0,
+            "desnivel": 1390,
+            "velocidadMedia": 42.39
+        },
+        {
+            "etapa": 4,
+            "nombre": "Bouhanni Nacer",
+            "pais": "Francia",
+            "distancia": 137.0,
+            "desnivel": 1256,
+            "velocidadMedia": 40.71
+        },
+        {
+            "etapa": 5,
+            "nombre": "Bauhaus Phil",
+            "pais": "Alemania",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 42.4555
+        }
+    ]
+}

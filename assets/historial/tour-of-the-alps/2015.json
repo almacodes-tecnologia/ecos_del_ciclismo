@@ -1,0 +1,130 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2015,
+    "distancia": 365.3,
+    "desnivel": 8129,
+    "tiempo": "13h 43' 41\"",
+    "ciclistasInscritos": 122,
+    "ciclistasFinalizados": 77,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Porte Richie",
+            "pais": "Australia",
+            "equipo": "Team Sky",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Landa Mikel",
+            "pais": "España",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 22 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "König Leopold",
+            "pais": "República Checa",
+            "equipo": "Team Sky",
+            "ventaja": "+ 58 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Cataldo Dario",
+            "pais": "Italia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 1 min 11 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Cunego Damiano",
+            "pais": "Italia",
+            "equipo": "Nippo - Vini Fantini ",
+            "ventaja": "+ 1 min 13 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Mendes José",
+            "pais": "Portugal",
+            "equipo": "Bora - Argon 18",
+            "ventaja": "+ 1 min 15 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 1 min 32 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Meintjes Louis",
+            "pais": "Sudáfrica",
+            "equipo": "MTN - Qhubeka",
+            "ventaja": "+ 1 min 33 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Bardet Romain",
+            "pais": "Francia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 1 min 34 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Zardini Edoardo",
+            "pais": "Italia",
+            "equipo": "Bardiani - CSF Pro Team",
+            "ventaja": "+ 1 min 37 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Torres Rodolfo Andrés",
+        "pais": "Colombia",
+        "equipo": "Team Colombia"
+    },
+    "ganadorJovenes": {
+        "nombre": "Meintjes Louis",
+        "pais": "Sudáfrica",
+        "equipo": "MTN - Qhubeka"
+    },
+    "ganadorEquipos": {
+        "nombre": " Astana Pro Team",
+        "pais": "Kazajistán"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Buchmann Emanuel",
+            "pais": "Alemania",
+            "distancia": 13.3,
+            "desnivel": 123,
+            "velocidadMedia": 56.66
+        },
+        {
+            "etapa": 2,
+            "nombre": "Porte Richie",
+            "pais": "Australia",
+            "distancia": 168.2,
+            "desnivel": 3781,
+            "velocidadMedia": 36.48
+        },
+        {
+            "etapa": 3,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "distancia": 183.8,
+            "desnivel": 4225,
+            "velocidadMedia": 37.48
+        },
+        {
+            "etapa": 4,
+            "nombre": "Tiralongo Paolo",
+            "pais": "Italia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.3631
+        }
+    ]
+}

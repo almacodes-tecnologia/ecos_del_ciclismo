@@ -1,0 +1,170 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2014,
+    "distancia": 1286.9,
+    "desnivel": 0,
+    "tiempo": "32h 22' 50\"",
+    "ciclistasInscritos": 120,
+    "ciclistasFinalizados": 104,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "van Baarle Dylan",
+            "pais": "Países Bajos",
+            "equipo": "Garmin Sharp",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Kwiatkowski Michał",
+            "pais": "Polonia",
+            "equipo": "Omega Pharma - Quick-Step",
+            "ventaja": "+ 10 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Wiggins Bradley",
+            "pais": "Reino Unido",
+            "equipo": "Team Sky",
+            "ventaja": "+ 22 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Zardini Edoardo",
+            "pais": "Italia",
+            "equipo": "Bardiani - CSF Pro Team",
+            "ventaja": "+ 37 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Roche Nicolas",
+            "pais": "Irlanda",
+            "equipo": "Tinkoff - Saxo",
+            "ventaja": "+ 42 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Izagirre Ion",
+            "pais": "España",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 46 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Chavanel Sylvain",
+            "pais": "Francia",
+            "equipo": "IAM Cycling",
+            "ventaja": "+ 50 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Dowsett Alex",
+            "pais": "Reino Unido",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 54 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Bárta Jan",
+            "pais": "República Checa",
+            "equipo": "Team NetApp - Endura",
+            "ventaja": "+ 1 min 9 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Teuns Dylan",
+            "pais": "Bélgica",
+            "equipo": "BMC Racing Team",
+            "ventaja": "+ 1 min 10 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Kwiatkowski Michał",
+        "pais": "Polonia",
+        "equipo": "Omega Pharma - Quick-Step"
+    },
+    "ganadorMontana": {
+        "nombre": "McNally Mark",
+        "pais": "Reino Unido",
+        "equipo": "An Post - Chain Reaction"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " IAM Cycling",
+        "pais": "Suiza"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Kittel Marcel",
+            "pais": "Alemania",
+            "distancia": 104.8,
+            "desnivel": 0,
+            "velocidadMedia": 46.04
+        },
+        {
+            "etapa": 2,
+            "nombre": "Renshaw Mark",
+            "pais": "Australia",
+            "distancia": 200.8,
+            "desnivel": 0,
+            "velocidadMedia": 43.2
+        },
+        {
+            "etapa": 3,
+            "nombre": "Zardini Edoardo",
+            "pais": "Italia",
+            "distancia": 179.9,
+            "desnivel": 0,
+            "velocidadMedia": 39.25
+        },
+        {
+            "etapa": 4,
+            "nombre": "Kwiatkowski Michał",
+            "pais": "Polonia",
+            "distancia": 184.6,
+            "desnivel": 0,
+            "velocidadMedia": 42.74
+        },
+        {
+            "etapa": 5,
+            "nombre": "Brändle Matthias",
+            "pais": "Austria",
+            "distancia": 177.3,
+            "desnivel": 0,
+            "velocidadMedia": 39.1
+        },
+        {
+            "etapa": 6,
+            "nombre": "Brändle Matthias",
+            "pais": "Austria",
+            "distancia": 205.6,
+            "desnivel": 0,
+            "velocidadMedia": 43.31
+        },
+        {
+            "etapa": 7,
+            "nombre": "Vermote Julien",
+            "pais": "Bélgica",
+            "distancia": 225.1,
+            "desnivel": 0,
+            "velocidadMedia": 43.21
+        },
+        {
+            "etapa": 8,
+            "nombre": "Wiggins Bradley",
+            "pais": "Reino Unido",
+            "distancia": 8.8,
+            "desnivel": 0,
+            "velocidadMedia": 53.69
+        },
+        {
+            "etapa": 8,
+            "nombre": "Kittel Marcel",
+            "pais": "Alemania",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 42.4806
+        }
+    ]
+}

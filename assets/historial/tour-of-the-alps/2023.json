@@ -1,0 +1,142 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2023,
+    "distancia": 752.6,
+    "desnivel": 15192,
+    "tiempo": "19h 29' 50\"",
+    "ciclistasInscritos": 128,
+    "ciclistasFinalizados": 74,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Geoghegan Hart Tao",
+            "pais": "Reino Unido",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Carthy Hugh",
+            "pais": "Reino Unido",
+            "equipo": "EF Education - EasyPost",
+            "ventaja": "+ 22 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Haig Jack",
+            "pais": "Australia",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 28 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Cepeda Jefferson Alexander",
+            "pais": "Ecuador",
+            "equipo": "EF Education - EasyPost",
+            "ventaja": "+ 36 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Fortunato Lorenzo",
+            "pais": "Italia",
+            "equipo": "EOLO-Kometa",
+            "ventaja": "+ 38 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Kämna Lennard",
+            "pais": "Alemania",
+            "equipo": "BORA - hansgrohe",
+            "ventaja": "+ 45 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Sivakov Pavel",
+            "pais": "Francia",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 56 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Buitrago Santiago",
+            "pais": "Colombia",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 58 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Gall Felix",
+            "pais": "Austria",
+            "equipo": "AG2R Citroën Team",
+            "ventaja": "+ 1 min 20 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Træen Torstein",
+            "pais": "Noruega",
+            "equipo": "Uno-X Pro Cycling Team",
+            "ventaja": "+ 1 min 34 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Geoghegan Hart Tao",
+        "pais": "Reino Unido",
+        "equipo": "INEOS Grenadiers"
+    },
+    "ganadorMontana": {
+        "nombre": "Samitier Sergio",
+        "pais": "España",
+        "equipo": "Movistar Team"
+    },
+    "ganadorJovenes": {
+        "nombre": "Poole Max",
+        "pais": "Reino Unido",
+        "equipo": "Team DSM"
+    },
+    "ganadorEquipos": {
+        "nombre": " BORA - hansgrohe",
+        "pais": "Alemania"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Geoghegan Hart Tao",
+            "pais": "Reino Unido",
+            "distancia": 127.5,
+            "desnivel": 2573,
+            "velocidadMedia": 38.636
+        },
+        {
+            "etapa": 2,
+            "nombre": "Geoghegan Hart Tao",
+            "pais": "Reino Unido",
+            "distancia": 165.2,
+            "desnivel": 2882,
+            "velocidadMedia": 41.7
+        },
+        {
+            "etapa": 3,
+            "nombre": "Kämna Lennard",
+            "pais": "Alemania",
+            "distancia": 162.5,
+            "desnivel": 2793,
+            "velocidadMedia": 39.599
+        },
+        {
+            "etapa": 4,
+            "nombre": "Mühlberger Gregor",
+            "pais": "Austria",
+            "distancia": 152.9,
+            "desnivel": 4011,
+            "velocidadMedia": 35.713
+        },
+        {
+            "etapa": 5,
+            "nombre": "Carr Simon",
+            "pais": "Reino Unido",
+            "distancia": 144.5,
+            "desnivel": 2933,
+            "velocidadMedia": 38.798
+        }
+    ]
+}

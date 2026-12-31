@@ -1,0 +1,138 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2017,
+    "distancia": 585.5,
+    "desnivel": 10898,
+    "tiempo": "20h 49' 37\"",
+    "ciclistasInscritos": 139,
+    "ciclistasFinalizados": 110,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Thomas Geraint",
+            "pais": "Reino Unido",
+            "equipo": "Team Sky",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Pinot Thibaut",
+            "pais": "Francia",
+            "equipo": "FDJ",
+            "ventaja": "+ 7 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 20 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Scarponi Michele",
+            "pais": "Italia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 27 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Landa Mikel",
+            "pais": "España",
+            "equipo": "Team Sky",
+            "ventaja": "+ 42 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Rolland Pierre",
+            "pais": "Francia",
+            "equipo": "Cannondale - Drapac Pro Cycling Team",
+            "ventaja": "+ 52 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Buchmann Emanuel",
+            "pais": "Alemania",
+            "equipo": "BORA - hansgrohe",
+            "ventaja": "+ 54 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Celano Danilo",
+            "pais": "Italia",
+            "equipo": "Italy",
+            "ventaja": "+ 54 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Bernal Egan",
+            "pais": "Colombia",
+            "equipo": "Androni - Sidermec - Bottecchia",
+            "ventaja": "+ 1 min 2 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Torres Rodolfo Andrés",
+            "pais": "Colombia",
+            "equipo": "Androni - Sidermec - Bottecchia",
+            "ventaja": "+ 1 min 16 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Foliforov Alexander",
+        "pais": "Rusia",
+        "equipo": "Gazprom-RusVelo"
+    },
+    "ganadorJovenes": {
+        "nombre": "Bernal Egan",
+        "pais": "Colombia",
+        "equipo": "Androni - Sidermec - Bottecchia"
+    },
+    "ganadorEquipos": {
+        "nombre": " BMC Racing Team",
+        "pais": "Estados Unidos"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Scarponi Michele",
+            "pais": "Italia",
+            "distancia": 142.3,
+            "desnivel": 2167,
+            "velocidadMedia": 40.23
+        },
+        {
+            "etapa": 2,
+            "nombre": "Dennis Rohan",
+            "pais": "Australia",
+            "distancia": 140.4,
+            "desnivel": 1868,
+            "velocidadMedia": 42.07
+        },
+        {
+            "etapa": 3,
+            "nombre": "Thomas Geraint",
+            "pais": "Reino Unido",
+            "distancia": 137.5,
+            "desnivel": 3083,
+            "velocidadMedia": 36.21
+        },
+        {
+            "etapa": 4,
+            "nombre": "Montaguti Matteo",
+            "pais": "Italia",
+            "distancia": 165.3,
+            "desnivel": 3780,
+            "velocidadMedia": 33.44
+        },
+        {
+            "etapa": 5,
+            "nombre": "Pinot Thibaut",
+            "pais": "Francia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 37.6863
+        }
+    ]
+}

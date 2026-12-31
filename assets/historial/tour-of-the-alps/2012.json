@@ -1,0 +1,130 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2012,
+    "distancia": 334.1,
+    "desnivel": 5679,
+    "tiempo": "12h 57' 47\"",
+    "ciclistasInscritos": 132,
+    "ciclistasFinalizados": 105,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "equipo": "Colnago - CSF Inox",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Cunego Damiano",
+            "pais": "Italia",
+            "equipo": "Lampre - ISD",
+            "ventaja": "+ 40 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Szmyd Sylwester",
+            "pais": "Polonia",
+            "equipo": "Liquigas - Cannondale",
+            "ventaja": "+ 1 min 4 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Betancur Carlos",
+            "pais": "Colombia",
+            "equipo": "Acqua & Sapone",
+            "ventaja": "+ 1 min 42 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Rujano José Humberto",
+            "pais": "Venezuela",
+            "equipo": "Androni Giocattoli - Venezuela",
+            "ventaja": "+ 2 min 7 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Kreuziger Roman",
+            "pais": "República Checa",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 2 min 33 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Dupont Hubert",
+            "pais": "Francia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 2 min 34 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Atapuma Darwin",
+            "pais": "Colombia",
+            "equipo": "Colombia - Coldeportes",
+            "ventaja": "+ 3 min 55 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Pinotti Marco",
+            "pais": "Italia",
+            "equipo": "BMC Racing Team",
+            "ventaja": "+ 4 min 1 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Frank Mathias",
+            "pais": "Suiza",
+            "equipo": "BMC Racing Team",
+            "ventaja": "+ 4 min 5 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Pozzovivo Domenico",
+        "pais": "Italia",
+        "equipo": "Colnago - CSF Inox"
+    },
+    "ganadorJovenes": {
+        "nombre": "Betancur Carlos",
+        "pais": "Colombia",
+        "equipo": "Acqua & Sapone"
+    },
+    "ganadorEquipos": {
+        "nombre": " Androni Giocattoli - Venezuela",
+        "pais": "Italia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Phinney Taylor",
+            "pais": "Estados Unidos",
+            "distancia": 14.3,
+            "desnivel": 128,
+            "velocidadMedia": 54.189
+        },
+        {
+            "etapa": 2,
+            "nombre": "Cunego Damiano",
+            "pais": "Italia",
+            "distancia": 152.0,
+            "desnivel": 2917,
+            "velocidadMedia": 38.079
+        },
+        {
+            "etapa": 3,
+            "nombre": null,
+            "pais": null,
+            "distancia": 167.8,
+            "desnivel": 2634,
+            "velocidadMedia": 41.189
+        },
+        {
+            "etapa": 4,
+            "nombre": "Atapuma Darwin",
+            "pais": "Colombia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.4542
+        }
+    ]
+}

@@ -1,0 +1,138 @@
+{
+    "idCarrera": "alula-tour",
+    "anio": 2022,
+    "distancia": 831.3,
+    "desnivel": 5693,
+    "tiempo": "20h 05' 48\"",
+    "ciclistasInscritos": 96,
+    "ciclistasFinalizados": 86,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Van Gils Maxim",
+            "pais": "Bélgica",
+            "equipo": "Lotto Soudal",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Buitrago Santiago",
+            "pais": "Colombia",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 36 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Costa Rui",
+            "pais": "Portugal",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 48 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Declercq Tim",
+            "pais": "Bélgica",
+            "equipo": "Quick-Step Alpha Vinyl Team",
+            "ventaja": "+ 52 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "van Poppel Danny",
+            "pais": "Países Bajos",
+            "equipo": "BORA - hansgrohe",
+            "ventaja": "+ 54 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Oss Daniel",
+            "pais": "Italia",
+            "equipo": "TotalEnergies",
+            "ventaja": "+ 57 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Charmig Anthon",
+            "pais": "Dinamarca",
+            "equipo": "Uno-X Pro Cycling Team",
+            "ventaja": "+ 1 min 29 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Geniez Alexandre",
+            "pais": "Francia",
+            "equipo": "TotalEnergies",
+            "ventaja": "+ 1 min 36 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Declercq Benjamin",
+            "pais": "Bélgica",
+            "equipo": "Team Arkéa Samsic",
+            "ventaja": "+ 1 min 45 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Renard Alexis",
+            "pais": "Francia",
+            "equipo": "Cofidis",
+            "ventaja": "+ 1 min 45 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Groenewegen Dylan",
+        "pais": "Países Bajos",
+        "equipo": "Team BikeExchange - Jayco"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Van Gils Maxim",
+        "pais": "Bélgica",
+        "equipo": "Lotto Soudal"
+    },
+    "ganadorEquipos": {
+        "nombre": " Quick-Step Alpha Vinyl Team",
+        "pais": "Bélgica"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Ewan Caleb",
+            "pais": "Australia",
+            "distancia": 198.0,
+            "desnivel": 1117,
+            "velocidadMedia": 42.148
+        },
+        {
+            "etapa": 2,
+            "nombre": "Buitrago Santiago",
+            "pais": "Colombia",
+            "distancia": 163.9,
+            "desnivel": 1669,
+            "velocidadMedia": 43.931
+        },
+        {
+            "etapa": 3,
+            "nombre": "Groenewegen Dylan",
+            "pais": "Países Bajos",
+            "distancia": 181.2,
+            "desnivel": 854,
+            "velocidadMedia": 34.917
+        },
+        {
+            "etapa": 4,
+            "nombre": "Van Gils Maxim",
+            "pais": "Bélgica",
+            "distancia": 149.3,
+            "desnivel": 1300,
+            "velocidadMedia": 42.126
+        },
+        {
+            "etapa": 5,
+            "nombre": "Groenewegen Dylan",
+            "pais": "Países Bajos",
+            "distancia": 138.9,
+            "desnivel": 753,
+            "velocidadMedia": 47.307
+        }
+    ]
+}

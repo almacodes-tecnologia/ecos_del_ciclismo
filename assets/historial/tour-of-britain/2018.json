@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2018,
+    "distancia": 1058.3,
+    "desnivel": 11293,
+    "tiempo": "26h 25' 58\"",
+    "ciclistasInscritos": 120,
+    "ciclistasFinalizados": 106,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Alaphilippe Julian",
+            "pais": "Francia",
+            "equipo": "Quick-Step Floors",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Poels Wout",
+            "pais": "Países Bajos",
+            "equipo": "Team Sky",
+            "ventaja": "+ 17 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Roglič Primož",
+            "pais": "Eslovenia",
+            "equipo": "Team LottoNL-Jumbo",
+            "ventaja": "+ 33 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Bevin Patrick",
+            "pais": "Nueva Zelanda",
+            "equipo": "BMC Racing Team",
+            "ventaja": "+ 42 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Jungels Bob",
+            "pais": "Luxemburgo",
+            "equipo": "Quick-Step Floors",
+            "ventaja": "+ 51 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Sütterlin Jasha",
+            "pais": "Alemania",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 58 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Powless Neilson",
+            "pais": "Estados Unidos",
+            "equipo": "Team LottoNL-Jumbo",
+            "ventaja": "+ 1 min 10 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Strakhov Dmitry",
+            "pais": "Rusia",
+            "equipo": "Team Katusha Alpecin",
+            "ventaja": "+ 1 min 21 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Hamilton Chris",
+            "pais": "Australia",
+            "equipo": "Team Sunweb",
+            "ventaja": "+ 1 min 28 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Eenkhoorn Pascal",
+            "pais": "Países Bajos",
+            "equipo": "Team LottoNL-Jumbo",
+            "ventaja": "+ 1 min 34 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Bevin Patrick",
+        "pais": "Nueva Zelanda",
+        "equipo": "BMC Racing Team"
+    },
+    "ganadorMontana": {
+        "nombre": "Dlamini Nic",
+        "pais": "Sudáfrica",
+        "equipo": "Team Dimension Data"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Team LottoNL-Jumbo",
+        "pais": "Países Bajos"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 174.8,
+            "desnivel": 1575,
+            "velocidadMedia": 43.54
+        },
+        {
+            "etapa": 2,
+            "nombre": "Meyer Cameron",
+            "pais": "Australia",
+            "distancia": 174.9,
+            "desnivel": 2319,
+            "velocidadMedia": 41.19
+        },
+        {
+            "etapa": 3,
+            "nombre": "Alaphilippe Julian",
+            "pais": "Francia",
+            "distancia": 127.2,
+            "desnivel": 1359,
+            "velocidadMedia": 45.51
+        },
+        {
+            "etapa": 4,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 183.5,
+            "desnivel": 1782,
+            "velocidadMedia": 42.01
+        },
+        {
+            "etapa": 5,
+            "nombre": "Bouwman Koen",
+            "pais": "Países Bajos",
+            "distancia": 14.0,
+            "desnivel": 393,
+            "velocidadMedia": 42.82
+        },
+        {
+            "etapa": 6,
+            "nombre": "Poels Wout",
+            "pais": "Países Bajos",
+            "distancia": 168.3,
+            "desnivel": 2279,
+            "velocidadMedia": 41.75
+        },
+        {
+            "etapa": 7,
+            "nombre": "Stannard Ian",
+            "pais": "Reino Unido",
+            "distancia": 215.6,
+            "desnivel": 1586,
+            "velocidadMedia": 43.64
+        },
+        {
+            "etapa": 8,
+            "nombre": "Ewan Caleb",
+            "pais": "Australia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 42.9419
+        }
+    ]
+}

@@ -1,0 +1,103 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2001,
+    "distancia": 679.5,
+    "desnivel": 0,
+    "tiempo": "0h 00' 00\"",
+    "ciclistasInscritos": 5,
+    "ciclistasFinalizados": 3,
+    "clasificacionGeneral": [
+        {
+            "puesto": 2,
+            "nombre": "Mizbani Ghader",
+            "pais": "Irán",
+            "equipo": "",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Lavrenenko Sergey",
+            "pais": "Kazajistán",
+            "equipo": "",
+            "ventaja": "0"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {},
+    "ganadorJovenes": {},
+    "ganadorEquipos": {},
+    "etapas": [
+        {
+            "etapa": null,
+            "nombre": "Lavrenenko Sergey",
+            "pais": "Kazajistán",
+            "distancia": 3.5,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 1,
+            "nombre": "Mutlu Mert",
+            "pais": "Turquía",
+            "distancia": 146.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 2,
+            "nombre": "Kiral Nevzat",
+            "pais": "Turquía",
+            "distancia": 171.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 3,
+            "nombre": "Mizbani Ghader",
+            "pais": "Irán",
+            "distancia": 100.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 4,
+            "nombre": null,
+            "pais": null,
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 5,
+            "nombre": "Mizbani Ghader",
+            "pais": "Irán",
+            "distancia": 94.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 6,
+            "nombre": "Kravchenko Vadim",
+            "pais": "Kazajistán",
+            "distancia": 165.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 7,
+            "nombre": null,
+            "pais": null,
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 8,
+            "nombre": "Kiral Nevzat",
+            "pais": "Turquía",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        }
+    ]
+}

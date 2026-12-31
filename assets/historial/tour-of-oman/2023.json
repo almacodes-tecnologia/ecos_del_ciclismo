@@ -1,0 +1,138 @@
+{
+    "idCarrera": "tour-of-oman",
+    "anio": 2023,
+    "distancia": 830.3,
+    "desnivel": 7859,
+    "tiempo": "19h 56' 21\"",
+    "ciclistasInscritos": 124,
+    "ciclistasFinalizados": 116,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Jorgenson Matteo",
+            "pais": "Estados Unidos",
+            "equipo": "Movistar Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Vansevenant Mauri",
+            "pais": "Bélgica",
+            "equipo": "Soudal Quick-Step",
+            "ventaja": "+ 1 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Bouchard Geoffrey",
+            "pais": "Francia",
+            "equipo": "AG2R Citroën Team",
+            "ventaja": "+ 28 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Taaramäe Rein",
+            "pais": "Estonia",
+            "equipo": "Intermarché - Circus - Wanty",
+            "ventaja": "+ 46 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Ulissi Diego",
+            "pais": "Italia",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 48 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Van Gils Maxim",
+            "pais": "Bélgica",
+            "equipo": "Lotto Dstny",
+            "ventaja": "+ 58 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Herrada Jesús",
+            "pais": "España",
+            "equipo": "Cofidis",
+            "ventaja": "+ 1 min 20 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Rodríguez Cristián",
+            "pais": "España",
+            "equipo": "Team Arkéa Samsic",
+            "ventaja": "+ 1 min 22 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Uijtdebroeks Cian",
+            "pais": "Bélgica",
+            "equipo": "BORA - hansgrohe",
+            "ventaja": "+ 1 min 36 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Verona Carlos",
+            "pais": "España",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 1 min 37 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Jorgenson Matteo",
+        "pais": "Estados Unidos",
+        "equipo": "Movistar Team"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Jorgenson Matteo",
+        "pais": "Estados Unidos",
+        "equipo": "Movistar Team"
+    },
+    "ganadorEquipos": {
+        "nombre": " BORA - hansgrohe",
+        "pais": "Alemania"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Merlier Tim",
+            "pais": "Bélgica",
+            "distancia": 147.4,
+            "desnivel": 807,
+            "velocidadMedia": 41.915
+        },
+        {
+            "etapa": 2,
+            "nombre": "Herrada Jesús",
+            "pais": "España",
+            "distancia": 174.0,
+            "desnivel": 2051,
+            "velocidadMedia": 39.982
+        },
+        {
+            "etapa": 3,
+            "nombre": "Jorgenson Matteo",
+            "pais": "Estados Unidos",
+            "distancia": 151.8,
+            "desnivel": 1584,
+            "velocidadMedia": 42.591
+        },
+        {
+            "etapa": 4,
+            "nombre": "Ulissi Diego",
+            "pais": "Italia",
+            "distancia": 204.9,
+            "desnivel": 1447,
+            "velocidadMedia": 44.415
+        },
+        {
+            "etapa": 5,
+            "nombre": "Vansevenant Mauri",
+            "pais": "Bélgica",
+            "distancia": 152.2,
+            "desnivel": 1970,
+            "velocidadMedia": 39.051
+        }
+    ]
+}

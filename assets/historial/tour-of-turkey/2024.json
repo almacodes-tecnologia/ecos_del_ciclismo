@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2024,
+    "distancia": 1179.4,
+    "desnivel": 14695,
+    "tiempo": "25h 53' 09\"",
+    "ciclistasInscritos": 172,
+    "ciclistasFinalizados": 150,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "van den Broek Frank",
+            "pais": "Países Bajos",
+            "equipo": "Team dsm-firmenich PostNL",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Kudus Merhawi",
+            "pais": "Eritrea",
+            "equipo": "Terengganu Cycling Team",
+            "ventaja": "+ 4 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Double Paul",
+            "pais": "Reino Unido",
+            "equipo": "Team Polti Kometa",
+            "ventaja": "+ 9 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Eyob Metkel",
+            "pais": "Eritrea",
+            "equipo": "Terengganu Cycling Team",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "López Harold Martín",
+            "pais": "Ecuador",
+            "equipo": "Astana Qazaqstan Team",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Loockx Lander",
+            "pais": "Bélgica",
+            "equipo": "TDT - Unibet Cycling Team",
+            "ventaja": "+ 26 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Hajek Alexander",
+            "pais": "Austria",
+            "equipo": "BORA - hansgrohe",
+            "ventaja": "+ 26 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Aparicio Mario",
+            "pais": "España",
+            "equipo": "Burgos - BH",
+            "ventaja": "+ 26 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Hagen Carl Fredrik",
+            "pais": "Noruega",
+            "equipo": "Q36.5 Pro Cycling Team",
+            "ventaja": "+ 26 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Langellotti Victor",
+            "pais": "Mónaco",
+            "equipo": "Burgos - BH",
+            "ventaja": "+ 44 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Andresen Tobias Lund",
+        "pais": "Dinamarca",
+        "equipo": "Team dsm-firmenich PostNL"
+    },
+    "ganadorMontana": {
+        "nombre": "Dorn Vinzent",
+        "pais": "Alemania",
+        "equipo": "BIKE AID"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Q36.5 Pro Cycling Team",
+        "pais": "Suiza"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Jakobsen Fabio",
+            "pais": "Países Bajos",
+            "distancia": 134.7,
+            "desnivel": 609,
+            "velocidadMedia": 45.86
+        },
+        {
+            "etapa": 2,
+            "nombre": "Kanter Max",
+            "pais": "Alemania",
+            "distancia": 190.6,
+            "desnivel": 2917,
+            "velocidadMedia": 40.372
+        },
+        {
+            "etapa": 3,
+            "nombre": "Lonardi Giovanni",
+            "pais": "Italia",
+            "distancia": 147.4,
+            "desnivel": 1953,
+            "velocidadMedia": 43.152
+        },
+        {
+            "etapa": 4,
+            "nombre": "Andresen Tobias Lund",
+            "pais": "Dinamarca",
+            "distancia": 137.9,
+            "desnivel": 2556,
+            "velocidadMedia": 39.456
+        },
+        {
+            "etapa": 5,
+            "nombre": "Andresen Tobias Lund",
+            "pais": "Dinamarca",
+            "distancia": 177.9,
+            "desnivel": 2144,
+            "velocidadMedia": 41.34
+        },
+        {
+            "etapa": 6,
+            "nombre": "van den Broek Frank",
+            "pais": "Países Bajos",
+            "distancia": 160.1,
+            "desnivel": 2635,
+            "velocidadMedia": 38.424
+        },
+        {
+            "etapa": 7,
+            "nombre": "Andresen Tobias Lund",
+            "pais": "Dinamarca",
+            "distancia": 125.4,
+            "desnivel": 1049,
+            "velocidadMedia": 44.009
+        },
+        {
+            "etapa": 8,
+            "nombre": "Maciejuk Filip",
+            "pais": "Polonia",
+            "distancia": 105.4,
+            "desnivel": 832,
+            "velocidadMedia": null
+        }
+    ]
+}

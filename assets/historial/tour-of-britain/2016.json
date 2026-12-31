@@ -1,0 +1,170 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2016,
+    "distancia": 1196.7,
+    "desnivel": 2000,
+    "tiempo": "31h 30' 45\"",
+    "ciclistasInscritos": 124,
+    "ciclistasFinalizados": 111,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Cummings Steve",
+            "pais": "Reino Unido",
+            "equipo": "Team Dimension Data",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Dennis Rohan",
+            "pais": "Australia",
+            "equipo": "BMC Racing Team",
+            "ventaja": "+ 26 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Dumoulin Tom",
+            "pais": "Países Bajos",
+            "equipo": "Team Giant - Alpecin",
+            "ventaja": "+ 38 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Gallopin Tony",
+            "pais": "Francia",
+            "equipo": "Lotto Soudal",
+            "ventaja": "+ 1 min 2 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "van Baarle Dylan",
+            "pais": "Países Bajos",
+            "equipo": "Cannondale - Drapac Pro Cycling Team",
+            "ventaja": "+ 1 min 21 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Roche Nicolas",
+            "pais": "Irlanda",
+            "equipo": "Team Sky",
+            "ventaja": "+ 1 min 26 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Meurisse Xandro",
+            "pais": "Bélgica",
+            "equipo": "Wanty - Groupe Gobert",
+            "ventaja": "+ 1 min 48 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Swift Ben",
+            "pais": "Reino Unido",
+            "equipo": "Team Sky",
+            "ventaja": "+ 1 min 52 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Vermote Julien",
+            "pais": "Bélgica",
+            "equipo": "Etixx - Quick Step",
+            "ventaja": "+ 2 min 12 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Mosca Jacopo",
+            "pais": "Italia",
+            "equipo": "Trek - Segafredo",
+            "ventaja": "+ 2 min 32 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Groenewegen Dylan",
+        "pais": "Países Bajos",
+        "equipo": "Team LottoNL-Jumbo"
+    },
+    "ganadorMontana": {
+        "nombre": "Meurisse Xandro",
+        "pais": "Bélgica",
+        "equipo": "Wanty - Groupe Gobert"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Team Sky",
+        "pais": "Reino Unido"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 161.6,
+            "desnivel": 0,
+            "velocidadMedia": 41.67
+        },
+        {
+            "etapa": 2,
+            "nombre": "Vermote Julien",
+            "pais": "Bélgica",
+            "distancia": 188.2,
+            "desnivel": 2000,
+            "velocidadMedia": 40.21
+        },
+        {
+            "etapa": 3,
+            "nombre": "Stannard Ian",
+            "pais": "Reino Unido",
+            "distancia": 179.4,
+            "desnivel": 0,
+            "velocidadMedia": 42.34
+        },
+        {
+            "etapa": 4,
+            "nombre": "Groenewegen Dylan",
+            "pais": "Países Bajos",
+            "distancia": 218.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.78
+        },
+        {
+            "etapa": 5,
+            "nombre": "Bauer Jack",
+            "pais": "Nueva Zelanda",
+            "distancia": 194.5,
+            "desnivel": 0,
+            "velocidadMedia": 40.89
+        },
+        {
+            "etapa": 6,
+            "nombre": "Poels Wout",
+            "pais": "Países Bajos",
+            "distancia": 150.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.1
+        },
+        {
+            "etapa": 7,
+            "nombre": "Martin Tony",
+            "pais": "Alemania",
+            "distancia": 15.0,
+            "desnivel": 0,
+            "velocidadMedia": 49.72
+        },
+        {
+            "etapa": 7,
+            "nombre": "Dennis Rohan",
+            "pais": "Australia",
+            "distancia": 90.0,
+            "desnivel": 0,
+            "velocidadMedia": 45.49
+        },
+        {
+            "etapa": 8,
+            "nombre": "Ewan Caleb",
+            "pais": "Australia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 41.1466
+        }
+    ]
+}

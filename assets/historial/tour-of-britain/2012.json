@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2012,
+    "distancia": 1349.9,
+    "desnivel": 0,
+    "tiempo": "33h 11' 22\"",
+    "ciclistasInscritos": 100,
+    "ciclistasFinalizados": 76,
+    "clasificacionGeneral": [
+        {
+            "puesto": null,
+            "nombre": "Tiernan-Locke Jonathan",
+            "pais": "Reino Unido",
+            "equipo": "Endura Racing",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 1,
+            "nombre": "Haas Nathan",
+            "pais": "Australia",
+            "equipo": "Garmin Sharp",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Caruso Damiano",
+            "pais": "Italia",
+            "equipo": "Liquigas - Cannondale",
+            "ventaja": "+ 23 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Howard Leigh",
+            "pais": "Australia",
+            "equipo": "Orica GreenEDGE",
+            "ventaja": "+ 1 min 2 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Jones Chris",
+            "pais": "Estados Unidos",
+            "equipo": "UnitedHealthcare Presented by Maxxis",
+            "ventaja": "+ 1 min 12 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Huzarski Bartosz",
+            "pais": "Polonia",
+            "equipo": "Team NetApp",
+            "ventaja": "+ 2 min 1 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Lelay David",
+            "pais": "Francia",
+            "equipo": "Saur - Sojasun",
+            "ventaja": "+ 2 min 1 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "van Poppel Boy",
+            "pais": "Países Bajos",
+            "equipo": "UnitedHealthcare Presented by Maxxis",
+            "ventaja": "+ 2 min 14 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Knees Christian",
+            "pais": "Alemania",
+            "equipo": "Sky Procycling",
+            "ventaja": "+ 2 min 35 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Coppel Jérôme",
+            "pais": "Francia",
+            "equipo": "Saur - Sojasun",
+            "ventaja": "+ 4 min 30 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "van Poppel Boy",
+        "pais": "Países Bajos",
+        "equipo": "UnitedHealthcare Presented by Maxxis"
+    },
+    "ganadorMontana": {
+        "nombre": "House Kristian",
+        "pais": "Reino Unido",
+        "equipo": "Rapha Condor"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Saur - Sojasun",
+        "pais": "Francia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Rowe Luke",
+            "pais": "Reino Unido",
+            "distancia": 199.6,
+            "desnivel": 0,
+            "velocidadMedia": 41.844
+        },
+        {
+            "etapa": 2,
+            "nombre": "Howard Leigh",
+            "pais": "Australia",
+            "distancia": 177.8,
+            "desnivel": 0,
+            "velocidadMedia": 39.985
+        },
+        {
+            "etapa": 3,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 161.4,
+            "desnivel": 0,
+            "velocidadMedia": 39.045
+        },
+        {
+            "etapa": 4,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 156.0,
+            "desnivel": 0,
+            "velocidadMedia": 40.423
+        },
+        {
+            "etapa": 5,
+            "nombre": "de Maar Marc",
+            "pais": "Curazao",
+            "distancia": 146.9,
+            "desnivel": 0,
+            "velocidadMedia": 41.914
+        },
+        {
+            "etapa": 6,
+            "nombre": "König Leopold",
+            "pais": "República Checa",
+            "distancia": 189.8,
+            "desnivel": 0,
+            "velocidadMedia": 40.916
+        },
+        {
+            "etapa": 7,
+            "nombre": "Urtasun Pablo",
+            "pais": "España",
+            "distancia": 170.7,
+            "desnivel": 0,
+            "velocidadMedia": 39.821
+        },
+        {
+            "etapa": 8,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 147.7,
+            "desnivel": 0,
+            "velocidadMedia": 41.618
+        }
+    ]
+}

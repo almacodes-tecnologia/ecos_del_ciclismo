@@ -1,0 +1,146 @@
+{
+    "idCarrera": "tour-of-oman",
+    "anio": 2016,
+    "distancia": 780.5,
+    "desnivel": 9944,
+    "tiempo": "22h 25' 25\"",
+    "ciclistasInscritos": 141,
+    "ciclistasFinalizados": 135,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Nibali Vincenzo",
+            "pais": "Italia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Bardet Romain",
+            "pais": "Francia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 15 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Fuglsang Jakob",
+            "pais": "Dinamarca",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Dumoulin Tom",
+            "pais": "Países Bajos",
+            "equipo": "Team Giant - Alpecin",
+            "ventaja": "+ 40 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Costa Rui",
+            "pais": "Portugal",
+            "equipo": "Lampre - Merida",
+            "ventaja": "+ 54 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "equipo": "Team Dimension Data",
+            "ventaja": "+ 1 min 6 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Canty Brendan",
+            "pais": "Australia",
+            "equipo": "Drapac Professional Cycling",
+            "ventaja": "+ 1 min 31 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 1 min 38 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Kudus Merhawi",
+            "pais": "Eritrea",
+            "equipo": "Team Dimension Data",
+            "ventaja": "+ 1 min 56 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Brambilla Gianluca",
+            "pais": "Italia",
+            "equipo": "Etixx - Quick Step",
+            "ventaja": "+ 1 min 59 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Boasson Hagen Edvald",
+        "pais": "Noruega",
+        "equipo": "Team Dimension Data"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Canty Brendan",
+        "pais": "Australia",
+        "equipo": "Drapac Professional Cycling"
+    },
+    "ganadorEquipos": {
+        "nombre": " Team Dimension Data",
+        "pais": "Sudáfrica"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Jungels Bob",
+            "pais": "Luxemburgo",
+            "distancia": 145.5,
+            "desnivel": 1772,
+            "velocidadMedia": 40.13
+        },
+        {
+            "etapa": 2,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "distancia": 162.0,
+            "desnivel": 1817,
+            "velocidadMedia": 38.57
+        },
+        {
+            "etapa": 3,
+            "nombre": "Kristoff Alexander",
+            "pais": "Noruega",
+            "distancia": 176.5,
+            "desnivel": 717,
+            "velocidadMedia": 43.51
+        },
+        {
+            "etapa": 4,
+            "nombre": "Nibali Vincenzo",
+            "pais": "Italia",
+            "distancia": 177.0,
+            "desnivel": 2885,
+            "velocidadMedia": 39.95
+        },
+        {
+            "etapa": 5,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "distancia": 119.5,
+            "desnivel": 2753,
+            "velocidadMedia": 38.65
+        },
+        {
+            "etapa": 6,
+            "nombre": "Kristoff Alexander",
+            "pais": "Noruega",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 40.6188
+        }
+    ]
+}

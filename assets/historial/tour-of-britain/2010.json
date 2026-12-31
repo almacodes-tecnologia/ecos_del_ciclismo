@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2010,
+    "distancia": 1228.4,
+    "desnivel": 0,
+    "tiempo": "29h 23' 47\"",
+    "ciclistasInscritos": 102,
+    "ciclistasFinalizados": 78,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Albasini Michael",
+            "pais": "Suiza",
+            "equipo": "Team HTC - Columbia ",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Božič Borut",
+            "pais": "Eslovenia",
+            "equipo": "Vacansoleil",
+            "ventaja": "+ 1 min 5 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Henderson Gregory",
+            "pais": "Nueva Zelanda",
+            "equipo": "Sky Procycling",
+            "ventaja": "+ 1 min 10 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Porte Richie",
+            "pais": "Australia",
+            "equipo": "Saxo Bank ",
+            "ventaja": "+ 1 min 13 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Hoogerland Johnny",
+            "pais": "Países Bajos",
+            "equipo": "Vacansoleil",
+            "ventaja": "+ 1 min 32 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Sinkewitz Patrik",
+            "pais": "Alemania",
+            "equipo": "ISD - Neri",
+            "ventaja": "+ 2 min 12 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Meier Christian",
+            "pais": "Canadá",
+            "equipo": "Team Garmin - Transitions",
+            "ventaja": "+ 2 min 30 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Partridge Rob",
+            "pais": "Reino Unido",
+            "equipo": "Endura Racing",
+            "ventaja": "+ 2 min 32 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "de Kort Koen",
+            "pais": "Países Bajos",
+            "equipo": "Skil - Shimano",
+            "ventaja": "+ 2 min 35 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Frapporti Marco",
+            "pais": "Italia",
+            "equipo": "Colnago - CSF Inox",
+            "ventaja": "+ 3 min 31 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Henderson Gregory",
+        "pais": "Nueva Zelanda",
+        "equipo": "Sky Procycling"
+    },
+    "ganadorMontana": {
+        "nombre": "Hoogerland Johnny",
+        "pais": "Países Bajos",
+        "equipo": "Vacansoleil"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Vacansoleil",
+        "pais": "Países Bajos"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 132.6,
+            "desnivel": 0,
+            "velocidadMedia": 40.427
+        },
+        {
+            "etapa": 2,
+            "nombre": "Henderson Gregory",
+            "pais": "Nueva Zelanda",
+            "distancia": 160.5,
+            "desnivel": 0,
+            "velocidadMedia": 40.147
+        },
+        {
+            "etapa": 3,
+            "nombre": "Albasini Michael",
+            "pais": "Suiza",
+            "distancia": 149.7,
+            "desnivel": 0,
+            "velocidadMedia": 40.652
+        },
+        {
+            "etapa": 4,
+            "nombre": "Poels Wout",
+            "pais": "Países Bajos",
+            "distancia": 171.3,
+            "desnivel": 0,
+            "velocidadMedia": 37.98
+        },
+        {
+            "etapa": 5,
+            "nombre": "Frapporti Marco",
+            "pais": "Italia",
+            "distancia": 176.0,
+            "desnivel": 0,
+            "velocidadMedia": 41.223
+        },
+        {
+            "etapa": 6,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 190.0,
+            "desnivel": 0,
+            "velocidadMedia": 45.768
+        },
+        {
+            "etapa": 7,
+            "nombre": "Božič Borut",
+            "pais": "Eslovenia",
+            "distancia": 152.3,
+            "desnivel": 0,
+            "velocidadMedia": 44.739
+        },
+        {
+            "etapa": 8,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 96.0,
+            "desnivel": 0,
+            "velocidadMedia": 49.182
+        }
+    ]
+}

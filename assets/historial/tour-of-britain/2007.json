@@ -1,0 +1,154 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2007,
+    "distancia": 915.4,
+    "desnivel": 0,
+    "tiempo": "21h 21' 33\"",
+    "ciclistasInscritos": 101,
+    "ciclistasFinalizados": 83,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Feillu Romain",
+            "pais": "Francia",
+            "equipo": "Agritubel",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Palomares Adrián",
+            "pais": "España",
+            "equipo": "Fuerteventura - Canarias",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Roberts Luke",
+            "pais": "Australia",
+            "equipo": "CSC ProTeam",
+            "ventaja": "+ 6 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Garrido Martin Gerardo",
+            "pais": "Argentina",
+            "equipo": "Duja - Tavira",
+            "ventaja": "+ 12 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Rooijakkers Piet",
+            "pais": "Países Bajos",
+            "equipo": "Skil - Shimano",
+            "ventaja": "+ 13 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Clarke Simon",
+            "pais": "Australia",
+            "equipo": "SouthAustralia.com-AIS",
+            "ventaja": "+ 17 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Tjallingii Maarten",
+            "pais": "Países Bajos",
+            "equipo": "Skil - Shimano",
+            "ventaja": "+ 17 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Bates Gene",
+            "pais": "Australia",
+            "equipo": "SouthAustralia.com-AIS",
+            "ventaja": "+ 18 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Muñoz David",
+            "pais": "España",
+            "equipo": "Fuerteventura - Canarias",
+            "ventaja": "+ 21 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Blanco David",
+            "pais": "España",
+            "equipo": "Duja - Tavira",
+            "ventaja": "+ 24 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Cavendish Mark",
+        "pais": "Reino Unido",
+        "equipo": "T-Mobile Team"
+    },
+    "ganadorMontana": {
+        "nombre": "Swift Ben",
+        "pais": "Reino Unido",
+        "equipo": "Barloworld"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Fuerteventura - Canarias",
+        "pais": "España"
+    },
+    "etapas": [
+        {
+            "etapa": null,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 2.5,
+            "desnivel": 0,
+            "velocidadMedia": 61.224
+        },
+        {
+            "etapa": 1,
+            "nombre": "Cavendish Mark",
+            "pais": "Reino Unido",
+            "distancia": 138.9,
+            "desnivel": 0,
+            "velocidadMedia": 44.385
+        },
+        {
+            "etapa": 2,
+            "nombre": "Trusov Nikolay",
+            "pais": "Rusia",
+            "distancia": 169.2,
+            "desnivel": 0,
+            "velocidadMedia": 42.5
+        },
+        {
+            "etapa": 3,
+            "nombre": "Goss Matthew",
+            "pais": "Australia",
+            "distancia": 152.5,
+            "desnivel": 0,
+            "velocidadMedia": 39.93
+        },
+        {
+            "etapa": 4,
+            "nombre": "Palomares Adrián",
+            "pais": "España",
+            "distancia": 125.7,
+            "desnivel": 0,
+            "velocidadMedia": 46.077
+        },
+        {
+            "etapa": 5,
+            "nombre": "Serov Alexander",
+            "pais": "Rusia",
+            "distancia": 170.1,
+            "desnivel": 0,
+            "velocidadMedia": 42.37
+        },
+        {
+            "etapa": 6,
+            "nombre": "Manning Paul",
+            "pais": "Reino Unido",
+            "distancia": 156.5,
+            "desnivel": 0,
+            "velocidadMedia": 44.49
+        }
+    ]
+}

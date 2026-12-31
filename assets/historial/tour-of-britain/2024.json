@@ -1,0 +1,150 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2024,
+    "distancia": 946.5,
+    "desnivel": 9457,
+    "tiempo": "21h 25' 14\"",
+    "ciclistasInscritos": 107,
+    "ciclistasFinalizados": 91,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Williams Stephen",
+            "pais": "Reino Unido",
+            "equipo": "Israel - Premier Tech",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Onley Oscar",
+            "pais": "Reino Unido",
+            "equipo": "Team dsm-firmenich PostNL",
+            "ventaja": "+ 16 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Donnenwirth Tom",
+            "pais": "Francia",
+            "equipo": "Decathlon AG2R La Mondiale Development Team",
+            "ventaja": "+ 36 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Donovan Mark",
+            "pais": "Reino Unido",
+            "equipo": "Q36.5 Pro Cycling Team",
+            "ventaja": "+ 40 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Blackmore Joseph",
+            "pais": "Reino Unido",
+            "equipo": "Israel - Premier Tech",
+            "ventaja": "+ 41 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Krijnsen Jelte",
+            "pais": "Países Bajos",
+            "equipo": "Q36.5 Pro Cycling Team",
+            "ventaja": "+ 1 min 39 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Zambanini Edoardo",
+            "pais": "Italia",
+            "equipo": "Bahrain - Victorious",
+            "ventaja": "+ 1 min 40 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Bregnhøj Mathias",
+            "pais": "Dinamarca",
+            "equipo": "Sabgal / Anicolor",
+            "ventaja": "+ 1 min 58 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Isidore Noa",
+            "pais": "Francia",
+            "equipo": "Decathlon AG2R La Mondiale Development Team",
+            "ventaja": "+ 1 min 58 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Flynn Sean",
+            "pais": "Reino Unido",
+            "equipo": "Team dsm-firmenich PostNL",
+            "ventaja": "+ 2 min 3 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Vernon Ethan",
+        "pais": "Reino Unido",
+        "equipo": "Israel - Premier Tech"
+    },
+    "ganadorMontana": {
+        "nombre": "Thornley Callum",
+        "pais": "Reino Unido",
+        "equipo": "Trinity Racing"
+    },
+    "ganadorJovenes": {
+        "nombre": "Onley Oscar",
+        "pais": "Reino Unido",
+        "equipo": "Team dsm-firmenich PostNL"
+    },
+    "ganadorEquipos": {
+        "nombre": " Israel - Premier Tech",
+        "pais": "Israel"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Magnier Paul",
+            "pais": "Francia",
+            "distancia": 181.9,
+            "desnivel": 1872,
+            "velocidadMedia": 43.353
+        },
+        {
+            "etapa": 2,
+            "nombre": "Williams Stephen",
+            "pais": "Reino Unido",
+            "distancia": 152.1,
+            "desnivel": 2178,
+            "velocidadMedia": 41.975
+        },
+        {
+            "etapa": 3,
+            "nombre": "Williams Stephen",
+            "pais": "Reino Unido",
+            "distancia": 166.0,
+            "desnivel": 2201,
+            "velocidadMedia": 43.295
+        },
+        {
+            "etapa": 4,
+            "nombre": "Magnier Paul",
+            "pais": "Francia",
+            "distancia": 138.5,
+            "desnivel": 1072,
+            "velocidadMedia": 43.304
+        },
+        {
+            "etapa": 5,
+            "nombre": "Magnier Paul",
+            "pais": "Francia",
+            "distancia": 149.6,
+            "desnivel": 1306,
+            "velocidadMedia": 46.714
+        },
+        {
+            "etapa": 6,
+            "nombre": "Govekar Matevž",
+            "pais": "Eslovenia",
+            "distancia": 158.4,
+            "desnivel": 828,
+            "velocidadMedia": 46.98
+        }
+    ]
+}

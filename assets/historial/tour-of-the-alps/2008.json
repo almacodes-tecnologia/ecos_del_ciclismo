@@ -1,0 +1,126 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2008,
+    "distancia": 360.7,
+    "desnivel": 0,
+    "tiempo": "14h 01' 09\"",
+    "ciclistasInscritos": 160,
+    "ciclistasFinalizados": 128,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Nibali Vincenzo",
+            "pais": "Italia",
+            "equipo": "Liquigas",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Garzelli Stefano",
+            "pais": "Italia",
+            "equipo": "Acqua & Sapone",
+            "ventaja": "+ 15 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "equipo": "CSF Group - Navigare",
+            "ventaja": "+ 31 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Golčer Jure",
+            "pais": "Eslovenia",
+            "equipo": "LPR Brakes - Ballan",
+            "ventaja": "+ 33 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Bellotti Francesco",
+            "pais": "Italia",
+            "equipo": "Barloworld",
+            "ventaja": "+ 34 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Baliani Fortunato",
+            "pais": "Italia",
+            "equipo": "CSF Group - Navigare",
+            "ventaja": "+ 43 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Sella Emanuele",
+            "pais": "Italia",
+            "equipo": "CSF Group - Navigare",
+            "ventaja": "+ 48 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Szmyd Sylwester",
+            "pais": "Polonia",
+            "equipo": "Lampre",
+            "ventaja": "+ 50 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Serpa José Rodolfo",
+            "pais": "Colombia",
+            "equipo": "Serramenti PVC Diquigiovanni-Androni Giocattoli",
+            "ventaja": "+ 51 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Petrov Evgeni",
+            "pais": "Rusia",
+            "equipo": "Tinkoff Credit Systems",
+            "ventaja": "+ 58 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Sella Emanuele",
+        "pais": "Italia",
+        "equipo": "CSF Group - Navigare"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " CSF Group - Navigare",
+        "pais": "Irlanda"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Zagorodnii Vladimir",
+            "pais": "Ucrania",
+            "distancia": 9.68,
+            "desnivel": 0,
+            "velocidadMedia": 52.17
+        },
+        {
+            "etapa": 2,
+            "nombre": "Garzelli Stefano",
+            "pais": "Italia",
+            "distancia": 178.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.083
+        },
+        {
+            "etapa": 3,
+            "nombre": "Nibali Vincenzo",
+            "pais": "Italia",
+            "distancia": 173.0,
+            "desnivel": 0,
+            "velocidadMedia": 37.92
+        },
+        {
+            "etapa": 4,
+            "nombre": "Garzelli Stefano",
+            "pais": "Italia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.489
+        }
+    ]
+}

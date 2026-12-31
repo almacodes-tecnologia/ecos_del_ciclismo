@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2019,
+    "distancia": 1101.0,
+    "desnivel": 10420,
+    "tiempo": "29h 47' 41\"",
+    "ciclistasInscritos": 120,
+    "ciclistasFinalizados": 106,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "van der Poel Mathieu",
+            "pais": "Países Bajos",
+            "equipo": "Corendon - Circus",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Trentin Matteo",
+            "pais": "Italia",
+            "equipo": "Mitchelton-Scott",
+            "ventaja": "+ 17 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "De Buyst Jasper",
+            "pais": "Bélgica",
+            "equipo": "Lotto Soudal",
+            "ventaja": "+ 50 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Sivakov Pavel",
+            "pais": "Rusia",
+            "equipo": "Team INEOS",
+            "ventaja": "+ 52 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Politt Nils",
+            "pais": "Alemania",
+            "equipo": "Team Katusha Alpecin",
+            "ventaja": "+ 1 min 1 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Moscon Gianni",
+            "pais": "Italia",
+            "equipo": "Team INEOS",
+            "ventaja": "+ 1 min 1 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Teunissen Mike",
+            "pais": "Países Bajos",
+            "equipo": "Team Jumbo-Visma",
+            "ventaja": "+ 1 min 3 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Amador Andrey",
+            "pais": "Costa Rica",
+            "equipo": "Movistar Team",
+            "ventaja": "+ 1 min 4 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Benoot Tiesj",
+            "pais": "Bélgica",
+            "equipo": "Lotto Soudal",
+            "ventaja": "+ 1 min 7 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Jansen Amund Grøndahl",
+            "pais": "Noruega",
+            "equipo": "Team Jumbo-Visma",
+            "ventaja": "+ 1 min 8 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Trentin Matteo",
+        "pais": "Italia",
+        "equipo": "Mitchelton-Scott"
+    },
+    "ganadorMontana": {
+        "nombre": "Scott Jacob",
+        "pais": "Reino Unido",
+        "equipo": "SwiftCarbon Pro Cycling"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Team INEOS",
+        "pais": "Reino Unido"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Groenewegen Dylan",
+            "pais": "Países Bajos",
+            "distancia": 201.5,
+            "desnivel": 1737,
+            "velocidadMedia": 43.207
+        },
+        {
+            "etapa": 2,
+            "nombre": "Trentin Matteo",
+            "pais": "Italia",
+            "distancia": 165.9,
+            "desnivel": 1581,
+            "velocidadMedia": 42.199
+        },
+        {
+            "etapa": 3,
+            "nombre": "Groenewegen Dylan",
+            "pais": "Países Bajos",
+            "distancia": 183.2,
+            "desnivel": 1338,
+            "velocidadMedia": 39.556
+        },
+        {
+            "etapa": 4,
+            "nombre": "van der Poel Mathieu",
+            "pais": "Países Bajos",
+            "distancia": 173.2,
+            "desnivel": 2859,
+            "velocidadMedia": 39.493
+        },
+        {
+            "etapa": 5,
+            "nombre": "Groenewegen Dylan",
+            "pais": "Países Bajos",
+            "distancia": 174.1,
+            "desnivel": 958,
+            "velocidadMedia": 43.98
+        },
+        {
+            "etapa": 6,
+            "nombre": "Affini Edoardo",
+            "pais": "Italia",
+            "distancia": 14.4,
+            "desnivel": 119,
+            "velocidadMedia": 51.892
+        },
+        {
+            "etapa": 7,
+            "nombre": "van der Poel Mathieu",
+            "pais": "Países Bajos",
+            "distancia": 188.7,
+            "desnivel": 1828,
+            "velocidadMedia": 45.687
+        },
+        {
+            "etapa": 8,
+            "nombre": "van der Poel Mathieu",
+            "pais": "Países Bajos",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 42.5089
+        }
+    ]
+}

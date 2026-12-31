@@ -1,0 +1,170 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 1999,
+    "distancia": 1135.5,
+    "desnivel": 0,
+    "tiempo": "29h 32' 26\"",
+    "ciclistasInscritos": 103,
+    "ciclistasFinalizados": 74,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Wauters Marc",
+            "pais": "Bélgica",
+            "equipo": "Rabobank ProTeam",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Joachim Benoît",
+            "pais": "Luxemburgo",
+            "equipo": "US Postal Service",
+            "ventaja": "+ 2 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Vestøl Bjørnar",
+            "pais": "Noruega",
+            "equipo": "Acceptcard Pro Cycling",
+            "ventaja": "+ 1 min 22 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Voigt Jens",
+            "pais": "Alemania",
+            "equipo": "Crédit Agricole",
+            "ventaja": "+ 1 min 37 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Rumšas Raimondas",
+            "pais": "Lituania",
+            "equipo": "Mróz",
+            "ventaja": "+ 1 min 42 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Jonker Patrick",
+            "pais": "Australia",
+            "equipo": "Rabobank ProTeam",
+            "ventaja": "+ 1 min 57 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Vaughters Jonathan",
+            "pais": "Estados Unidos",
+            "equipo": "US Postal Service",
+            "ventaja": "+ 1 min 59 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Larsen Nicolaj Bo",
+            "pais": "Dinamarca",
+            "equipo": "Team Home - Jack & Jones",
+            "ventaja": "+ 2 min 29 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Lebreton Lylian",
+            "pais": "Francia",
+            "equipo": "BigMat - Auber 93",
+            "ventaja": "+ 2 min 34 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Gimondi Massimo",
+            "pais": "Italia",
+            "equipo": "Amore & Vita - Beretta",
+            "ventaja": "+ 3 min 15 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Silovs Juris",
+        "pais": "Letonia",
+        "equipo": "Team Home - Jack & Jones"
+    },
+    "ganadorMontana": {
+        "nombre": "Silovs Juris",
+        "pais": "Letonia",
+        "equipo": "Team Home - Jack & Jones"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " BigMat - Auber 93",
+        "pais": "Francia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "van Bon Léon",
+            "pais": "Países Bajos",
+            "distancia": 81.0,
+            "desnivel": 0,
+            "velocidadMedia": 52.932
+        },
+        {
+            "etapa": 2,
+            "nombre": "Dean Julian",
+            "pais": "Nueva Zelanda",
+            "distancia": 178.5,
+            "desnivel": 0,
+            "velocidadMedia": 38.5
+        },
+        {
+            "etapa": 2,
+            "nombre": "Boardman Chris",
+            "pais": "Reino Unido",
+            "distancia": 5.0,
+            "desnivel": 0,
+            "velocidadMedia": 36.36
+        },
+        {
+            "etapa": 3,
+            "nombre": null,
+            "pais": null,
+            "distancia": 171.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.984
+        },
+        {
+            "etapa": 4,
+            "nombre": "Rumšas Raimondas",
+            "pais": "Lituania",
+            "distancia": 172.0,
+            "desnivel": 0,
+            "velocidadMedia": 36.967
+        },
+        {
+            "etapa": 5,
+            "nombre": "O'Grady Stuart",
+            "pais": "Australia",
+            "distancia": 214.0,
+            "desnivel": 0,
+            "velocidadMedia": 37.48
+        },
+        {
+            "etapa": 6,
+            "nombre": "Hincapie George",
+            "pais": "Estados Unidos",
+            "distancia": 166.0,
+            "desnivel": 0,
+            "velocidadMedia": 43.164
+        },
+        {
+            "etapa": 7,
+            "nombre": "Hayles Robert",
+            "pais": "Reino Unido",
+            "distancia": 148.0,
+            "desnivel": 0,
+            "velocidadMedia": 41.013
+        },
+        {
+            "etapa": 7,
+            "nombre": "Dean Julian",
+            "pais": "Nueva Zelanda",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 40.0617
+        }
+    ]
+}

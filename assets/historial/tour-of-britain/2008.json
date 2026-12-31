@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2008,
+    "distancia": 1157.6,
+    "desnivel": 0,
+    "tiempo": "27h 21' 49\"",
+    "ciclistasInscritos": 96,
+    "ciclistasFinalizados": 83,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Lequatre Geoffroy",
+            "pais": "Francia",
+            "equipo": "Agritubel",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Cummings Steve",
+            "pais": "Reino Unido",
+            "equipo": "Barloworld",
+            "ventaja": "+ 5 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Stannard Ian",
+            "pais": "Reino Unido",
+            "equipo": "Great Britain",
+            "ventaja": "+ 14 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Martin Dan",
+            "pais": "Irlanda",
+            "equipo": "Team Garmin - Chipotle",
+            "ventaja": "+ 15 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Bosisio Gabriele",
+            "pais": "Italia",
+            "equipo": "LPR Brakes - Ballan",
+            "ventaja": "+ 16 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "De Schrooder Benny",
+            "pais": "Bélgica",
+            "equipo": "An Post-M.Donnelly-Grant Thornton-Sean Kelly Team",
+            "ventaja": "+ 20 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Fleeman Daniel",
+            "pais": "Reino Unido",
+            "equipo": "An Post-M.Donnelly-Grant Thornton-Sean Kelly Team",
+            "ventaja": "+ 25 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Veuchelen Frederik",
+            "pais": "Bélgica",
+            "equipo": "Chocolade Jacques / Topsport Vlaanderen",
+            "ventaja": "+ 29 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Bergès Émilien-Benoît",
+            "pais": "Francia",
+            "equipo": "Agritubel",
+            "ventaja": "+ 50 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Downing Russell",
+            "pais": "Reino Unido",
+            "equipo": "Pinarello Racing Team",
+            "ventaja": "+ 1 min 25 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Goss Matthew",
+        "pais": "Australia",
+        "equipo": "CSC ProTeam"
+    },
+    "ganadorMontana": {
+        "nombre": "Di Luca Danilo",
+        "pais": "Italia",
+        "equipo": "LPR Brakes - Ballan"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Agritubel",
+        "pais": "Francia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Petacchi Alessandro",
+            "pais": "Italia",
+            "distancia": 86.0,
+            "desnivel": 0,
+            "velocidadMedia": 46.113
+        },
+        {
+            "etapa": 2,
+            "nombre": "Goss Matthew",
+            "pais": "Australia",
+            "distancia": 145.4,
+            "desnivel": 0,
+            "velocidadMedia": 42.401
+        },
+        {
+            "etapa": 3,
+            "nombre": "Bergès Émilien-Benoît",
+            "pais": "Francia",
+            "distancia": 185.7,
+            "desnivel": 0,
+            "velocidadMedia": 38.36
+        },
+        {
+            "etapa": 4,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "distancia": 156.5,
+            "desnivel": 0,
+            "velocidadMedia": 43.297
+        },
+        {
+            "etapa": 5,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "distancia": 164.7,
+            "desnivel": 0,
+            "velocidadMedia": 44.526
+        },
+        {
+            "etapa": 6,
+            "nombre": "Petacchi Alessandro",
+            "pais": "Italia",
+            "distancia": 155.9,
+            "desnivel": 0,
+            "velocidadMedia": 41.572
+        },
+        {
+            "etapa": 7,
+            "nombre": "Boasson Hagen Edvald",
+            "pais": "Noruega",
+            "distancia": 153.4,
+            "desnivel": 0,
+            "velocidadMedia": 40.746
+        },
+        {
+            "etapa": 8,
+            "nombre": "Petacchi Alessandro",
+            "pais": "Italia",
+            "distancia": 110.0,
+            "desnivel": 0,
+            "velocidadMedia": 47.34
+        }
+    ]
+}

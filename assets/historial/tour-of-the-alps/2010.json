@@ -1,0 +1,126 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2010,
+    "distancia": 349.0,
+    "desnivel": 0,
+    "tiempo": "13h 50' 23\"",
+    "ciclistasInscritos": 160,
+    "ciclistasFinalizados": 124,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Vinokurov Alexandr",
+            "pais": "Kazajistán",
+            "equipo": "Astana",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Riccò Riccardo",
+            "pais": "Italia",
+            "equipo": "Ceramica Flaminia - Bossini Docce",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "equipo": "Colnago - CSF Inox",
+            "ventaja": "+ 42 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Scarponi Michele",
+            "pais": "Italia",
+            "equipo": "Androni Giocattoli - Serramenti PVC Diquigiovanni",
+            "ventaja": "+ 44 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Basso Ivan",
+            "pais": "Italia",
+            "equipo": "Liquigas - Doimo",
+            "ventaja": "+ 56 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Pardilla Sergio",
+            "pais": "España",
+            "equipo": "CarmioOro - NGC",
+            "ventaja": "+ 1 min 28 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Serpa José Rodolfo",
+            "pais": "Colombia",
+            "equipo": "Androni Giocattoli - Serramenti PVC Diquigiovanni",
+            "ventaja": "+ 1 min 37 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Miholjević Vladimir",
+            "pais": "Croacia",
+            "equipo": "Acqua & Sapone",
+            "ventaja": "+ 1 min 41 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Petrov Evgeni",
+            "pais": "Rusia",
+            "equipo": "Team Katusha ",
+            "ventaja": "+ 1 min 51 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Caruso Damiano",
+            "pais": "Italia",
+            "equipo": "De Rosa - Stac Plastic",
+            "ventaja": "+ 1 min 59 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Caruso Damiano",
+        "pais": "Italia",
+        "equipo": "De Rosa - Stac Plastic"
+    },
+    "ganadorEquipos": {
+        "nombre": " Androni Giocattoli - Serramenti PVC Diquigiovanni",
+        "pais": "Italia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Vinokurov Alexandr",
+            "pais": "Kazajistán",
+            "distancia": 12.5,
+            "desnivel": 0,
+            "velocidadMedia": 49.614
+        },
+        {
+            "etapa": 2,
+            "nombre": null,
+            "pais": null,
+            "distancia": 172.5,
+            "desnivel": 0,
+            "velocidadMedia": 35.94
+        },
+        {
+            "etapa": 3,
+            "nombre": "Bertolini Alessandro",
+            "pais": "Italia",
+            "distancia": 164.0,
+            "desnivel": 0,
+            "velocidadMedia": 40.65
+        },
+        {
+            "etapa": 4,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 37.648
+        }
+    ]
+}

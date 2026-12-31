@@ -1,0 +1,77 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 1997,
+    "distancia": 504.0,
+    "desnivel": 0,
+    "tiempo": "0h 00' 00\"",
+    "ciclistasInscritos": 24,
+    "ciclistasFinalizados": 5,
+    "clasificacionGeneral": [
+        {
+            "puesto": 2,
+            "nombre": "Tonkov Pavel",
+            "pais": "Rusia",
+            "equipo": "Mapei-GB   ",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Piepoli Leonardo",
+            "pais": "Italia",
+            "equipo": "Refin - Mobilvetta",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Gotti Ivan",
+            "pais": "Italia",
+            "equipo": "Saeco - Estro",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Simeoni Filippo",
+            "pais": "Italia",
+            "equipo": "Asics - CGA",
+            "ventaja": "0"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {},
+    "ganadorJovenes": {},
+    "ganadorEquipos": {},
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Simoni Gilberto",
+            "pais": "Italia",
+            "distancia": 174.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 2,
+            "nombre": "Leblanc Luc",
+            "pais": "Francia",
+            "distancia": 160.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 3,
+            "nombre": "Bramati Davide",
+            "pais": "Italia",
+            "distancia": 170.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 4,
+            "nombre": "Velo Marco",
+            "pais": "Italia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        }
+    ]
+}

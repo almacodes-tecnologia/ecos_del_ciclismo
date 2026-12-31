@@ -1,0 +1,127 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2001,
+    "distancia": 514.0,
+    "desnivel": 0,
+    "tiempo": "17h 17' 58\"",
+    "ciclistasInscritos": 0,
+    "ciclistasFinalizados": 132,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Casagrande Francesco",
+            "pais": "Italia",
+            "equipo": "Fassa Bortolo",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Piepoli Leonardo",
+            "pais": "Italia",
+            "equipo": "iBanesto.com",
+            "ventaja": "+ 1 min 0 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Rumšas Raimondas",
+            "pais": "Lituania",
+            "equipo": "Fassa Bortolo",
+            "ventaja": "+ 1 min 2 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Simoni Gilberto",
+            "pais": "Italia",
+            "equipo": "Lampre - Daikin",
+            "ventaja": "+ 1 min 19 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Garzelli Stefano",
+            "pais": "Italia",
+            "equipo": "Mapei - Quickstep",
+            "ventaja": "+ 1 min 41 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Shefer Alexandr",
+            "pais": "Kazajistán",
+            "equipo": "Alessio",
+            "ventaja": "+ 1 min 59 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Luttenberger Peter",
+            "pais": "Austria",
+            "equipo": "Tacconi Sport - Vini Caldirola",
+            "ventaja": "+ 2 min 6 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Honchar Serhiy",
+            "pais": "Ucrania",
+            "equipo": "Liquigas - Pata",
+            "ventaja": "+ 2 min 6 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Noè Andrea",
+            "pais": "Italia",
+            "equipo": "Mapei - Quickstep",
+            "ventaja": "+ 2 min 9 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Figueras Giuliano",
+            "pais": "Italia",
+            "equipo": "Panaria - Fiordo",
+            "ventaja": "+ 2 min 9 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Ivanov Ruslan",
+        "pais": "Moldavia",
+        "equipo": "Alessio"
+    },
+    "ganadorJovenes": {
+        "nombre": "Figueras Giuliano",
+        "pais": "Italia",
+        "equipo": "Panaria - Fiordo"
+    },
+    "ganadorEquipos": {},
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Casagrande Francesco",
+            "pais": "Italia",
+            "distancia": 161.0,
+            "desnivel": 0,
+            "velocidadMedia": 36.934
+        },
+        {
+            "etapa": 2,
+            "nombre": "Ivanov Ruslan",
+            "pais": "Moldavia",
+            "distancia": 175.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 3,
+            "nombre": "Dufaux Laurent",
+            "pais": "Suiza",
+            "distancia": 178.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        },
+        {
+            "etapa": 4,
+            "nombre": "Cipollini Mario",
+            "pais": "Italia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": null
+        }
+    ]
+}

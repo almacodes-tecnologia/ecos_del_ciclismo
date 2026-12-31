@@ -1,0 +1,143 @@
+{
+    "idCarrera": "tour-of-oman",
+    "anio": 2012,
+    "distancia": 743.5,
+    "desnivel": 0,
+    "tiempo": "21h 32' 02\"",
+    "ciclistasInscritos": 127,
+    "ciclistasFinalizados": 120,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Velits Peter",
+            "pais": "Eslovaquia",
+            "equipo": "Omega Pharma - Quick-Step",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Nibali Vincenzo",
+            "pais": "Italia",
+            "equipo": "Liquigas - Cannondale",
+            "ventaja": "+ 1 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Gallopin Tony",
+            "pais": "Francia",
+            "equipo": "RadioShack - Nissan",
+            "ventaja": "+ 17 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Casar Sandy",
+            "pais": "Francia",
+            "equipo": "FDJ - BigMat",
+            "ventaja": "+ 21 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Jeannesson Arnold",
+            "pais": "Francia",
+            "equipo": "FDJ - BigMat",
+            "ventaja": "+ 30 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Slagter Tom-Jelte",
+            "pais": "Países Bajos",
+            "equipo": "Rabobank Cycling Team",
+            "ventaja": "+ 30 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Rodríguez Joaquim",
+            "pais": "España",
+            "equipo": "Team Katusha ",
+            "ventaja": "+ 47 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Navardauskas Ramūnas",
+            "pais": "Lituania",
+            "equipo": "Team Garmin - Barracuda",
+            "ventaja": "+ 49 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Lebas Thomas",
+            "pais": "Francia",
+            "equipo": "Team Bridgestone Anchor",
+            "ventaja": "+ 50 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Cancellara Fabian",
+            "pais": "Suiza",
+            "equipo": "RadioShack - Nissan",
+            "ventaja": "+ 52 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Sagan Peter",
+        "pais": "Eslovaquia",
+        "equipo": "Liquigas - Cannondale"
+    },
+    "ganadorMontana": {},
+    "ganadorJovenes": {
+        "nombre": "Gallopin Tony",
+        "pais": "Francia",
+        "equipo": "RadioShack - Nissan"
+    },
+    "ganadorEquipos": {},
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 159.0,
+            "desnivel": 0,
+            "velocidadMedia": 46.277
+        },
+        {
+            "etapa": 2,
+            "nombre": "Sagan Peter",
+            "pais": "Eslovaquia",
+            "distancia": 140.5,
+            "desnivel": 0,
+            "velocidadMedia": 44.198
+        },
+        {
+            "etapa": 3,
+            "nombre": "Kittel Marcel",
+            "pais": "Alemania",
+            "distancia": 144.0,
+            "desnivel": 0,
+            "velocidadMedia": 42.562
+        },
+        {
+            "etapa": 4,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 142.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.257
+        },
+        {
+            "etapa": 5,
+            "nombre": "Nibali Vincenzo",
+            "pais": "Italia",
+            "distancia": 158.0,
+            "desnivel": 0,
+            "velocidadMedia": 33.406
+        },
+        {
+            "etapa": 6,
+            "nombre": "Kittel Marcel",
+            "pais": "Alemania",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 40.5608
+        }
+    ]
+}

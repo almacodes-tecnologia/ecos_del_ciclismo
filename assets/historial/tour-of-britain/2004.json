@@ -1,0 +1,138 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2004,
+    "distancia": 803.5,
+    "desnivel": 0,
+    "tiempo": "18h 58' 36\"",
+    "ciclistasInscritos": 95,
+    "ciclistasFinalizados": 81,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Ardila Mauricio Alberto",
+            "pais": "Colombia",
+            "equipo": "Chocolade Jacques - Wincor Nixdorf",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Dean Julian",
+            "pais": "Nueva Zelanda",
+            "equipo": "Crédit Agricole",
+            "ventaja": "+ 12 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Nuyens Nick",
+            "pais": "Bélgica",
+            "equipo": "Quickstep - Davitamon",
+            "ventaja": "+ 17 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Leblacher Eric",
+            "pais": "Francia",
+            "equipo": "Crédit Agricole",
+            "ventaja": "+ 18 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Moreno Daniel",
+            "pais": "España",
+            "equipo": "Relax - Bodysol",
+            "ventaja": "+ 19 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Savoldelli Paolo",
+            "pais": "Italia",
+            "equipo": "T-Mobile Team",
+            "ventaja": "+ 20 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Bartoli Michele",
+            "pais": "Italia",
+            "equipo": "Team CSC",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Rubiera José Luis",
+            "pais": "España",
+            "equipo": "US Postal Service p/b Berry Floor",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Van Impe Kevin",
+            "pais": "Bélgica",
+            "equipo": "Lotto - Domo",
+            "ventaja": "+ 27 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Baldwin Christopher",
+            "pais": "Estados Unidos",
+            "equipo": "Navigators Insurance Cycling Team",
+            "ventaja": "+ 27 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Dean Julian",
+        "pais": "Nueva Zelanda",
+        "equipo": "Crédit Agricole"
+    },
+    "ganadorMontana": {
+        "nombre": "Day Benjamin",
+        "pais": "Australia",
+        "equipo": "MrBookmaker.com - Palmans"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " MrBookmaker.com - Palmans",
+        "pais": "Bélgica"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Zanini Stefano",
+            "pais": "Italia",
+            "distancia": 207.0,
+            "desnivel": 0,
+            "velocidadMedia": 41.21
+        },
+        {
+            "etapa": 2,
+            "nombre": "Ardila Mauricio Alberto",
+            "pais": "Colombia",
+            "distancia": 172.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.73
+        },
+        {
+            "etapa": 3,
+            "nombre": "Boonen Tom",
+            "pais": "Bélgica",
+            "distancia": 192.0,
+            "desnivel": 0,
+            "velocidadMedia": 42.52
+        },
+        {
+            "etapa": 4,
+            "nombre": "Ardila Mauricio Alberto",
+            "pais": "Colombia",
+            "distancia": 160.0,
+            "desnivel": 0,
+            "velocidadMedia": 45.15
+        },
+        {
+            "etapa": 5,
+            "nombre": "Degano Enrico",
+            "pais": "Italia",
+            "distancia": 72.5,
+            "desnivel": 0,
+            "velocidadMedia": 49.71
+        }
+    ]
+}

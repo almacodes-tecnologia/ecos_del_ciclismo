@@ -1,0 +1,130 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2014,
+    "distancia": 362.3,
+    "desnivel": 7499,
+    "tiempo": "14h 14' 03\"",
+    "ciclistasInscritos": 124,
+    "ciclistasFinalizados": 105,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Evans Cadel",
+            "pais": "Australia",
+            "equipo": "BMC Racing Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Pozzovivo Domenico",
+            "pais": "Italia",
+            "equipo": "AG2R La Mondiale",
+            "ventaja": "+ 50 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Niemiec Przemysław",
+            "pais": "Polonia",
+            "equipo": "Lampre - Merida",
+            "ventaja": "+ 1 min 1 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Duarte Fabio",
+            "pais": "Colombia",
+            "equipo": "Team Colombia",
+            "ventaja": "+ 1 min 1 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Meintjes Louis",
+            "pais": "Sudáfrica",
+            "equipo": "MTN - Qhubeka",
+            "ventaja": "+ 1 min 6 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Machado Tiago",
+            "pais": "Portugal",
+            "equipo": "Team NetApp - Endura",
+            "ventaja": "+ 1 min 7 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Aru Fabio",
+            "pais": "Italia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 1 min 9 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Scarponi Michele",
+            "pais": "Italia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 1 min 11 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Pellizotti Franco",
+            "pais": "Italia",
+            "equipo": "Androni Giocattoli - Venezuela",
+            "ventaja": "+ 1 min 26 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Landa Mikel",
+            "pais": "España",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 1 min 32 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Monsalve Yonathan",
+        "pais": "Venezuela",
+        "equipo": "Neri Sottoli"
+    },
+    "ganadorJovenes": {
+        "nombre": "Meintjes Louis",
+        "pais": "Sudáfrica",
+        "equipo": "MTN - Qhubeka"
+    },
+    "ganadorEquipos": {
+        "nombre": " Astana Pro Team",
+        "pais": "Kazajistán"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Evans Cadel",
+            "pais": "Australia",
+            "distancia": 13.4,
+            "desnivel": 123,
+            "velocidadMedia": 56.62
+        },
+        {
+            "etapa": 2,
+            "nombre": "Zardini Edoardo",
+            "pais": "Italia",
+            "distancia": 164.5,
+            "desnivel": 3269,
+            "velocidadMedia": 37.15
+        },
+        {
+            "etapa": 3,
+            "nombre": "Evans Cadel",
+            "pais": "Australia",
+            "distancia": 184.4,
+            "desnivel": 4107,
+            "velocidadMedia": 39.0
+        },
+        {
+            "etapa": 4,
+            "nombre": "Landa Mikel",
+            "pais": "España",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 37.7398
+        }
+    ]
+}

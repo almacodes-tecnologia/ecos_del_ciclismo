@@ -1,0 +1,138 @@
+{
+    "idCarrera": "tour-of-the-alps",
+    "anio": 2019,
+    "distancia": 563.0,
+    "desnivel": 10910,
+    "tiempo": "18h 58' 00\"",
+    "ciclistasInscritos": 133,
+    "ciclistasFinalizados": 82,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Sivakov Pavel",
+            "pais": "Rusia",
+            "equipo": "Team Sky",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Geoghegan Hart Tao",
+            "pais": "Reino Unido",
+            "equipo": "Team Sky",
+            "ventaja": "+ 27 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Nibali Vincenzo",
+            "pais": "Italia",
+            "equipo": "Bahrain Merida",
+            "ventaja": "+ 33 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Cattaneo Mattia",
+            "pais": "Italia",
+            "equipo": "Androni Giocattoli - Sidermec",
+            "ventaja": "+ 1 min 3 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Masnada Fausto",
+            "pais": "Italia",
+            "equipo": "Androni Giocattoli - Sidermec",
+            "ventaja": "+ 1 min 13 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Majka Rafał",
+            "pais": "Polonia",
+            "equipo": "BORA - hansgrohe",
+            "ventaja": "+ 1 min 46 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Hirt Jan",
+            "pais": "República Checa",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 2 min 3 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Cataldo Dario",
+            "pais": "Italia",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 2 min 58 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Thalmann Roland",
+            "pais": "Suiza",
+            "equipo": "Team Vorarlberg Santic",
+            "ventaja": "+ 3 min 14 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Vlasov Aleksandr",
+            "pais": "Rusia",
+            "equipo": "Gazprom-RusVelo",
+            "ventaja": "+ 4 min 27 s"
+        }
+    ],
+    "ganadorPuntos": {},
+    "ganadorMontana": {
+        "nombre": "Samitier Sergio",
+        "pais": "España",
+        "equipo": "Euskadi Basque Country - Murias"
+    },
+    "ganadorJovenes": {
+        "nombre": "Sivakov Pavel",
+        "pais": "Rusia",
+        "equipo": "Team Sky"
+    },
+    "ganadorEquipos": {
+        "nombre": " Team Sky",
+        "pais": "Reino Unido"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Geoghegan Hart Tao",
+            "pais": "Reino Unido",
+            "distancia": 144.0,
+            "desnivel": 2362,
+            "velocidadMedia": 40.987
+        },
+        {
+            "etapa": 2,
+            "nombre": "Sivakov Pavel",
+            "pais": "Rusia",
+            "distancia": 178.7,
+            "desnivel": 3084,
+            "velocidadMedia": 35.946
+        },
+        {
+            "etapa": 3,
+            "nombre": "Masnada Fausto",
+            "pais": "Italia",
+            "distancia": 106.3,
+            "desnivel": 2708,
+            "velocidadMedia": 35.8
+        },
+        {
+            "etapa": 4,
+            "nombre": "Geoghegan Hart Tao",
+            "pais": "Reino Unido",
+            "distancia": 134.0,
+            "desnivel": 2756,
+            "velocidadMedia": 38.928
+        },
+        {
+            "etapa": 5,
+            "nombre": "Masnada Fausto",
+            "pais": "Italia",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 37.5182
+        }
+    ]
+}

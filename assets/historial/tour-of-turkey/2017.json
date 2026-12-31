@@ -1,0 +1,150 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2017,
+    "distancia": 880.4,
+    "desnivel": 9196,
+    "tiempo": "26h 32' 13\"",
+    "ciclistasInscritos": 104,
+    "ciclistasFinalizados": 93,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Ulissi Diego",
+            "pais": "Italia",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Hansen Jesper",
+            "pais": "Dinamarca",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 12 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Masnada Fausto",
+            "pais": "Italia",
+            "equipo": "Androni - Sidermec - Bottecchia",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Martínez Daniel Felipe",
+            "pais": "Colombia",
+            "equipo": "Wilier Triestina - Selle Italia",
+            "ventaja": "+ 29 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Arslanov Ildar",
+            "pais": "Rusia",
+            "equipo": "Gazprom-RusVelo",
+            "ventaja": "+ 30 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Godoy Yonder",
+            "pais": "Venezuela",
+            "equipo": "Wilier Triestina - Selle Italia",
+            "ventaja": "+ 30 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Gavazzi Francesco",
+            "pais": "Italia",
+            "equipo": "Androni - Sidermec - Bottecchia",
+            "ventaja": "+ 38 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Niemiec Przemysław",
+            "pais": "Polonia",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 47 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Zeits Andrey",
+            "pais": "Kazajistán",
+            "equipo": "Astana Pro Team",
+            "ventaja": "+ 50 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Pantano Jarlinson",
+            "pais": "Colombia",
+            "equipo": "Trek - Segafredo",
+            "ventaja": "+ 1 min 3 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Theuns Edward",
+        "pais": "Bélgica",
+        "equipo": "Trek - Segafredo"
+    },
+    "ganadorMontana": {
+        "nombre": "Maestri Mirco",
+        "pais": "Italia",
+        "equipo": "Bardiani - CSF"
+    },
+    "ganadorJovenes": {
+        "nombre": "Martínez Daniel Felipe",
+        "pais": "Colombia",
+        "equipo": "Wilier Triestina - Selle Italia"
+    },
+    "ganadorEquipos": {
+        "nombre": " Wilier Triestina - Selle Italia",
+        "pais": "Italia"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Bennett Sam",
+            "pais": "Irlanda",
+            "distancia": 176.7,
+            "desnivel": 778,
+            "velocidadMedia": 44.65
+        },
+        {
+            "etapa": 2,
+            "nombre": "Bennett Sam",
+            "pais": "Irlanda",
+            "distancia": 205.0,
+            "desnivel": 2624,
+            "velocidadMedia": 33.97
+        },
+        {
+            "etapa": 3,
+            "nombre": "Bennett Sam",
+            "pais": "Irlanda",
+            "distancia": 128.6,
+            "desnivel": 1697,
+            "velocidadMedia": 37.56
+        },
+        {
+            "etapa": 4,
+            "nombre": "Ulissi Diego",
+            "pais": "Italia",
+            "distancia": 204.1,
+            "desnivel": 2762,
+            "velocidadMedia": 36.44
+        },
+        {
+            "etapa": 5,
+            "nombre": "Bennett Sam",
+            "pais": "Irlanda",
+            "distancia": 166.0,
+            "desnivel": 1335,
+            "velocidadMedia": 40.35
+        },
+        {
+            "etapa": 6,
+            "nombre": "Theuns Edward",
+            "pais": "Bélgica",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.5862
+        }
+    ]
+}

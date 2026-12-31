@@ -1,0 +1,146 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2018,
+    "distancia": 785.5,
+    "desnivel": 7274,
+    "tiempo": "22h 26' 16\"",
+    "ciclistasInscritos": 138,
+    "ciclistasFinalizados": 135,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Prades Eduard",
+            "pais": "España",
+            "equipo": "Euskadi - Murias",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Lutsenko Alexey",
+            "pais": "Kazajistán",
+            "equipo": "Astana Pro Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Haas Nathan",
+            "pais": "Australia",
+            "equipo": "Team Katusha Alpecin",
+            "ventaja": "+ 4 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Ulissi Diego",
+            "pais": "Italia",
+            "equipo": "UAE Team Emirates",
+            "ventaja": "+ 4 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Felline Fabio",
+            "pais": "Italia",
+            "equipo": "Trek - Segafredo",
+            "ventaja": "+ 9 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Guerreiro Ruben",
+            "pais": "Portugal",
+            "equipo": "Trek - Segafredo",
+            "ventaja": "+ 10 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Fernández Delio",
+            "pais": "España",
+            "equipo": "Delko Marseille Provence KTM",
+            "ventaja": "+ 10 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Fabbro Matteo",
+            "pais": "Italia",
+            "equipo": "Team Katusha Alpecin",
+            "ventaja": "+ 10 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Finetto Mauro",
+            "pais": "Italia",
+            "equipo": "Delko Marseille Provence KTM",
+            "ventaja": "+ 10 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Roche Nicolas",
+            "pais": "Irlanda",
+            "equipo": "BMC Racing Team",
+            "ventaja": "+ 10 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Bennett Sam",
+        "pais": "Irlanda",
+        "equipo": "BORA - hansgrohe"
+    },
+    "ganadorMontana": {
+        "nombre": "Bole Grega",
+        "pais": "Eslovenia",
+        "equipo": "Bahrain Merida Pro Cycling Team"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " BMC Racing Team",
+        "pais": "Estados Unidos"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Richeze Maximiliano",
+            "pais": "Argentina",
+            "distancia": 150.0,
+            "desnivel": 1348,
+            "velocidadMedia": 43.01
+        },
+        {
+            "etapa": 2,
+            "nombre": "Bennett Sam",
+            "pais": "Irlanda",
+            "distancia": 154.1,
+            "desnivel": 601,
+            "velocidadMedia": 45.19
+        },
+        {
+            "etapa": 3,
+            "nombre": "Bennett Sam",
+            "pais": "Irlanda",
+            "distancia": 137.2,
+            "desnivel": 1708,
+            "velocidadMedia": 41.9
+        },
+        {
+            "etapa": 4,
+            "nombre": "Lutsenko Alexey",
+            "pais": "Kazajistán",
+            "distancia": 206.9,
+            "desnivel": 2832,
+            "velocidadMedia": 38.27
+        },
+        {
+            "etapa": 5,
+            "nombre": "Hodeg Álvaro José",
+            "pais": "Colombia",
+            "distancia": 137.3,
+            "desnivel": 785,
+            "velocidadMedia": 42.2
+        },
+        {
+            "etapa": 6,
+            "nombre": "Bennett Sam",
+            "pais": "Irlanda",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 42.4321
+        }
+    ]
+}

@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-turkey",
+    "anio": 2010,
+    "distancia": 1082.4,
+    "desnivel": 0,
+    "tiempo": "32h 42' 28\"",
+    "ciclistasInscritos": 111,
+    "ciclistasFinalizados": 84,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Visconti Giovanni",
+            "pais": "Italia",
+            "equipo": "ISD - Neri",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "van Garderen Tejay",
+            "pais": "Estados Unidos",
+            "equipo": "Team HTC - Columbia ",
+            "ventaja": "+ 29 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Moncoutié David",
+            "pais": "Francia",
+            "equipo": "Cofidis, le Crédit en Ligne",
+            "ventaja": "+ 33 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Cheula Giampaolo",
+            "pais": "Italia",
+            "equipo": "Footon-Servetto",
+            "ventaja": "+ 54 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Salerno Cristiano",
+            "pais": "Italia",
+            "equipo": "De Rosa - Stac Plastic",
+            "ventaja": "+ 1 min 48 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Doi Yukihiro",
+            "pais": "Japón",
+            "equipo": "Skil - Shimano",
+            "ventaja": "+ 2 min 52 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Gatto Oscar",
+            "pais": "Italia",
+            "equipo": "ISD - Neri",
+            "ventaja": "+ 3 min 48 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "equipo": "Team HTC - Columbia ",
+            "ventaja": "+ 4 min 16 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Pauriol Rémi",
+            "pais": "Francia",
+            "equipo": "Cofidis, le Crédit en Ligne",
+            "ventaja": "+ 5 min 5 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Kern Christophe",
+            "pais": "Francia",
+            "equipo": "Cofidis, le Crédit en Ligne",
+            "ventaja": "+ 5 min 13 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Greipel André",
+        "pais": "Alemania",
+        "equipo": "Team HTC - Columbia "
+    },
+    "ganadorMontana": {
+        "nombre": "Pauriol Rémi",
+        "pais": "Francia",
+        "equipo": "Cofidis, le Crédit en Ligne"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " ISD - Neri",
+        "pais": "Italia"
+    },
+    "etapas": [
+        {
+            "etapa": null,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 5.8,
+            "desnivel": 0,
+            "velocidadMedia": 40.154
+        },
+        {
+            "etapa": 2,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 181.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.71
+        },
+        {
+            "etapa": 3,
+            "nombre": null,
+            "pais": null,
+            "distancia": 170.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.862
+        },
+        {
+            "etapa": 4,
+            "nombre": null,
+            "pais": null,
+            "distancia": 209.0,
+            "desnivel": 0,
+            "velocidadMedia": 36.23
+        },
+        {
+            "etapa": 5,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 208.6,
+            "desnivel": 0,
+            "velocidadMedia": 33.893
+        },
+        {
+            "etapa": 6,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 194.0,
+            "desnivel": 0,
+            "velocidadMedia": 38.624
+        },
+        {
+            "etapa": 7,
+            "nombre": "Viviani Elia",
+            "pais": "Italia",
+            "distancia": 114.0,
+            "desnivel": 0,
+            "velocidadMedia": 39.68
+        },
+        {
+            "etapa": 8,
+            "nombre": "Greipel André",
+            "pais": "Alemania",
+            "distancia": 0.0,
+            "desnivel": 0,
+            "velocidadMedia": 37.9306
+        }
+    ]
+}

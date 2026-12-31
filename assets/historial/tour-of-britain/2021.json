@@ -1,0 +1,162 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2021,
+    "distancia": 1310.9,
+    "desnivel": 17170,
+    "tiempo": "31h 42' 22\"",
+    "ciclistasInscritos": 107,
+    "ciclistasFinalizados": 94,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "van Aert Wout",
+            "pais": "Bélgica",
+            "equipo": "Team Jumbo-Visma",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Hayter Ethan",
+            "pais": "Reino Unido",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 6 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Alaphilippe Julian",
+            "pais": "Francia",
+            "equipo": "Deceuninck - Quick Step",
+            "ventaja": "+ 27 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Honoré Mikkel Frølich",
+            "pais": "Dinamarca",
+            "equipo": "Deceuninck - Quick Step",
+            "ventaja": "+ 41 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Woods Michael",
+            "pais": "Canadá",
+            "equipo": "Israel Start-Up Nation",
+            "ventaja": "+ 1 min 0 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Dennis Rohan",
+            "pais": "Australia",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 1 min 14 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Martin Dan",
+            "pais": "Irlanda",
+            "equipo": "Israel Start-Up Nation",
+            "ventaja": "+ 1 min 16 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Sbaragli Kristian",
+            "pais": "Italia",
+            "equipo": "Alpecin - Fenix",
+            "ventaja": "+ 1 min 43 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Donovan Mark",
+            "pais": "Reino Unido",
+            "equipo": "Team DSM",
+            "ventaja": "+ 2 min 4 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Rodríguez Carlos",
+            "pais": "España",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 2 min 7 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Hayter Ethan",
+        "pais": "Reino Unido",
+        "equipo": "INEOS Grenadiers"
+    },
+    "ganadorMontana": {
+        "nombre": "Scott Jacob",
+        "pais": "Reino Unido",
+        "equipo": "Canyon dhb SunGod"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " Deceuninck - Quick Step",
+        "pais": "Bélgica"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "van Aert Wout",
+            "pais": "Bélgica",
+            "distancia": 180.8,
+            "desnivel": 2657,
+            "velocidadMedia": 39.649
+        },
+        {
+            "etapa": 2,
+            "nombre": "Carpenter Robin",
+            "pais": "Estados Unidos",
+            "distancia": 183.9,
+            "desnivel": 3007,
+            "velocidadMedia": 38.589
+        },
+        {
+            "etapa": 3,
+            "nombre": "Dennis Rohan",
+            "pais": "Australia",
+            "distancia": 18.2,
+            "desnivel": 244,
+            "velocidadMedia": 53.62
+        },
+        {
+            "etapa": 4,
+            "nombre": "van Aert Wout",
+            "pais": "Bélgica",
+            "distancia": 210.0,
+            "desnivel": 2806,
+            "velocidadMedia": 41.397
+        },
+        {
+            "etapa": 5,
+            "nombre": "Hayter Ethan",
+            "pais": "Reino Unido",
+            "distancia": 152.2,
+            "desnivel": 1508,
+            "velocidadMedia": 42.87
+        },
+        {
+            "etapa": 6,
+            "nombre": "van Aert Wout",
+            "pais": "Bélgica",
+            "distancia": 198.0,
+            "desnivel": 2747,
+            "velocidadMedia": 43.054
+        },
+        {
+            "etapa": 7,
+            "nombre": "Lampaert Yves",
+            "pais": "Bélgica",
+            "distancia": 194.8,
+            "desnivel": 2281,
+            "velocidadMedia": 41.87
+        },
+        {
+            "etapa": 8,
+            "nombre": "van Aert Wout",
+            "pais": "Bélgica",
+            "distancia": 173.0,
+            "desnivel": 1920,
+            "velocidadMedia": 41.866
+        }
+    ]
+}

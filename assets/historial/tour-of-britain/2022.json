@@ -1,0 +1,138 @@
+{
+    "idCarrera": "tour-of-britain",
+    "anio": 2022,
+    "distancia": 856.4,
+    "desnivel": 9920,
+    "tiempo": "20h 53' 01\"",
+    "ciclistasInscritos": 108,
+    "ciclistasFinalizados": 97,
+    "clasificacionGeneral": [
+        {
+            "puesto": 1,
+            "nombre": "Serrano Gonzalo",
+            "pais": "España",
+            "equipo": "Movistar Team",
+            "ventaja": "0"
+        },
+        {
+            "puesto": 2,
+            "nombre": "Pidcock Thomas",
+            "pais": "Reino Unido",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 3 s"
+        },
+        {
+            "puesto": 3,
+            "nombre": "Fraile Omar",
+            "pais": "España",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 7 s"
+        },
+        {
+            "puesto": 4,
+            "nombre": "Perry Benjamin",
+            "pais": "Canadá",
+            "equipo": "WiV SunGod",
+            "ventaja": "+ 7 s"
+        },
+        {
+            "puesto": 5,
+            "nombre": "Teuns Dylan",
+            "pais": "Bélgica",
+            "equipo": "Israel - Premier Tech",
+            "ventaja": "+ 10 s"
+        },
+        {
+            "puesto": 6,
+            "nombre": "Strong Corbin",
+            "pais": "Nueva Zelanda",
+            "equipo": "Israel - Premier Tech",
+            "ventaja": "+ 14 s"
+        },
+        {
+            "puesto": 7,
+            "nombre": "Paasschens Mathijs",
+            "pais": "Países Bajos",
+            "equipo": "Bingoal Pauwels Sauces WB",
+            "ventaja": "+ 17 s"
+        },
+        {
+            "puesto": 8,
+            "nombre": "Stewart Jake",
+            "pais": "Reino Unido",
+            "equipo": "Great Britain",
+            "ventaja": "+ 22 s"
+        },
+        {
+            "puesto": 9,
+            "nombre": "Iacchi Alessandro",
+            "pais": "Italia",
+            "equipo": "Team Qhubeka",
+            "ventaja": "+ 24 s"
+        },
+        {
+            "puesto": 10,
+            "nombre": "Sheffield Magnus",
+            "pais": "Estados Unidos",
+            "equipo": "INEOS Grenadiers",
+            "ventaja": "+ 24 s"
+        }
+    ],
+    "ganadorPuntos": {
+        "nombre": "Pidcock Thomas",
+        "pais": "Reino Unido",
+        "equipo": "INEOS Grenadiers"
+    },
+    "ganadorMontana": {
+        "nombre": "Paasschens Mathijs",
+        "pais": "Países Bajos",
+        "equipo": "Bingoal Pauwels Sauces WB"
+    },
+    "ganadorJovenes": {},
+    "ganadorEquipos": {
+        "nombre": " INEOS Grenadiers",
+        "pais": "Reino Unido"
+    },
+    "etapas": [
+        {
+            "etapa": 1,
+            "nombre": "Strong Corbin",
+            "pais": "Nueva Zelanda",
+            "distancia": 181.3,
+            "desnivel": 2309,
+            "velocidadMedia": 39.325
+        },
+        {
+            "etapa": 2,
+            "nombre": "Bol Cees",
+            "pais": "Países Bajos",
+            "distancia": 175.2,
+            "desnivel": 1965,
+            "velocidadMedia": 42.288
+        },
+        {
+            "etapa": 3,
+            "nombre": "Bonneu Kamiel",
+            "pais": "Bélgica",
+            "distancia": 163.6,
+            "desnivel": 2002,
+            "velocidadMedia": 39.976
+        },
+        {
+            "etapa": 4,
+            "nombre": "Serrano Gonzalo",
+            "pais": "España",
+            "distancia": 149.5,
+            "desnivel": 2223,
+            "velocidadMedia": 40.656
+        },
+        {
+            "etapa": 5,
+            "nombre": "Meeus Jordi",
+            "pais": "Bélgica",
+            "distancia": 186.8,
+            "desnivel": 1421,
+            "velocidadMedia": 42.817
+        }
+    ]
+}
