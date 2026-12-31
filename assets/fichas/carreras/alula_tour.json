@@ -1,0 +1,29 @@
+{
+  "id": "alula_tour",
+  "nombre": "AlUla Tour",
+  "pais": "Arabia Saudita",
+  "categoria": "UCI ProSeries",
+  "tipo": "Carrera por etapas",
+  "descripcion": "El AlUla Tour (antes conocido como Saudi Tour o Tour de Arabia Saudí) es una carrera ciclista por etapas disputada en Arabia Saudita y organizada por ASO. Tras sus primeras ediciones intermitentes desde 1999, regresó al calendario UCI en 2020 dentro del UCI Asia Tour y ascendió a UCI ProSeries en 2026.",
+  "anio_inicio": 1999,
+  "edicionesDisponibles": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022,
+    2020,
+    2002,
+    2001,
+    1999
+  ],
+  "imagenes": [
+    "assets/imagenes/alula_tour.webp"
+  ],
+  "records": {
+    "mas_victorias": {
+      "valor": "2",
+      "descripcion": "Ghader Mizbani ostenta el récord histórico del palmarés con dos victorias (2001 y 2002)."
+    }
+  }
+}
