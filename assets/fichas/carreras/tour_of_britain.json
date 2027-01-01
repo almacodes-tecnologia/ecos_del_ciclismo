@@ -1,0 +1,42 @@
+{
+  "id": "tour_of_britain",
+  "nombre": "Tour of Britain",
+  "pais": "Reino Unido",
+  "categoria": "UCI ProSeries",
+  "tipo": "Carrera por etapas",
+  "descripcion": "El Tour of Britain (Vuelta a Gran Bretaña) es la principal carrera ciclista por etapas del Reino Unido. Con raíces en pruebas históricas disputadas desde 1945 (bajo distintos nombres como Milk Race, Kellogg's Tour o PruTour), su versión moderna se disputa desde 2004 y forma parte del calendario UCI ProSeries.",
+  "anio_inicio": 2004,
+  "edicionesDisponibles": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022,
+    2021,
+    2019,
+    2018,
+    2017,
+    2016,
+    2015,
+    2014,
+    2013,
+    2012,
+    2011,
+    2010,
+    2009,
+    2008,
+    2007,
+    2006,
+    2005,
+    2004
+  ],
+  "imagenes": [
+    "assets/imagenes/tour_of_britain.webp"
+  ],
+  "records": {
+    "mas_victorias": {
+      "valor": "2",
+      "descripcion": "En la era moderna (desde 2004), Edvald Boasson Hagen (2009 y 2015) y Wout van Aert (2021 y 2023) comparten el récord con dos victorias generales cada uno."
+    }
+  }
+}
