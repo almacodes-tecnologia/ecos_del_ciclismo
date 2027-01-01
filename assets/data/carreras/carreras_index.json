@@ -375,12 +375,60 @@
     "tipo": "Carrera por etapas",
     "imagen": "ruta_del_sol.webp"
   },
-      {
+  {
     "id": "alula_tour",
     "nombre": "AlUla Tour",
     "pais": "Arabia Saudita",
-    "categoria": "UCI ProSeries2.Pro",
+    "categoria": "UCI ProSeries",
     "tipo": "Carrera por etapas",
     "imagen": "alula_tour.webp"
+  },
+  {
+    "id": "scheldeprijs",
+    "nombre": "Scheldeprijs",
+    "pais": "Bélgica",
+    "categoria": "UCI ProSeries",
+    "tipo": "Clásica de un día",
+    "imagen": "scheldeprijs.webp"
+  },
+  {
+    "id": "tour_of_britain",
+    "nombre": "Tour of Britain",
+    "pais": "Reino Unido",
+    "categoria": "UCI ProSeries",
+    "tipo": "Carrera por etapas",
+    "imagen": "tour_of_britain.webp"
+  },
+  {
+    "id": "tour_of_croatia",
+    "nombre": "CRO Race (Tour of Croatia)",
+    "pais": "Croacia",
+    "categoria": "UCI ProSeries",
+    "tipo": "Carrera por etapas",
+    "imagen": "tour_of_croatia.webp"
+  },
+  {
+    "id": "tour_of_oman",
+    "nombre": "Tour de Omán",
+    "pais": "Omán",
+    "categoria": "UCI ProSeries",
+    "tipo": "Carrera por etapas",
+    "imagen": "tour_of_oman.webp"
+  },
+  {
+    "id": "tour_of_the_alps",
+    "nombre": "Tour of the Alps",
+    "pais": "Italia / Austria",
+    "categoria": "UCI ProSeries",
+    "tipo": "Carrera por etapas",
+    "imagen": "tour_of_the_alps.webp"
+  },
+  {
+    "id": "tour_of_turkey",
+    "nombre": "Presidential Cycling Tour of Türkiye",
+    "pais": "Turquía",
+    "categoria": "UCI ProSeries",
+    "tipo": "Carrera por etapas",
+    "imagen": "tour_of_turkey.webp"
   }
 ]
