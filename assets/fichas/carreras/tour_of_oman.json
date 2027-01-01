@@ -1,0 +1,35 @@
+{
+  "id": "tour_of_oman",
+  "nombre": "Tour de Omán",
+  "pais": "Omán",
+  "categoria": "UCI ProSeries",
+  "tipo": "Carrera por etapas",
+  "descripcion": "El Tour de Omán es una carrera ciclista por etapas disputada en Omán desde 2010 y organizada por ASO. Se celebra en el mes de febrero con etapas variadas que suelen incluir finales en alto decisivos como Jabal Akhdar (Green Mountain). Forma parte del calendario UCI ProSeries (2.Pro) desde 2022.",
+  "anio_inicio": 2010,
+  "edicionesDisponibles": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022,
+    2019,
+    2018,
+    2017,
+    2016,
+    2015,
+    2014,
+    2013,
+    2012,
+    2011,
+    2010
+  ],
+  "imagenes": [
+    "assets/imagenes/tour_of_oman.webp"
+  ],
+  "records": {
+    "mas_victorias": {
+      "valor": "2",
+      "descripcion": "Chris Froome (2013 y 2014), Alexéi Lutsenko (2018 y 2019) y Adam Yates (2024 y 2025) comparten el récord de la carrera con dos victorias generales cada uno."
+    }
+  }
+}
